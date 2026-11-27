@@ -1,0 +1,25 @@
+## Static server for the browser build. Runs as the normal user, listens only on
+## loopback: the TLS proxy in front of it is the only thing the internet talks to.
+
+[Unit]
+Description=ascdn — static server for the МАШИНА web build
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=exec
+User=desu
+Group=desu
+WorkingDirectory=/home/desu/srv/ascdn-app
+Environment=ASCDN_ROOT=/home/desu/srv/ascdn
+ExecStart=/home/desu/srv/ascdn-app/.venv/bin/uvicorn main:app --host 127.0.0.1 --port 8123 --log-level warning
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/home/desu/srv/ascdn
+
+[Install]
+WantedBy=multi-user.target
