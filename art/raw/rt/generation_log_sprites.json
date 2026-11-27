@@ -1,0 +1,475 @@
+{
+ "rt pel guarded.png": {
+  "attempt": 1,
+  "bbox": [
+   158,
+   35,
+   874,
+   1535
+  ],
+  "biggest_component": 0.9999375273317923,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "character": "pel",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.48875872294108075,
+  "emotion": "guarded",
+  "empty": false,
+  "file": "rt pel guarded.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.154296875,
+  "prior_renders": 9,
+  "problems": [],
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, short sandy hair combed flat, short stubble, one smudge of engine grease on a cheek, olive flight jacket with a torn pocket, lips pressed together, closed mouth, looking away, chin down, guarded expression, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting, sandy hair clearly visible on top of his head, hair over the ears, whole head inside the frame, plain flat green background above the head, empty clean background around the figure, standing, hands at his sides, clean silhouette",
+  "renders": 10,
+  "right_margin": 0.1455078125,
+  "seed": 420402,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.022786458333333332,
+  "top_row_fill": 0.0
+ },
+ "rt pel hurt.png": {
+  "attempt": 1,
+  "bbox": [
+   158,
+   51,
+   875,
+   1535
+  ],
+  "biggest_component": 1.0,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "character": "pel",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.47872289021809894,
+  "emotion": "hurt",
+  "empty": false,
+  "file": "rt pel hurt.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.154296875,
+  "prior_renders": 8,
+  "problems": [],
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, short sandy hair combed flat, short stubble, one smudge of engine grease on a cheek, olive flight jacket with a torn pocket, raised inner eyebrows, looking at viewer, parted lips, hurt expression, pained eyes, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting, whole head inside the frame, plain flat green background above the head, empty clean background around the figure, standing, hands at his sides, clean silhouette",
+  "renders": 9,
+  "right_margin": 0.14453125,
+  "seed": 420402,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.033203125,
+  "top_row_fill": 0.0
+ },
+ "rt pel neutral.png": {
+  "attempt": 1,
+  "bbox": [
+   158,
+   50,
+   876,
+   1535
+  ],
+  "biggest_component": 0.9999791175057949,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "character": "pel",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.4875984191894531,
+  "emotion": "neutral",
+  "empty": false,
+  "file": "rt pel neutral.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.154296875,
+  "prior_renders": 8,
+  "problems": [],
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, short sandy hair combed flat, short stubble, one smudge of engine grease on a cheek, olive flight jacket with a torn pocket, neutral expression, calm face, closed mouth, looking at viewer, giving nothing away, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting, whole head inside the frame, plain flat green background above the head, empty clean background around the figure, standing, hands at his sides, clean silhouette",
+  "renders": 9,
+  "right_margin": 0.1435546875,
+  "seed": 420402,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.032552083333333336,
+  "top_row_fill": 0.0
+ },
+ "rt pel warm.png": {
+  "attempt": 1,
+  "bbox": [
+   157,
+   50,
+   877,
+   1535
+  ],
+  "biggest_component": 0.9999790733687691,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "character": "pel",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.48653284708658856,
+  "emotion": "warm",
+  "empty": false,
+  "file": "rt pel warm.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.1533203125,
+  "prior_renders": 8,
+  "problems": [],
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, short sandy hair combed flat, short stubble, one smudge of engine grease on a cheek, olive flight jacket with a torn pocket, soft half smile, gentle smile, eyes slightly closed, warm expression, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting, whole head inside the frame, plain flat green background above the head, empty clean background around the figure, standing, hands at his sides, clean silhouette",
+  "renders": 9,
+  "right_margin": 0.142578125,
+  "seed": 420402,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.032552083333333336,
+  "top_row_fill": 0.0
+ },
+ "rt saya guarded.png": {
+  "attempt": 1,
+  "bbox": [
+   160,
+   13,
+   994,
+   1535
+  ],
+  "biggest_component": 0.9994289327160368,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "character": "saya",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.49945640563964844,
+  "emotion": "guarded",
+  "empty": false,
+  "file": "rt saya guarded.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.15625,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, short dark hair tied back with a frayed band, sharp grey eyes, a small burn scar on one forearm, grey work overalls over a striped long-sleeve shirt, sleeves rolled up, lips pressed together, closed mouth, looking away, chin down, guarded expression, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "renders": 1,
+  "right_margin": 0.0283203125,
+  "seed": 420401,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.008463541666666666,
+  "top_row_fill": 0.0
+ },
+ "rt saya hurt.png": {
+  "attempt": 1,
+  "bbox": [
+   162,
+   9,
+   848,
+   1535
+  ],
+  "biggest_component": 0.9991157176054455,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "character": "saya",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.4951788584391276,
+  "emotion": "hurt",
+  "empty": false,
+  "file": "rt saya hurt.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.158203125,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, short dark hair tied back with a frayed band, sharp grey eyes, a small burn scar on one forearm, grey work overalls over a striped long-sleeve shirt, sleeves rolled up, raised inner eyebrows, looking at viewer, parted lips, hurt expression, pained eyes, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "renders": 1,
+  "right_margin": 0.1708984375,
+  "seed": 420401,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.005859375,
+  "top_row_fill": 0.0
+ },
+ "rt saya neutral.png": {
+  "attempt": 1,
+  "bbox": [
+   164,
+   10,
+   848,
+   1535
+  ],
+  "biggest_component": 0.9988242331731265,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "character": "saya",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.4937171936035156,
+  "emotion": "neutral",
+  "empty": false,
+  "file": "rt saya neutral.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.16015625,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, short dark hair tied back with a frayed band, sharp grey eyes, a small burn scar on one forearm, grey work overalls over a striped long-sleeve shirt, sleeves rolled up, neutral expression, calm face, closed mouth, looking at viewer, giving nothing away, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "renders": 1,
+  "right_margin": 0.1708984375,
+  "seed": 420401,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.006510416666666667,
+  "top_row_fill": 0.0
+ },
+ "rt saya warm.png": {
+  "attempt": 1,
+  "bbox": [
+   9,
+   8,
+   994,
+   1535
+  ],
+  "biggest_component": 0.9991413223635601,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "character": "saya",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5099042256673177,
+  "emotion": "warm",
+  "empty": false,
+  "file": "rt saya warm.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.0087890625,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, short dark hair tied back with a frayed band, sharp grey eyes, a small burn scar on one forearm, grey work overalls over a striped long-sleeve shirt, sleeves rolled up, soft half smile, gentle smile, eyes slightly closed, warm expression, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "renders": 1,
+  "right_margin": 0.0283203125,
+  "seed": 420401,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.005208333333333333,
+  "top_row_fill": 0.0
+ },
+ "rt tess guarded.png": {
+  "attempt": 1,
+  "bbox": [
+   32,
+   19,
+   870,
+   1535
+  ],
+  "biggest_component": 0.9995858616778004,
+  "blue_fringe": 0.0006501292384939498,
+  "bottom_margin": 0.0,
+  "character": "tess",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5652453104654948,
+  "emotion": "guarded",
+  "empty": false,
+  "file": "rt tess guarded.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.03125,
+  "prior_renders": 1,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, shoulder-length iron-grey hair, calm narrow eyes, deep lines around the mouth, dark blue sweater with a worn courier patch, lips pressed together, closed mouth, looking away, chin down, guarded expression, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting, bare head, bareheaded",
+  "renders": 2,
+  "right_margin": 0.1494140625,
+  "seed": 420403,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.012369791666666666,
+  "top_row_fill": 0.0
+ },
+ "rt tess hurt.png": {
+  "attempt": 1,
+  "bbox": [
+   161,
+   16,
+   868,
+   1535
+  ],
+  "biggest_component": 0.9978330333859772,
+  "blue_fringe": 0.0029092702169625246,
+  "bottom_margin": 0.0,
+  "character": "tess",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5544281005859375,
+  "emotion": "hurt",
+  "empty": false,
+  "file": "rt tess hurt.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.1572265625,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, shoulder-length iron-grey hair, calm narrow eyes, deep lines around the mouth, dark blue uniform sweater with a worn courier patch, raised inner eyebrows, looking at viewer, parted lips, hurt expression, pained eyes, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "renders": 1,
+  "right_margin": 0.1513671875,
+  "seed": 420403,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.010416666666666666,
+  "top_row_fill": 0.0
+ },
+ "rt tess neutral.png": {
+  "attempt": 1,
+  "bbox": [
+   136,
+   16,
+   880,
+   1535
+  ],
+  "biggest_component": 0.9985043606627431,
+  "blue_fringe": 0.005740092215090911,
+  "bottom_margin": 0.0,
+  "character": "tess",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5241247812906901,
+  "emotion": "neutral",
+  "empty": false,
+  "file": "rt tess neutral.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.1328125,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, shoulder-length iron-grey hair, calm narrow eyes, deep lines around the mouth, dark blue uniform sweater with a worn courier patch, neutral expression, calm face, closed mouth, looking at viewer, giving nothing away, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "renders": 1,
+  "right_margin": 0.1396484375,
+  "seed": 420403,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.010416666666666666,
+  "top_row_fill": 0.0
+ },
+ "rt tess warm.png": {
+  "attempt": 1,
+  "bbox": [
+   162,
+   17,
+   874,
+   1535
+  ],
+  "biggest_component": 0.9988054764311312,
+  "blue_fringe": 0.00236589529220127,
+  "bottom_margin": 0.0,
+  "character": "tess",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5538489023844401,
+  "emotion": "warm",
+  "empty": false,
+  "file": "rt tess warm.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.158203125,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, shoulder-length iron-grey hair, calm narrow eyes, deep lines around the mouth, dark blue uniform sweater with a worn courier patch, soft half smile, gentle smile, eyes slightly closed, warm expression, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "renders": 1,
+  "right_margin": 0.1455078125,
+  "seed": 420403,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.011067708333333334,
+  "top_row_fill": 0.0
+ }
+}

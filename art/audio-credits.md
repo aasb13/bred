@@ -1,0 +1,100 @@
+# Audio credits — sourced music
+
+The novel's four music beds are **sourced**, not generated. Everything else in
+`game/audio/fw/` — the fireworks, the doors, the fluorescent buzz, the footstep,
+the heartbeat — is still synthesised by `art/tools/audio_gen.py`.
+
+This is a deliberate exception to "everything is made by AI" (§1 of AGENTS.md). There is no audio
+model on this machine, and a procedural noise bed under a slow visual novel reads as static rather
+than as music. Every track below is public-domain or attribution-licensed, downloaded once, and
+committed to the repository, so the build still runs fully offline.
+
+| file | title | author | licence | source |
+| --- | --- | --- | --- | --- |
+| `festival.ogg` | Hot Springs Town | Kistol | **CC0 1.0** | <https://opengameart.org/content/hot-springs-town> |
+| `night.ogg` | Oriental Somber | Tozan | **CC0 1.0** | <https://opengameart.org/content/oriental-somber> |
+| `tension.ogg` | Ancient caverns (horror ambient loop) | congusbongus | **CC0 1.0** | <https://opengameart.org/content/ancient-caverns-horror-ambient-loop> |
+| `dawn.ogg` | Kawarayu | Yubatake | **CC BY 4.0** | <https://opengameart.org/content/kawarayu> |
+
+The container has its own four-track score. Which one plays depends on what the machine is doing,
+not on a timer — the mapping lives in `MACHINE_MOODS` in `game/shell/machine.rpy`.
+
+| file | title | author | licence | plays when |
+| --- | --- | --- | --- | --- |
+| `machine_power.ogg` | Claimed by the Void | (OpenGameArt) | **CC0** | the machine shows its own scale, at first boot |
+| `machine_awe.ogg` | Ghosts in the Machine | Ruskerdax | **CC0** | you are made to feel small; the corridors |
+| `machine_awe_deep.ogg` | Deep Space Array | (OpenGameArt) | **CC0** | same, colder and quieter; waking up |
+| `machine_calm.ogg` | Endless Void | (OpenGameArt) | **CC0** | the menu, and any moment it is simply present |
+
+A synthesised machine theme was built first (`machine_theme.py`, now deleted) and rejected: 97% of
+its energy sat below 60 Hz and the remainder was harsh in the upper mids. Recorded here so nobody
+rebuilds it.
+
+## What was done to them
+
+`art/tools/music_prep.py`, one command per track, and it is reproducible:
+
+1. **Loudness** — a single linear gain so the track keeps its own dynamics, targeting
+   **−21 LUFS integrated** with the true peak held at or under −3 dBFS. These play under dialogue,
+   so they sit lower than a music release would.
+2. **Loop seam** — the last two seconds are folded into the first two with an equal-power
+   (`acrossfade`, `qsin`) crossfade and the file is cut so it loops with no click. A composed track
+   almost never loops cleanly end to end, and a click is the one defect a player notices instantly
+   in a quiet scene.
+3. **Encode** — OGG Vorbis, 44.1 kHz stereo, `-q:a 5`.
+
+Measured after processing:
+
+| file | length | LUFS in | gain | LUFS out | true peak | seam ÷ average sample step |
+| --- | --- | --- | --- | --- | --- | --- |
+| `machine_power.ogg` | 193.0 s | −9.9 | −11.1 dB | −21.0 | −10.3 dBFS | 0.01 |
+| `machine_calm.ogg` | 327.2 s | −18.1 | −2.9 dB | −21.1 | −3.5 dBFS | 0.00 |
+| `machine_awe.ogg` | 262.2 s | −21.7 | +0.1 dB | −21.6 | −3.1 dBFS | 0.00 |
+| `machine_awe_deep.ogg` | 101.8 s | −25.4 | +4.4 dB | −21.2 | −5.4 dBFS | 0.24 |
+| `festival.ogg` | 158.0 s | −15.9 | −5.1 dB | −20.9 | −7.1 dBFS | 0.58 |
+| `night.ogg` | 277.2 s | −31.2 | +10.2 dB | −21.1 | −7.6 dBFS | 0.00 |
+| `tension.ogg` | 134.3 s | −13.6 | −7.4 dB | −21.0 | −7.2 dBFS | 0.11 |
+| `dawn.ogg` | 290.7 s | −14.7 | −6.3 dB | −21.0 | −6.4 dBFS | 0.00 |
+
+A seam ratio below 1.0 means the step across the loop point is smaller than a typical sample-to-sample
+step in the music itself — i.e. inaudible. All four are.
+
+## Attribution
+
+Three of the four are CC0, which requires nothing. `dawn.ogg` is **CC BY 4.0** and requires credit,
+which the game gives on its credits screen and here:
+
+> "Kawarayu" by Yubatake, licensed under CC BY 4.0, from OpenGameArt.org. Looped and loudness-normalised.
+
+If this novel is ever distributed, that credit must ship with it, in the game and in the store page.
+
+## Novel #3 — «Рацион»
+
+The freighter had one sound and no music: `hum.ogg`, the drive drone, which is a hull noise rather
+than a score. Three beds were sourced for the three movements of the story — the working ship, the
+severed ship, and the counting of air. All three are CC0, so nothing here needs a credit the game
+cannot give, but they are recorded all the same.
+
+| file | title | author | licence | source | plays when |
+| --- | --- | --- | --- | --- | --- |
+| `hull.ogg` | Harmony in the Mists | Tsorthan Grove | **CC0** | <https://opengameart.org/content/harmony-in-the-mists> | the dock, the galley, the routine watches |
+| `drift.ogg` | Another space background track | yd | **CC0** | <https://opengameart.org/content/another-space-background-track> | after the stern is gone; chapters four and five |
+| `air.ogg` | Contemplation | Joth | **CC0** | <https://opengameart.org/content/contemplation-0> | the last chapter, under the air count |
+
+`hum.ogg` is synthesised, not sourced, and now runs on its own `ambient` channel so a bed can play
+over it; a drive that only ever sounds when no music is playing is not a ship, it is a music cue.
+
+Prepared with the same command and the numbers `music_prep.py` reports:
+
+| file | length | LUFS in | gain | LUFS out | true peak | seam ÷ average sample step |
+| --- | --- | --- | --- | --- | --- | --- |
+| `hull.ogg` | 151.6 s | −16.5 | −4.5 dB | −21.0 | −7.5 dBFS | 0.93 |
+| `drift.ogg` | 132.4 s | −22.3 | −2.5 dB | −24.8 | −2.9 dBFS | 0.03 |
+| `air.ogg` | 116.0 s | −26.8 | +5.8 dB | −21.0 | −6.0 dBFS | 0.52 |
+
+`drift.ogg` lands below the usual −21 LUFS because its true peak sits at −2.9 dBFS: the material is
+dense drone with little headroom, and raising it further would clip the seam. It plays at 0.34 in
+the script, under the radio, so the integrated level is right where it should be.
+
+The `--fade` flag the script documents was never parsed — it always used two seconds. Fixed while
+preparing `air.ogg`, whose two-second seam clicked (ratio 3.8); four seconds brings it to 0.52.

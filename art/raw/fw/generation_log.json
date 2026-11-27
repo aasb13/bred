@@ -1,0 +1,1307 @@
+{
+ "daichi angry.png": {
+  "attempts": 3,
+  "bbox": [
+   115,
+   0,
+   904,
+   1535
+  ],
+  "biggest_component": 0.9999615414198908,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5297438303629557,
+  "empty": false,
+  "file": "daichi angry.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.1123046875,
+  "mods": [
+   "hardplate",
+   "headroom"
+  ],
+  "plate": "blue",
+  "problems": [
+   "the figure touches row 0 \u2014 the head is cut off by the frame"
+  ],
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, cowboy shot, standing, looking at viewer, arms at sides, straight-on front view, centered composition, figure fills the frame from mid-thigh to the top of the head, plain flat solid blue background, no shading on background, uniform flat single colour background, simple background, flat even studio lighting, a little empty space above the head, full head and hair visible, teenage boy, 17 years old, short spiky brown hair, broad shoulders, thick eyebrows, wide mouth, dark green yukata with sleeves pushed up, bare forearms, obi belt, angry, furrowed brow, gritted teeth, glaring",
+  "right_margin": 0.1162109375,
+  "seed": 110404,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "fail",
+  "top_margin": 0.0
+ },
+ "daichi happy.png": {
+  "attempts": 2,
+  "bbox": [
+   0,
+   0,
+   1023,
+   1535
+  ],
+  "biggest_component": 0.9999584743475282,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.4906597137451172,
+  "empty": false,
+  "file": "daichi happy.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.0,
+  "mods": [
+   "headroom"
+  ],
+  "plate": "blue",
+  "problems": [
+   "the figure touches row 0 \u2014 the head is cut off by the frame"
+  ],
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, cowboy shot, standing, looking at viewer, arms at sides, straight-on front view, centered composition, figure fills the frame from mid-thigh to the top of the head, plain flat solid blue background, simple background, flat even studio lighting, a little empty space above the head, full head and hair visible, teenage boy, 17 years old, short spiky brown hair, broad shoulders, thick eyebrows, wide mouth, dark green yukata with sleeves pushed up, bare forearms, obi belt, happy, smile, open mouth, cheerful",
+  "right_margin": 0.0,
+  "seed": 110404,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "fail",
+  "top_margin": 0.0
+ },
+ "daichi neutral.png": {
+  "attempts": 2,
+  "bbox": [
+   118,
+   0,
+   903,
+   1535
+  ],
+  "biggest_component": 1.0,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5195566813151041,
+  "empty": false,
+  "file": "daichi neutral.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.115234375,
+  "mods": [
+   "headroom"
+  ],
+  "plate": "blue",
+  "problems": [
+   "the figure touches row 0 \u2014 the head is cut off by the frame"
+  ],
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, cowboy shot, standing, looking at viewer, arms at sides, straight-on front view, centered composition, figure fills the frame from mid-thigh to the top of the head, plain flat solid blue background, simple background, flat even studio lighting, a little empty space above the head, full head and hair visible, teenage boy, 17 years old, short spiky brown hair, broad shoulders, thick eyebrows, wide mouth, dark green yukata with sleeves pushed up, bare forearms, obi belt, neutral expression, calm face, closed mouth",
+  "right_margin": 0.1171875,
+  "seed": 110404,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "fail",
+  "top_margin": 0.0
+ },
+ "daichi sad.png": {
+  "attempts": 1,
+  "bbox": [
+   143,
+   0,
+   883,
+   1535
+  ],
+  "biggest_component": 0.999979843992502,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5052808125813802,
+  "empty": false,
+  "file": "daichi sad.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.1396484375,
+  "mods": [],
+  "plate": "blue",
+  "problems": [
+   "the figure touches row 0 \u2014 the head is cut off by the frame"
+  ],
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, cowboy shot, standing, looking at viewer, arms at sides, straight-on front view, centered composition, figure fills the frame from mid-thigh to the top of the head, plain flat solid blue background, simple background, flat even studio lighting, teenage boy, 17 years old, short spiky brown hair, broad shoulders, thick eyebrows, wide mouth, dark green yukata with sleeves pushed up, bare forearms, obi belt, sad, frown, downcast eyes, hurt expression",
+  "right_margin": 0.13671875,
+  "seed": 110404,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "fail",
+  "top_margin": 0.0
+ },
+ "daichi serious.png": {
+  "attempts": 2,
+  "bbox": [
+   115,
+   0,
+   904,
+   1535
+  ],
+  "biggest_component": 0.999942527634629,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5318018595377604,
+  "empty": false,
+  "file": "daichi serious.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.1123046875,
+  "mods": [
+   "headroom"
+  ],
+  "plate": "blue",
+  "problems": [
+   "the figure touches row 0 \u2014 the head is cut off by the frame"
+  ],
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, cowboy shot, standing, looking at viewer, arms at sides, straight-on front view, centered composition, figure fills the frame from mid-thigh to the top of the head, plain flat solid blue background, simple background, flat even studio lighting, a little empty space above the head, full head and hair visible, teenage boy, 17 years old, short spiky brown hair, broad shoulders, thick eyebrows, wide mouth, dark green yukata with sleeves pushed up, bare forearms, obi belt, serious expression, closed mouth, determined, jaw set, no smile",
+  "right_margin": 0.1162109375,
+  "seed": 110404,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "fail",
+  "top_margin": 0.0
+ },
+ "daichi shy.png": {
+  "attempts": 2,
+  "bbox": [
+   32,
+   0,
+   964,
+   1535
+  ],
+  "biggest_component": 1.0,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.49628766377766925,
+  "empty": false,
+  "file": "daichi shy.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.03125,
+  "mods": [
+   "headroom"
+  ],
+  "plate": "blue",
+  "problems": [
+   "the figure touches row 0 \u2014 the head is cut off by the frame"
+  ],
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, cowboy shot, standing, looking at viewer, arms at sides, straight-on front view, centered composition, figure fills the frame from mid-thigh to the top of the head, plain flat solid blue background, simple background, flat even studio lighting, a little empty space above the head, full head and hair visible, teenage boy, 17 years old, short spiky brown hair, broad shoulders, thick eyebrows, wide mouth, dark green yukata with sleeves pushed up, bare forearms, obi belt, blushing, embarrassed, looking away, shy smile",
+  "right_margin": 0.0576171875,
+  "seed": 110404,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "fail",
+  "top_margin": 0.0
+ },
+ "daichi surprised.png": {
+  "attempts": 2,
+  "bbox": [
+   111,
+   0,
+   890,
+   1535
+  ],
+  "biggest_component": 0.9999799438427597,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5077711741129557,
+  "empty": false,
+  "file": "daichi surprised.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.1083984375,
+  "mods": [
+   "headroom"
+  ],
+  "plate": "blue",
+  "problems": [
+   "the figure touches row 0 \u2014 the head is cut off by the frame"
+  ],
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, cowboy shot, standing, looking at viewer, arms at sides, straight-on front view, centered composition, figure fills the frame from mid-thigh to the top of the head, plain flat solid blue background, simple background, flat even studio lighting, a little empty space above the head, full head and hair visible, teenage boy, 17 years old, short spiky brown hair, broad shoulders, thick eyebrows, wide mouth, dark green yukata with sleeves pushed up, bare forearms, obi belt, surprised, wide eyes, open mouth, raised eyebrows",
+  "right_margin": 0.1298828125,
+  "seed": 110404,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "fail",
+  "top_margin": 0.0
+ },
+ "daichi thinking.png": {
+  "attempts": 1,
+  "bbox": [
+   100,
+   0,
+   904,
+   1535
+  ],
+  "biggest_component": 1.0,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5026620229085287,
+  "empty": false,
+  "file": "daichi thinking.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.09765625,
+  "mods": [],
+  "plate": "blue",
+  "problems": [
+   "the figure touches row 0 \u2014 the head is cut off by the frame"
+  ],
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, cowboy shot, standing, looking at viewer, arms at sides, straight-on front view, centered composition, figure fills the frame from mid-thigh to the top of the head, plain flat solid blue background, simple background, flat even studio lighting, teenage boy, 17 years old, short spiky brown hair, broad shoulders, thick eyebrows, wide mouth, dark green yukata with sleeves pushed up, bare forearms, obi belt, thinking, hand on chin, looking up, serious expression",
+  "right_margin": 0.1162109375,
+  "seed": 110404,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "fail",
+  "top_margin": 0.0
+ },
+ "hinata angry.png": {
+  "bbox": [
+   87,
+   44,
+   929,
+   1535
+  ],
+  "biggest_component": 0.9959869087508767,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5226891835530599,
+  "empty": false,
+  "file": "hinata angry.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.0849609375,
+  "right_margin": 0.091796875,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "skipped",
+  "top_margin": 0.028645833333333332,
+  "top_row_fill": 0.0
+ },
+ "hinata happy.png": {
+  "bbox": [
+   23,
+   22,
+   1006,
+   1535
+  ],
+  "biggest_component": 0.9946868991751255,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.4922809600830078,
+  "empty": false,
+  "file": "hinata happy.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.0224609375,
+  "right_margin": 0.0166015625,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "skipped",
+  "top_margin": 0.014322916666666666,
+  "top_row_fill": 0.0
+ },
+ "hinata neutral.png": {
+  "bbox": [
+   73,
+   44,
+   930,
+   1535
+  ],
+  "biggest_component": 0.998304282672135,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5163129170735677,
+  "empty": false,
+  "file": "hinata neutral.png",
+  "green_fringe": 2.4627812188304254e-06,
+  "has_alpha": true,
+  "left_margin": 0.0712890625,
+  "right_margin": 0.0908203125,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "skipped",
+  "top_margin": 0.028645833333333332,
+  "top_row_fill": 0.0
+ },
+ "hinata pale.png": {
+  "bbox": [
+   108,
+   10,
+   891,
+   1535
+  ],
+  "biggest_component": 0.9979209546976029,
+  "blue_fringe": 1.946941938297516e-05,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.48983192443847656,
+  "empty": false,
+  "file": "hinata pale.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.10546875,
+  "right_margin": 0.12890625,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "skipped",
+  "top_margin": 0.006510416666666667,
+  "top_row_fill": 0.0
+ },
+ "hinata sad.png": {
+  "bbox": [
+   95,
+   35,
+   932,
+   1535
+  ],
+  "biggest_component": 0.9948493834868113,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5220197041829427,
+  "empty": false,
+  "file": "hinata sad.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.0927734375,
+  "right_margin": 0.0888671875,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "skipped",
+  "top_margin": 0.022786458333333332,
+  "top_row_fill": 0.0
+ },
+ "hinata shy.png": {
+  "bbox": [
+   21,
+   35,
+   1004,
+   1535
+  ],
+  "biggest_component": 0.9965870307167235,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.4926993052164714,
+  "empty": false,
+  "file": "hinata shy.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.0205078125,
+  "right_margin": 0.0185546875,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "skipped",
+  "top_margin": 0.022786458333333332,
+  "top_row_fill": 0.0
+ },
+ "hinata surprised.png": {
+  "bbox": [
+   16,
+   20,
+   1010,
+   1535
+  ],
+  "biggest_component": 0.9978806148274656,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.49385960896809894,
+  "empty": false,
+  "file": "hinata surprised.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.015625,
+  "right_margin": 0.0126953125,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "skipped",
+  "top_margin": 0.013020833333333334,
+  "top_row_fill": 0.0
+ },
+ "hinata thinking.png": {
+  "bbox": [
+   150,
+   58,
+   887,
+   1535
+  ],
+  "biggest_component": 0.9978200470185937,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.4760691324869792,
+  "empty": false,
+  "file": "hinata thinking.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.146484375,
+  "right_margin": 0.1328125,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "skipped",
+  "top_margin": 0.037760416666666664,
+  "top_row_fill": 0.0
+ },
+ "kaede angry.png": {
+  "bbox": [
+   77,
+   7,
+   948,
+   1535
+  ],
+  "biggest_component": 0.9968942445915489,
+  "blue_fringe": 0.0016924787220954371,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5736204783121744,
+  "empty": false,
+  "file": "kaede angry.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.0751953125,
+  "right_margin": 0.0732421875,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "skipped",
+  "top_margin": 0.004557291666666667,
+  "top_row_fill": 0.0
+ },
+ "kaede happy.png": {
+  "bbox": [
+   19,
+   7,
+   993,
+   1535
+  ],
+  "biggest_component": 0.996961481777988,
+  "blue_fringe": 0.00023985449585085824,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5592981974283854,
+  "empty": false,
+  "file": "kaede happy.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.0185546875,
+  "right_margin": 0.029296875,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "skipped",
+  "top_margin": 0.004557291666666667,
+  "top_row_fill": 0.0
+ },
+ "kaede neutral.png": {
+  "bbox": [
+   74,
+   5,
+   949,
+   1535
+  ],
+  "biggest_component": 0.9991483321504613,
+  "blue_fringe": 0.00369065016824534,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5738264719645182,
+  "empty": false,
+  "file": "kaede neutral.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.072265625,
+  "right_margin": 0.072265625,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "skipped",
+  "top_margin": 0.0032552083333333335,
+  "top_row_fill": 0.0
+ },
+ "kaede sad.png": {
+  "bbox": [
+   83,
+   7,
+   943,
+   1535
+  ],
+  "biggest_component": 0.998457682668209,
+  "blue_fringe": 7.219237298517649e-05,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5812479654947916,
+  "empty": false,
+  "file": "kaede sad.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.0810546875,
+  "right_margin": 0.078125,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "skipped",
+  "top_margin": 0.004557291666666667,
+  "top_row_fill": 0.0
+ },
+ "kaede shy.png": {
+  "attempts": 1,
+  "bbox": [
+   76,
+   0,
+   926,
+   1535
+  ],
+  "biggest_component": 0.9942352920372761,
+  "blue_fringe": 7.081134309202156e-05,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5746269226074219,
+  "empty": false,
+  "file": "kaede shy.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.07421875,
+  "mods": [],
+  "plate": "green",
+  "problems": [
+   "17% of the top row is opaque \u2014 the head is cut through by the frame"
+  ],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, cowboy shot, standing, looking at viewer, arms at sides, straight-on front view, centered composition, figure fills the frame from mid-thigh to the top of the head, plain flat solid green background, simple background, flat even studio lighting, teenage girl, 17 years old, long straight black hair, thin silver-framed glasses, narrow sharp eyes, upright posture, deep indigo yukata with faint asanoha pattern, obi belt, blushing, embarrassed, looking away, shy smile",
+  "right_margin": 0.0947265625,
+  "seed": 110403,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "fail",
+  "top_margin": 0.0,
+  "top_row_fill": 0.173828125
+ },
+ "kaede surprised.png": {
+  "bbox": [
+   71,
+   6,
+   932,
+   1535
+  ],
+  "biggest_component": 0.9898006650242062,
+  "blue_fringe": 0.002976203281030173,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5910924275716146,
+  "empty": false,
+  "file": "kaede surprised.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.0693359375,
+  "right_margin": 0.0888671875,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "skipped",
+  "top_margin": 0.00390625,
+  "top_row_fill": 0.0
+ },
+ "kaede thinking.png": {
+  "bbox": [
+   45,
+   18,
+   982,
+   1535
+  ],
+  "biggest_component": 0.987467539799029,
+  "blue_fringe": 0.0006872392015337769,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.54119873046875,
+  "empty": false,
+  "file": "kaede thinking.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.0439453125,
+  "right_margin": 0.0400390625,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "skipped",
+  "top_margin": 0.01171875,
+  "top_row_fill": 0.0
+ },
+ "mio angry.png": {
+  "attempts": 1,
+  "bbox": [
+   118,
+   11,
+   908,
+   1535
+  ],
+  "biggest_component": 0.9980042263442123,
+  "blue_fringe": 9.405453208481031e-05,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5204989115397135,
+  "empty": false,
+  "file": "mio angry.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.115234375,
+  "mods": [],
+  "plate": "green",
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, cowboy shot, standing, looking at viewer, arms at sides, straight-on front view, centered composition, figure fills the frame from mid-thigh to the top of the head, plain flat solid green background, simple background, flat even studio lighting, young girl, 10 years old, short black hair with a small white hairpin, large dark eyes, small frame, pale yellow yukata with tiny floral print, obi belt, angry, furrowed brow, gritted teeth, glaring",
+  "right_margin": 0.1123046875,
+  "seed": 110405,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.007161458333333333,
+  "top_row_fill": 0.0
+ },
+ "mio happy.png": {
+  "attempts": 1,
+  "bbox": [
+   21,
+   25,
+   1023,
+   1535
+  ],
+  "biggest_component": 0.997008547008547,
+  "blue_fringe": 0.00014110558129778997,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5001354217529297,
+  "empty": false,
+  "file": "mio happy.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.0205078125,
+  "mods": [],
+  "plate": "green",
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, cowboy shot, standing, looking at viewer, arms at sides, straight-on front view, centered composition, figure fills the frame from mid-thigh to the top of the head, plain flat solid green background, simple background, flat even studio lighting, young girl, 10 years old, short black hair with a small white hairpin, large dark eyes, small frame, pale yellow yukata with tiny floral print, obi belt, happy, smile, open mouth, cheerful",
+  "right_margin": 0.0,
+  "seed": 110405,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.016276041666666668,
+  "top_row_fill": 0.0
+ },
+ "mio neutral.png": {
+  "attempts": 1,
+  "bbox": [
+   115,
+   6,
+   909,
+   1535
+  ],
+  "biggest_component": 0.9988960078856579,
+  "blue_fringe": 0.0006744474269461439,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5165843963623047,
+  "empty": false,
+  "file": "mio neutral.png",
+  "green_fringe": 2.4614869596574596e-06,
+  "has_alpha": true,
+  "left_margin": 0.1123046875,
+  "mods": [],
+  "plate": "green",
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, cowboy shot, standing, looking at viewer, arms at sides, straight-on front view, centered composition, figure fills the frame from mid-thigh to the top of the head, plain flat solid green background, simple background, flat even studio lighting, young girl, 10 years old, short black hair with a small white hairpin, large dark eyes, small frame, pale yellow yukata with tiny floral print, obi belt, neutral expression, calm face, closed mouth",
+  "right_margin": 0.111328125,
+  "seed": 110405,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.00390625,
+  "top_row_fill": 0.0
+ },
+ "mio sad.png": {
+  "attempts": 1,
+  "bbox": [
+   115,
+   15,
+   898,
+   1535
+  ],
+  "biggest_component": 0.9970556850966289,
+  "blue_fringe": 1.605039329636804e-05,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5149517059326172,
+  "empty": false,
+  "file": "mio sad.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.1123046875,
+  "mods": [],
+  "plate": "green",
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, cowboy shot, standing, looking at viewer, arms at sides, straight-on front view, centered composition, figure fills the frame from mid-thigh to the top of the head, plain flat solid green background, simple background, flat even studio lighting, young girl, 10 years old, short black hair with a small white hairpin, large dark eyes, small frame, pale yellow yukata with tiny floral print, obi belt, sad, frown, downcast eyes, hurt expression",
+  "right_margin": 0.1220703125,
+  "seed": 110405,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.009765625,
+  "top_row_fill": 0.0
+ },
+ "mio shy.png": {
+  "attempts": 1,
+  "bbox": [
+   49,
+   11,
+   957,
+   1535
+  ],
+  "biggest_component": 0.9954440076605181,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "components": 2,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5047346750895182,
+  "empty": false,
+  "file": "mio shy.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.0478515625,
+  "mods": [],
+  "plate": "green",
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, cowboy shot, standing, looking at viewer, arms at sides, straight-on front view, centered composition, figure fills the frame from mid-thigh to the top of the head, plain flat solid green background, simple background, flat even studio lighting, young girl, 10 years old, short black hair with a small white hairpin, large dark eyes, small frame, pale yellow yukata with tiny floral print, obi belt, blushing, embarrassed, looking away, shy smile",
+  "right_margin": 0.064453125,
+  "seed": 110405,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.007161458333333333,
+  "top_row_fill": 0.0
+ },
+ "mio surprised.png": {
+  "attempts": 1,
+  "bbox": [
+   41,
+   24,
+   979,
+   1535
+  ],
+  "biggest_component": 0.9906030855539972,
+  "blue_fringe": 1.2502375451335754e-06,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5085296630859375,
+  "empty": false,
+  "file": "mio surprised.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.0400390625,
+  "mods": [],
+  "plate": "green",
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, cowboy shot, standing, looking at viewer, arms at sides, straight-on front view, centered composition, figure fills the frame from mid-thigh to the top of the head, plain flat solid green background, simple background, flat even studio lighting, young girl, 10 years old, short black hair with a small white hairpin, large dark eyes, small frame, pale yellow yukata with tiny floral print, obi belt, surprised, wide eyes, open mouth, raised eyebrows",
+  "right_margin": 0.04296875,
+  "seed": 110405,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.015625,
+  "top_row_fill": 0.0
+ },
+ "mio thinking.png": {
+  "attempts": 1,
+  "bbox": [
+   85,
+   28,
+   897,
+   1535
+  ],
+  "biggest_component": 0.989243533430942,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "components": 3,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5217107137044271,
+  "empty": false,
+  "file": "mio thinking.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.0830078125,
+  "mods": [],
+  "plate": "green",
+  "problems": [
+   "3 separate blobs \u2014 more than one figure, or a bad key"
+  ],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, cowboy shot, standing, looking at viewer, arms at sides, straight-on front view, centered composition, figure fills the frame from mid-thigh to the top of the head, plain flat solid green background, simple background, flat even studio lighting, young girl, 10 years old, short black hair with a small white hairpin, large dark eyes, small frame, pale yellow yukata with tiny floral print, obi belt, thinking, hand on chin, looking up, serious expression",
+  "right_margin": 0.123046875,
+  "seed": 110405,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "fail",
+  "top_margin": 0.018229166666666668,
+  "top_row_fill": 0.0
+ },
+ "ren angry.png": {
+  "bbox": [
+   98,
+   24,
+   921,
+   1535
+  ],
+  "biggest_component": 0.9998197584763583,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5084362030029297,
+  "empty": false,
+  "file": "ren angry.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.095703125,
+  "right_margin": 0.099609375,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "skipped",
+  "top_margin": 0.015625,
+  "top_row_fill": 0.0
+ },
+ "ren happy.png": {
+  "bbox": [
+   19,
+   5,
+   999,
+   1535
+  ],
+  "biggest_component": 0.9997383990018915,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5059197743733724,
+  "empty": false,
+  "file": "ren happy.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.0185546875,
+  "right_margin": 0.0234375,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "skipped",
+  "top_margin": 0.0032552083333333335,
+  "top_row_fill": 0.0
+ },
+ "ren neutral.png": {
+  "bbox": [
+   103,
+   15,
+   922,
+   1535
+  ],
+  "biggest_component": 0.9998002476928608,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5096975962320963,
+  "empty": false,
+  "file": "ren neutral.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.1005859375,
+  "right_margin": 0.0986328125,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "skipped",
+  "top_margin": 0.009765625,
+  "top_row_fill": 0.0
+ },
+ "ren sad.png": {
+  "bbox": [
+   108,
+   15,
+   914,
+   1535
+  ],
+  "biggest_component": 0.9998784957777282,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5029335021972656,
+  "empty": false,
+  "file": "ren sad.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.10546875,
+  "right_margin": 0.1064453125,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "skipped",
+  "top_margin": 0.009765625,
+  "top_row_fill": 0.0
+ },
+ "ren shy.png": {
+  "bbox": [
+   115,
+   4,
+   904,
+   1535
+  ],
+  "biggest_component": 0.9999148193104623,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.4782250722249349,
+  "empty": false,
+  "file": "ren shy.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.1123046875,
+  "right_margin": 0.1162109375,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "skipped",
+  "top_margin": 0.0026041666666666665,
+  "top_row_fill": 0.0
+ },
+ "ren surprised.png": {
+  "bbox": [
+   103,
+   4,
+   918,
+   1535
+  ],
+  "biggest_component": 0.9992441575420821,
+  "blue_fringe": 6.757661339164472e-05,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.4986413319905599,
+  "empty": false,
+  "file": "ren surprised.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.1005859375,
+  "right_margin": 0.1025390625,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "skipped",
+  "top_margin": 0.0026041666666666665,
+  "top_row_fill": 0.0
+ },
+ "ren thinking.png": {
+  "bbox": [
+   159,
+   11,
+   911,
+   1535
+  ],
+  "biggest_component": 0.9998441812839463,
+  "blue_fringe": 1.38934042452686e-05,
+  "bottom_margin": 0.0,
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.4576148986816406,
+  "empty": false,
+  "file": "ren thinking.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "left_margin": 0.1552734375,
+  "right_margin": 0.109375,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "skipped",
+  "top_margin": 0.007161458333333333,
+  "top_row_fill": 0.0
+ }
+}

@@ -1,0 +1,844 @@
+{
+ "tk aya guarded.png": {
+  "attempt": 1,
+  "bbox": [
+   178,
+   12,
+   837,
+   1535
+  ],
+  "biggest_component": 0.9988658559637074,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "character": "aya",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.48485883076985675,
+  "emotion": "guarded",
+  "empty": false,
+  "file": "tk aya guarded.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "key": {
+   "tolerance": 0.2
+  },
+  "left_margin": 0.173828125,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, soft round face, light brown chin-length hair, warm hazel eyes, oversized cream knit sweater, small silver pendant, lips pressed together, closed mouth, looking away, chin down, guarded expression, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "rekeyed": true,
+  "right_margin": 0.181640625,
+  "seed": 120401,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.0078125,
+  "top_row_fill": 0.0
+ },
+ "tk aya hurt.png": {
+  "attempt": 1,
+  "bbox": [
+   125,
+   11,
+   860,
+   1535
+  ],
+  "biggest_component": 0.9991728872438536,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "character": "aya",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.4924456278483073,
+  "emotion": "hurt",
+  "empty": false,
+  "file": "tk aya hurt.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "key": {
+   "tolerance": 0.2
+  },
+  "left_margin": 0.1220703125,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, soft round face, light brown chin-length hair, warm hazel eyes, oversized cream knit sweater, small silver pendant, raised inner eyebrows, looking at viewer, parted lips, hurt expression, pained eyes, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "rekeyed": true,
+  "right_margin": 0.1591796875,
+  "seed": 120401,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.007161458333333333,
+  "top_row_fill": 0.0
+ },
+ "tk aya neutral.png": {
+  "attempt": 1,
+  "bbox": [
+   132,
+   11,
+   846,
+   1535
+  ],
+  "biggest_component": 0.9988249611817533,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "character": "aya",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.4855200449625651,
+  "emotion": "neutral",
+  "empty": false,
+  "file": "tk aya neutral.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "key": {
+   "tolerance": 0.2
+  },
+  "left_margin": 0.12890625,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, soft round face, light brown chin-length hair, warm hazel eyes, oversized cream knit sweater, small silver pendant, neutral expression, calm face, closed mouth, looking at viewer, giving nothing away, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "rekeyed": true,
+  "right_margin": 0.1728515625,
+  "seed": 120401,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.007161458333333333,
+  "top_row_fill": 0.0
+ },
+ "tk aya warm.png": {
+  "attempt": 1,
+  "bbox": [
+   13,
+   12,
+   1001,
+   1535
+  ],
+  "biggest_component": 0.9992710508688286,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "character": "aya",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5169092814127604,
+  "emotion": "warm",
+  "empty": false,
+  "file": "tk aya warm.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "key": {
+   "tolerance": 0.2
+  },
+  "left_margin": 0.0126953125,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, soft round face, light brown chin-length hair, warm hazel eyes, oversized cream knit sweater, small silver pendant, soft half smile, gentle smile, eyes slightly closed, warm expression, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "rekeyed": true,
+  "right_margin": 0.021484375,
+  "seed": 120401,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.0078125,
+  "top_row_fill": 0.0
+ },
+ "tk kana guarded.png": {
+  "attempt": 1,
+  "bbox": [
+   110,
+   22,
+   905,
+   1535
+  ],
+  "biggest_component": 0.9996658929450658,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "character": "kana",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5791708628336588,
+  "emotion": "guarded",
+  "empty": false,
+  "file": "tk kana guarded.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "key": {
+   "tolerance": 0.2
+  },
+  "left_margin": 0.107421875,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, long dark chestnut hair tied low, calm narrow eyes, camel wool coat over a black turtleneck, upright posture, lips pressed together, closed mouth, looking away, chin down, guarded expression, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "rekeyed": true,
+  "right_margin": 0.115234375,
+  "seed": 120403,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.014322916666666666,
+  "top_row_fill": 0.0
+ },
+ "tk kana hurt.png": {
+  "attempt": 2,
+  "bbox": [
+   122,
+   21,
+   897,
+   1535
+  ],
+  "biggest_component": 0.9996398732353788,
+  "blue_fringe": 0.0008908680964743867,
+  "bottom_margin": 0.0,
+  "character": "kana",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5659376780192057,
+  "emotion": "hurt",
+  "empty": false,
+  "file": "tk kana hurt.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "key": {
+   "tolerance": 0.2
+  },
+  "left_margin": 0.119140625,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, long dark chestnut hair tied low, calm narrow eyes, camel wool coat over a black turtleneck, upright posture, raised inner eyebrows, looking at viewer, parted lips, hurt expression, pained eyes, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "rekeyed": true,
+  "right_margin": 0.123046875,
+  "seed": 120404,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.013671875,
+  "top_row_fill": 0.0
+ },
+ "tk kana neutral.png": {
+  "attempt": 1,
+  "bbox": [
+   61,
+   22,
+   951,
+   1535
+  ],
+  "biggest_component": 0.9997213611507785,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "character": "kana",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5846436818440756,
+  "emotion": "neutral",
+  "empty": false,
+  "file": "tk kana neutral.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "key": {
+   "tolerance": 0.2
+  },
+  "left_margin": 0.0595703125,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, long dark chestnut hair tied low, calm narrow eyes, camel wool coat over a black turtleneck, upright posture, neutral expression, calm face, closed mouth, looking at viewer, giving nothing away, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "rekeyed": true,
+  "right_margin": 0.0703125,
+  "seed": 120403,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.014322916666666666,
+  "top_row_fill": 0.0
+ },
+ "tk kana warm.png": {
+  "attempt": 1,
+  "bbox": [
+   167,
+   24,
+   849,
+   1535
+  ],
+  "biggest_component": 0.9999810095332143,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "character": "kana",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5362281799316406,
+  "emotion": "warm",
+  "empty": false,
+  "file": "tk kana warm.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "key": {
+   "tolerance": 0.2
+  },
+  "left_margin": 0.1630859375,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, long dark chestnut hair tied low, calm narrow eyes, camel wool coat over a black turtleneck, upright posture, soft half smile, gentle smile, eyes slightly closed, warm expression, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "rekeyed": true,
+  "right_margin": 0.169921875,
+  "seed": 120403,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.015625,
+  "top_row_fill": 0.0
+ },
+ "tk nao guarded.png": {
+  "attempt": 1,
+  "bbox": [
+   195,
+   28,
+   824,
+   1535
+  ],
+  "biggest_component": 0.9994260413250246,
+  "blue_fringe": 0.0005224058325074711,
+  "bottom_margin": 0.0,
+  "character": "nao",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.4965476989746094,
+  "emotion": "guarded",
+  "empty": false,
+  "file": "tk nao guarded.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "key": {
+   "tolerance": 0.2
+  },
+  "left_margin": 0.1904296875,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, straight black hair to the shoulders with a blunt fringe, pale skin, downturned eyes, long pale blue cardigan, small frame, lips pressed together, closed mouth, looking away, chin down, guarded expression, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "rekeyed": true,
+  "right_margin": 0.1943359375,
+  "seed": 120405,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.018229166666666668,
+  "top_row_fill": 0.0
+ },
+ "tk nao hurt.png": {
+  "attempt": 1,
+  "bbox": [
+   195,
+   28,
+   826,
+   1535
+  ],
+  "biggest_component": 0.998330992652297,
+  "blue_fringe": 0.0013800664975820217,
+  "bottom_margin": 0.0,
+  "character": "nao",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.4998486836751302,
+  "emotion": "hurt",
+  "empty": false,
+  "file": "tk nao hurt.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "key": {
+   "tolerance": 0.2
+  },
+  "left_margin": 0.1904296875,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, straight black hair to the shoulders with a blunt fringe, pale skin, downturned eyes, long pale blue cardigan, small frame, raised inner eyebrows, looking at viewer, parted lips, hurt expression, pained eyes, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "rekeyed": true,
+  "right_margin": 0.1923828125,
+  "seed": 120405,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.018229166666666668,
+  "top_row_fill": 0.0
+ },
+ "tk nao neutral.png": {
+  "attempt": 1,
+  "bbox": [
+   122,
+   31,
+   862,
+   1535
+  ],
+  "biggest_component": 0.9979179117425921,
+  "blue_fringe": 0.00010353138325151144,
+  "bottom_margin": 0.0,
+  "character": "nao",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5281232198079427,
+  "emotion": "neutral",
+  "empty": false,
+  "file": "tk nao neutral.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "key": {
+   "tolerance": 0.2
+  },
+  "left_margin": 0.119140625,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, straight black hair to the shoulders with a blunt fringe, pale skin, downturned eyes, long pale blue cardigan, small frame, neutral expression, calm face, closed mouth, looking at viewer, giving nothing away, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "rekeyed": true,
+  "right_margin": 0.1572265625,
+  "seed": 120405,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.020182291666666668,
+  "top_row_fill": 0.0
+ },
+ "tk nao warm.png": {
+  "attempt": 1,
+  "bbox": [
+   184,
+   31,
+   836,
+   1535
+  ],
+  "biggest_component": 0.9990567005024095,
+  "blue_fringe": 2.5602392287535346e-06,
+  "bottom_margin": 0.0,
+  "character": "nao",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.4966589609781901,
+  "emotion": "warm",
+  "empty": false,
+  "file": "tk nao warm.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "key": {
+   "tolerance": 0.2
+  },
+  "left_margin": 0.1796875,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, straight black hair to the shoulders with a blunt fringe, pale skin, downturned eyes, long pale blue cardigan, small frame, soft half smile, gentle smile, eyes slightly closed, warm expression, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "rekeyed": true,
+  "right_margin": 0.1826171875,
+  "seed": 120405,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.020182291666666668,
+  "top_row_fill": 0.0
+ },
+ "tk rin guarded.png": {
+  "attempt": 3,
+  "bbox": [
+   12,
+   14,
+   998,
+   1535
+  ],
+  "biggest_component": 0.9995228275873822,
+  "blue_fringe": 4.682983315807623e-05,
+  "bottom_margin": 0.0,
+  "character": "rin",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5973637898763021,
+  "emotion": "guarded",
+  "empty": false,
+  "file": "tk rin guarded.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "key": {
+   "tolerance": 0.2
+  },
+  "left_margin": 0.01171875,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, sharp jaw, short black hair tucked behind one ear, dark eyes, black hoodie under a grey jacket, small silver earring, faint scar on one eyebrow, lips pressed together, closed mouth, looking away, chin down, guarded expression, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "rekeyed": true,
+  "right_margin": 0.0244140625,
+  "seed": 120404,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.009114583333333334,
+  "top_row_fill": 0.0
+ },
+ "tk rin hurt.png": {
+  "attempt": 3,
+  "bbox": [
+   11,
+   14,
+   1016,
+   1535
+  ],
+  "biggest_component": 0.9993401015228427,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "character": "rin",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.6015656789143881,
+  "emotion": "hurt",
+  "empty": false,
+  "file": "tk rin hurt.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "key": {
+   "tolerance": 0.2
+  },
+  "left_margin": 0.0107421875,
+  "problems": [
+   "figure covers 60.2% of the frame \u2014 expected 8-60%"
+  ],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, sharp jaw, short black hair tucked behind one ear, dark eyes, black hoodie under a grey jacket, small silver earring, faint scar on one eyebrow, raised inner eyebrows, looking at viewer, parted lips, hurt expression, pained eyes, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "rekeyed": true,
+  "right_margin": 0.0068359375,
+  "seed": 120404,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "fail",
+  "top_margin": 0.009114583333333334,
+  "top_row_fill": 0.0
+ },
+ "tk rin neutral.png": {
+  "attempt": 3,
+  "bbox": [
+   21,
+   14,
+   987,
+   1535
+  ],
+  "biggest_component": 0.9999488080814976,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "character": "rin",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5959434509277344,
+  "emotion": "neutral",
+  "empty": false,
+  "file": "tk rin neutral.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "key": {
+   "tolerance": 0.2
+  },
+  "left_margin": 0.0205078125,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, sharp jaw, short black hair tucked behind one ear, dark eyes, black hoodie under a grey jacket, small silver earring, faint scar on one eyebrow, neutral expression, calm face, closed mouth, looking at viewer, giving nothing away, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "rekeyed": true,
+  "right_margin": 0.03515625,
+  "seed": 120404,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.009114583333333334,
+  "top_row_fill": 0.0
+ },
+ "tk rin warm.png": {
+  "attempt": 1,
+  "bbox": [
+   39,
+   27,
+   965,
+   1535
+  ],
+  "biggest_component": 1.0,
+  "blue_fringe": 1.2979806665779713e-05,
+  "bottom_margin": 0.0,
+  "character": "rin",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5877895355224609,
+  "emotion": "warm",
+  "empty": false,
+  "file": "tk rin warm.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "key": {
+   "tolerance": 0.2
+  },
+  "left_margin": 0.0380859375,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, sharp jaw, short black hair tucked behind one ear, dark eyes, black hoodie under a grey jacket, small silver earring, faint scar on one eyebrow, soft half smile, gentle smile, eyes slightly closed, warm expression, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "rekeyed": true,
+  "right_margin": 0.056640625,
+  "seed": 120402,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.017578125,
+  "top_row_fill": 0.0
+ },
+ "tk yuki guarded.png": {
+  "attempt": 1,
+  "bbox": [
+   53,
+   33,
+   969,
+   1535
+  ],
+  "biggest_component": 0.9998853167169999,
+  "blue_fringe": 0.00029014093924472614,
+  "bottom_margin": 0.0,
+  "character": "yuki",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5324834187825521,
+  "emotion": "guarded",
+  "empty": false,
+  "file": "tk yuki guarded.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "key": {
+   "tolerance": 0.2
+  },
+  "left_margin": 0.0517578125,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, short copper hair with a bright clip, wide eyes, oversized navy varsity jacket, headphones around the neck, lips pressed together, closed mouth, looking away, chin down, guarded expression, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "rekeyed": true,
+  "right_margin": 0.052734375,
+  "seed": 120404,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.021484375,
+  "top_row_fill": 0.0
+ },
+ "tk yuki hurt.png": {
+  "attempt": 1,
+  "bbox": [
+   107,
+   27,
+   912,
+   1535
+  ],
+  "biggest_component": 0.9998183616218289,
+  "blue_fringe": 3.278320592014263e-05,
+  "bottom_margin": 0.0,
+  "character": "yuki",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5042324066162109,
+  "emotion": "hurt",
+  "empty": false,
+  "file": "tk yuki hurt.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "key": {
+   "tolerance": 0.2
+  },
+  "left_margin": 0.1044921875,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, short copper hair with a bright clip, wide eyes, oversized navy varsity jacket, headphones around the neck, raised inner eyebrows, looking at viewer, parted lips, hurt expression, pained eyes, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "rekeyed": true,
+  "right_margin": 0.1083984375,
+  "seed": 120404,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.017578125,
+  "top_row_fill": 0.0
+ },
+ "tk yuki neutral.png": {
+  "attempt": 1,
+  "bbox": [
+   92,
+   32,
+   921,
+   1535
+  ],
+  "biggest_component": 0.9996248173452865,
+  "blue_fringe": 5.6728632420660074e-05,
+  "bottom_margin": 0.0,
+  "character": "yuki",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5155423482259115,
+  "emotion": "neutral",
+  "empty": false,
+  "file": "tk yuki neutral.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "key": {
+   "tolerance": 0.2
+  },
+  "left_margin": 0.08984375,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, short copper hair with a bright clip, wide eyes, oversized navy varsity jacket, headphones around the neck, neutral expression, calm face, closed mouth, looking at viewer, giving nothing away, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "rekeyed": true,
+  "right_margin": 0.099609375,
+  "seed": 120404,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.020833333333333332,
+  "top_row_fill": 0.0
+ },
+ "tk yuki warm.png": {
+  "attempt": 1,
+  "bbox": [
+   94,
+   29,
+   931,
+   1535
+  ],
+  "biggest_component": 0.9997979022250965,
+  "blue_fringe": 0.0,
+  "bottom_margin": 0.0,
+  "character": "yuki",
+  "components": 1,
+  "corners": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "coverage": 0.5036678314208984,
+  "emotion": "warm",
+  "empty": false,
+  "file": "tk yuki warm.png",
+  "green_fringe": 0.0,
+  "has_alpha": true,
+  "key": {
+   "tolerance": 0.2
+  },
+  "left_margin": 0.091796875,
+  "problems": [],
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, short copper hair with a bright clip, wide eyes, oversized navy varsity jacket, headphones around the neck, soft half smile, gentle smile, eyes slightly closed, warm expression, cowboy shot, facing viewer, standing, green background, plain flat solid green background, simple background, flat even studio lighting",
+  "rekeyed": true,
+  "right_margin": 0.08984375,
+  "seed": 120404,
+  "size": [
+   1024,
+   1536
+  ],
+  "status": "ok",
+  "top_margin": 0.018880208333333332,
+  "top_row_fill": 0.0
+ }
+}

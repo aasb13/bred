@@ -1,0 +1,222 @@
+{
+ "bg rt aft.png": {
+  "attempt": 3,
+  "ceiling": 0.25,
+  "dark_fraction": 0.0001,
+  "file": "bg rt aft.png",
+  "mean_lum": 0.2723,
+  "mean_sat": 0.1105,
+  "p95_lum": 0.4713,
+  "problems": [
+   "mean luminance 0.272 is too bright for a night story (max 0.25)"
+  ],
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, the interior of the torn-off stern half of a cargo ship, a dark compartment with ripped cables hanging from the ceiling, torn bulkheads open to space, sparks falling from a broken panel, scattered crates and a buckled hatch, grey painted metal panels, rivets, thick pipes and ducting along the walls, seams patched with grey duct tape, scuffed plastic, worn handrails, one failing cold blue-white strip lamp far at the end, the near half of the compartment almost black, sparks throwing small orange flashes, the compartment is dark and cold, the lamp light stops a few metres in and the rest of the frame is shadow",
+  "render_s": 48.0,
+  "seed": 420104,
+  "size": [
+   1920,
+   1080
+  ],
+  "status": "fail"
+ },
+ "bg rt bridge.png": {
+  "attempt": 1,
+  "ceiling": 0.36,
+  "dark_fraction": 0.0145,
+  "file": "bg rt bridge.png",
+  "mean_lum": 0.3452,
+  "mean_sat": 0.1466,
+  "p95_lum": 0.5676,
+  "problems": [],
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, the cramped cockpit of a small cargo hauler, two worn padded seats, a low console of scratched buttons and toggle switches, a wide viewport looking out into darkness, a tin mug screwed to the panel, cables taped along the window frame, grey painted metal panels, rivets, thick pipes and ducting along the walls, seams patched with grey duct tape, scuffed plastic, worn handrails, warm yellow light from a single overhead bulb and the dim green glow of the console, outside the viewport almost black with a few faint stars, the cabin is small and warm, every surface grey and dented, the darkness outside reads as a wall",
+  "render_s": 50.0,
+  "seed": 420102,
+  "size": [
+   1920,
+   1080
+  ],
+  "status": "ok"
+ },
+ "bg rt bunk.png": {
+  "attempt": 1,
+  "ceiling": 0.3,
+  "dark_fraction": 0.1733,
+  "file": "bg rt bunk.png",
+  "mean_lum": 0.25,
+  "mean_sat": 0.12,
+  "p95_lum": 0.4823,
+  "problems": [],
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, a cramped two-person cabin on a cargo ship, two stacked bunk beds with thin mattresses, a thin curtain half drawn, a small night light on the wall, boots left on the deck, a hatch in the ceiling, grey painted metal panels, rivets, thick pipes and ducting along the walls, seams patched with grey duct tape, scuffed plastic, worn handrails, one small warm night light on the wall beside the upper bunk, everything else in the cabin dark, the cabin is tiny and warm, only the bunks and the deck near the light are visible, the corners are black",
+  "render_s": 56.2,
+  "seed": 420105,
+  "size": [
+   1920,
+   1080
+  ],
+  "status": "ok"
+ },
+ "bg rt corridor.png": {
+  "attempt": 1,
+  "ceiling": 0.32,
+  "dark_fraction": 0.0146,
+  "file": "bg rt corridor.png",
+  "mean_lum": 0.293,
+  "mean_sat": 0.095,
+  "p95_lum": 0.4804,
+  "problems": [],
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, a narrow corridor inside a small cargo ship, walls barely wide enough for one person, a single yellow lamp on the ceiling, a steel ladder at the far end, scuffed deck plates, grey painted metal panels, rivets, thick pipes and ducting along the walls, seams patched with grey duct tape, scuffed plastic, worn handrails, one warm yellow bulb on the ceiling making a small pool of light on the deck below it, the rest of the corridor dark grey, everything is dented and repaired by hand, the far end of the corridor is not lit at all, deep shadow closing the shot",
+  "render_s": 83.9,
+  "seed": 420103,
+  "size": [
+   1920,
+   1080
+  ],
+  "status": "ok"
+ },
+ "bg rt dock.png": {
+  "attempt": 1,
+  "ceiling": 0.5,
+  "dark_fraction": 0.0117,
+  "file": "bg rt dock.png",
+  "mean_lum": 0.4636,
+  "mean_sat": 0.1544,
+  "p95_lum": 0.8047,
+  "problems": [],
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, a freight dock at dawn on a cold frontier station, cracked concrete apron, long stacks of grey shipping crates, an old flatbed truck parked at the berth, two loading cranes overhead, the dark hull of a small hauler filling the left edge of the frame, dawn, cold pale blue-grey sky, flat early light without sun, thin long shadows on the concrete, the sky is the only bright thing, the dock is cool and grey, work lamps still burning over the crates",
+  "render_s": 53.6,
+  "seed": 420101,
+  "size": [
+   1920,
+   1080
+  ],
+  "status": "ok"
+ },
+ "bg rt galley.png": {
+  "attempt": 3,
+  "ceiling": 0.36,
+  "dark_fraction": 0.0006,
+  "file": "bg rt galley.png",
+  "mean_lum": 0.3825,
+  "mean_sat": 0.1411,
+  "p95_lum": 0.6249,
+  "problems": [
+   "mean luminance 0.383 is too bright for a night story (max 0.36)"
+  ],
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, the little mess room of a cargo ship, a narrow table with plates screwed down to it, a two-burner stove, a shelf of mismatched mugs, a bench seat, a kettle steaming on the stove, grey painted metal panels, rivets, thick pipes and ducting along the walls, seams patched with grey duct tape, scuffed plastic, worn handrails, a warm lamp hanging low over the table, warm yellow light, the corners of the room in soft shadow, the room is small and lived in, warm and quiet, grey metal softened by wood and cloth",
+  "render_s": 55.1,
+  "seed": 420106,
+  "size": [
+   1920,
+   1080
+  ],
+  "status": "fail"
+ },
+ "bg rt hold.png": {
+  "attempt": 2,
+  "ceiling": 0.38,
+  "dark_fraction": 0.0023,
+  "file": "bg rt hold.png",
+  "mean_lum": 0.3722,
+  "mean_sat": 0.074,
+  "p95_lum": 0.8979,
+  "problems": [],
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, the cargo hold of a small hauler, tall stacks of grey ration crates lashed with ratchet straps, a narrow aisle between the stacks, the ribs of the hull showing on the walls, a steel hatch in the deck, grey painted metal panels, rivets, thick pipes and ducting along the walls, seams patched with grey duct tape, scuffed plastic, worn handrails, a single cold white work lamp high above the aisle, a narrow hard light on the nearest crates, the stacks behind it in shadow, most of the hold is unlit, the aisle reads as a channel of pale light through darkness, the crates endless and identical",
+  "render_s": 65.6,
+  "seed": 420107,
+  "size": [
+   1920,
+   1080
+  ],
+  "status": "ok"
+ },
+ "bg rt lane.png": {
+  "attempt": 2,
+  "ceiling": 0.16,
+  "dark_fraction": 0.4775,
+  "file": "bg rt lane.png",
+  "mean_lum": 0.1207,
+  "mean_sat": 0.2361,
+  "p95_lum": 0.4244,
+  "problems": [],
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, the view from the cockpit of a small cargo ship in flight, the dark void ahead, a sparse scattering of faint stars, a distant hazy band of pale glow where the lane runs, the edge of the ship's hull and window frame in the foreground, almost total darkness, only the faint glow of the lane and a dim reflection on the window glass, space is black and empty, the stars few and cold, nothing cheerful in the view",
+  "render_s": 49.9,
+  "seed": 420108,
+  "size": [
+   1920,
+   1080
+  ],
+  "status": "ok"
+ },
+ "bg rt wreck.png": {
+  "attempt": 1,
+  "ceiling": 0.22,
+  "dark_fraction": 0.7926,
+  "file": "bg rt wreck.png",
+  "mean_lum": 0.0804,
+  "mean_sat": 0.8032,
+  "p95_lum": 0.2183,
+  "problems": [],
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, a small cargo ship broken in two in the void, the bow intact and dark, the stern half burning with a bright orange fire along its torn edge, the fire lighting the ripped hull plates, debris drifting between the halves, the ship filling a third of the frame, the fire is the only strong light in an almost black frame, hot orange against black space, a handful of faint stars, the two halves drift apart slowly, the fire reads clearly and the rest of the frame is dark",
+  "render_s": 49.1,
+  "seed": 420108,
+  "size": [
+   1920,
+   1080
+  ],
+  "status": "ok"
+ },
+ "cg rt bunk.png": {
+  "attempt": 1,
+  "ceiling": 0.22,
+  "dark_fraction": 0.5138,
+  "file": "cg rt bunk.png",
+  "mean_lum": 0.1375,
+  "mean_sat": 0.3596,
+  "p95_lum": 0.3593,
+  "problems": [],
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, two people lying close together in a ship's bunk in the half dark, a small warm night light on the wall, their shoulders and arms bare above a thin blanket, faces turned away from the light, silhouettes outlined by the lamp, close and still, nothing explicit, a single small warm night light, the cabin beyond it almost black, the frame is quiet and intimate, warm on the two bodies and dark everywhere else",
+  "render_s": 47.1,
+  "seed": 420111,
+  "size": [
+   1920,
+   1080
+  ],
+  "status": "ok"
+ },
+ "cg rt halves.png": {
+  "attempt": 1,
+  "ceiling": 0.2,
+  "dark_fraction": 0.8882,
+  "file": "cg rt halves.png",
+  "mean_lum": 0.0949,
+  "mean_sat": 0.0576,
+  "p95_lum": 0.3163,
+  "problems": [],
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, two halves of a broken cargo ship separated by empty space, fire pouring out of the stern's torn edge and lighting its own hull plates, the bow dark and intact, a wide shot from outside the ship, the void all around, the fire is the only real light, orange on the stern and its drifting debris, the bow lit faintly by its own running lamps, a few stars, wide and cold, the ship small in the frame, the black space swallowing everything else",
+  "render_s": 50.1,
+  "seed": 420110,
+  "size": [
+   1920,
+   1080
+  ],
+  "status": "ok"
+ },
+ "cg rt impact.png": {
+  "attempt": 1,
+  "ceiling": 0.55,
+  "dark_fraction": 0.1878,
+  "file": "cg rt impact.png",
+  "mean_lum": 0.4719,
+  "mean_sat": 0.3338,
+  "p95_lum": 0.9961,
+  "problems": [],
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, the moment a torpedo strikes the hull of a small cargo ship, a blinding flash at the hull, the plating tearing open, metal fragments and debris flying across the frame, hard white light washing over the ship's surface, no face visible in the light, an intense white flash as the only light, everything else falling away into black, the frame is dominated by the flash and the flying debris, the rest is darkness",
+  "render_s": 55.1,
+  "seed": 420109,
+  "size": [
+   1920,
+   1080
+  ],
+  "status": "ok"
+ }
+}

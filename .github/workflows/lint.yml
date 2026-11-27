@@ -1,0 +1,30 @@
+## Проверка скрипта на каждый пуш. Ren'Py ставится из официального архива SDK,
+## потому что lint — это его собственная команда, а не наш скрипт: она знает про
+## теги, атрибуты спрайтов и переводы больше, чем любой линтер снаружи.
+
+name: lint
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  renpy-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Ren'Py 8.6.2
+        run: |
+          curl -fsSL -o /tmp/renpy.tar.bz2 https://www.renpy.org/dl/8.6.2/renpy-8.6.2-sdk.tar.bz2
+          mkdir -p "$HOME/renpy-sdk"
+          tar -xjf /tmp/renpy.tar.bz2 -C "$HOME/renpy-sdk" --strip-components=1
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libsdl2-2.0-0 libsdl2-image-2.0-0 libsdl2-mixer-2.0-0 libsdl2-ttf-2.0-0
+
+      - name: Lint the anthology
+        run: |
+          RENPY_SDK="$HOME/renpy-sdk" ./run.sh lint 2>&1 | tee /tmp/lint.txt
+          ! grep -qE "^(Error|Syntax)" /tmp/lint.txt
