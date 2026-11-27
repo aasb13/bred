@@ -216,6 +216,15 @@ init python:
 
     ## To archive files, classify them as 'archive'.
 
+    ## Только игра. Без этих строк `distribute` копирует рабочий каталог целиком:
+    ## в релиз уезжали черновые платы из art/raw, документация для агентов и
+    ## скрипты генерации — сто девяносто мегабайт, которых игрок не просил.
+    build.classify('art/**', None)
+    build.classify('docs/**', None)
+    build.classify('.github/**', None)
+    build.classify('AGENTS.md', None)
+    build.classify('run.sh', None)
+
     # build.classify('game/**.png', 'archive')
     # build.classify('game/**.jpg', 'archive')
 

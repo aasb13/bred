@@ -1,0 +1,15 @@
+# RenPyWeb progressive download rules — first match applies.
+# '+' = download progressively (the page starts without it), '-' = keep inside game.zip.
+#
+# Что грузится сразу: движок, интерфейс и стартовые экраны машины — без них не
+# покажется даже меню. Всё остальное подтягивается фоном: сначала фоны и спрайты
+# текущей новеллы, потом музыка, потом всё остальное.
+#
+#   +/- type path
+
+- image game/gui/**
+- image game/images/fw/bg machine**
+- image game/icon.png
+
++ image game/images/**
++ music game/audio/**
