@@ -2,7 +2,9 @@
 
 The novel's four music beds are **sourced**, not generated. Everything else in
 `game/audio/fw/` — the fireworks, the doors, the fluorescent buzz, the footstep,
-the heartbeat — is still synthesised by `art/tools/audio_gen.py`.
+the heartbeat — is still synthesised by `art/tools/audio_gen.py`. For «Рацион»
+the effects are sourced too, because a hand-written noise burst cannot pass for a
+crate hitting concrete; see the last section.
 
 This is a deliberate exception to "everything is made by AI" (§1 of AGENTS.md). There is no audio
 model on this machine, and a procedural noise bed under a slow visual novel reads as static rather
@@ -98,3 +100,30 @@ the script, under the radio, so the integrated level is right where it should be
 
 The `--fade` flag the script documents was never parsed — it always used two seconds. Fixed while
 preparing `air.ogg`, whose two-second seam clicked (ratio 3.8); four seconds brings it to 0.52.
+
+## Novel #3 — effect set
+
+The prologue and the four days after it had beds and a voice, but nothing that
+touches anything: no crate, no hatch, no boots on grating, no stones on the slope.
+Six effects were downloaded — three CC0, three CC BY 3.0 — and committed to the
+repository. Nothing here is synthesised, and nothing needs the network at runtime.
+
+| file | uses | title | author | licence | source |
+| --- | --- | --- | --- | --- | --- |
+| `crate.ogg` | a crate set down on the quay, a pallet landing in the hold | 100 CC0 SFX #2 (metal) | rubberduck | **CC0 1.0** | <https://opengameart.org/content/100-cc0-sfx-2> |
+| `hatch.ogg` | the lock taking, a heavy door pulled shut | 100 CC0 SFX #2 (door) | rubberduck | **CC0 1.0** | <https://opengameart.org/content/100-cc0-sfx-2> |
+| `rockfall.ogg` | the hit in chapter three, stones down the slope | 100 CC0 SFX #2 (stones) | rubberduck | **CC0 1.0** | <https://opengameart.org/content/100-cc0-sfx-2> |
+| `boots.ogg` | Tass walking the strip, three minutes of corridor in chapter four | Footsteps on different surfaces (metal) | congusbongus | **CC BY 3.0** | <https://opengameart.org/content/footsteps-on-different-surfaces> |
+| `engine.ogg` | the drive fought with under the ship, the third attempt that catches | Engine Sound | kurt | **CC BY 3.0** | <https://opengameart.org/content/engine-sound> |
+| `alarm.ogg` | the station alarm in chapter five | Short alarm | yd | **CC0 1.0** | <https://opengameart.org/content/short-alarm> |
+
+The two attribution-licensed files must keep their credit wherever the game ships:
+
+> "Footsteps on different surfaces" (metal) by congusbongus, licensed under CC BY 3.0, from
+> OpenGameArt.org; derived from "boots on aluminum ladder 01" by Eelke (Freesound #462598).
+>
+> "Engine Sound" by kurt, licensed under CC BY 3.0, from OpenGameArt.org.
+
+The engine loop is 23 s and is played as one shot under the loading scene, so it
+does not need a seam; the other five are under a second and are played from
+`rt_sfx()` in `game/stories/ration/scope.rpy`.

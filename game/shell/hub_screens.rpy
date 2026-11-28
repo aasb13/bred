@@ -244,6 +244,12 @@ init python:
         ("hull.ogg", "Harmony in the Mists", "Tsorthan Grove", "CC0"),
         ("drift.ogg", "Another space background track", "yd", "CC0"),
         ("air.ogg", "Contemplation", "Joth", "CC0"),
+        ("crate.ogg", "100 CC0 SFX #2", "rubberduck", "CC0"),
+        ("hatch.ogg", "100 CC0 SFX #2", "rubberduck", "CC0"),
+        ("rockfall.ogg", "100 CC0 SFX #2", "rubberduck", "CC0"),
+        ("boots.ogg", "Footsteps on different surfaces", "congusbongus", "CC BY 3.0"),
+        ("engine.ogg", "Engine Sound", "kurt", "CC BY 3.0"),
+        ("alarm.ogg", "Short alarm", "yd", "CC0"),
     ]
 
 
