@@ -12,8 +12,11 @@ A **series of short visual novels** built with Ren'Py.
 
 - **Script, backgrounds, sprites, CGs and sound effects are made by AI.** Music beds are the one
   exception: there is no audio model on this machine, and a procedural noise bed under a slow VN
-  reads as static, so the beds are sourced CC0 / CC BY tracks, credited in `art/audio-credits.md`
-  and committed to the repo. No commissioned art, no stock image pack, no runtime downloads.
+  reads as static, so the beds are sourced CC0 / CC BY tracks, credited in `art/audio-credits.md`.
+  No commissioned art, no stock image pack, no runtime downloads.
+- **No artwork or audio in git.** `game/images/` and `game/audio/` are gitignored: the files stay on
+  the build machine and reach the player through `content.zip` on the CDN (§2.1), so a clone holds
+  only script, tooling and documentation.
 - **Every novel runs fully offline.** No network, no telemetry, no remote fonts, no "download
   assets on first launch". A finished build must work on a machine with the cable pulled.
 - Art comes from a local ComfyUI instance (§5). Script is written directly in `.rpy`.

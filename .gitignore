@@ -42,3 +42,5 @@ bundle.keystore
 # Арты живут на CDN, а не в git: сборка берёт их из content.zip при первом запуске.
 # Файлы остаются на диске, но репозиторий их не хранит.
 /game/images/**
+/game/audio/**
+/art/probes/**
