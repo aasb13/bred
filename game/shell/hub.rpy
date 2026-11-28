@@ -49,6 +49,7 @@ label story_tokens:
 
     show screen tk_meter
 
+    call machine_intro_tk
     call tk_prologue
 
     call machine_interject("tk_install")
@@ -124,6 +125,7 @@ label story_ration:
     scene black
     with Pause(0.4)
 
+    call machine_intro_rt
     call rt_prologue
 
     call machine_interject("rt_crew")
@@ -173,6 +175,7 @@ label story_fireworks:
     scene black
     with Pause(0.4)
 
+    call machine_intro_fw
     call fw_prologue
     call fw_chapter_one
 

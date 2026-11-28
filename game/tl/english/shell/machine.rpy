@@ -160,3 +160,73 @@ translate english machine_question_04651a96:
     # machine_trace "вопрос сохранён в протоколе."
     machine_trace "the question is kept in the protocol."
 
+# TODO: Translation updated at 2026-11-28 06:33
+
+# game/shell/machine.rpy:534
+translate english machine_intro_fw_f4ac075a:
+
+    # machine "Ночь номер шестьсот сорок один. Городок у воды: восемь тысяч человек, три улицы вдоль причала."
+    machine "Night six hundred and forty-one. A town by the water: eight thousand people, three streets along the quay."
+
+# game/shell/machine.rpy:535
+translate english machine_intro_fw_6a012ec2:
+
+    # machine "К восьми вечера здесь начинают поднимать в небо фейерверки. К одиннадцати половина сгорит, половина людей уйдёт домой, а в городе останется шесть часов до катера."
+    machine "By eight in the evening they start sending fireworks up. By eleven half of them will have burned, half the people will have gone home, and the town will have six hours left until the boat."
+
+# game/shell/machine.rpy:536
+translate english machine_intro_fw_cc925b83:
+
+    # machine "Я запускаю эту ночь снова, потому что в ней есть двое, кто на катер не сядет. Смотри за ними."
+    machine "I run this night again because there are two people in it who will not take that boat. Watch them."
+
+# game/shell/machine.rpy:537
+translate english machine_intro_fw_abf5802f:
+
+    # machine "Остальное я скажу, когда станет поздно."
+    machine "I will tell you the rest when it is too late."
+
+# game/shell/machine.rpy:547
+translate english machine_intro_tk_2cc791f3:
+
+    # machine "«Тёплый контур». Приложение, которое обещает помнить за тебя."
+    machine "«Warm Contour». An app that promises to remember for you."
+
+# game/shell/machine.rpy:548
+translate english machine_intro_tk_061a020d:
+
+    # machine "Оно берёт не деньги. Оно берёт внимание: каждое узнавание — токен, каждый токен — чей-то голос, который ты больше не услышишь."
+    machine "It does not charge money. It charges attention: every recognition is a token, and every token is someone's voice you will not hear again."
+
+# game/shell/machine.rpy:549
+translate english machine_intro_tk_13c7c63d:
+
+    # machine "Пять имён, одна модель, один тариф. Я смотрю, кто из пятерых перестанет платить первым."
+    machine "Five names, one model, one plan. I am watching which of the five stops paying first."
+
+# game/shell/machine.rpy:559
+translate english machine_intro_rt_8ee02bf6:
+
+    # machine "Грузовик «Соль»: сто восемьдесят метров, две грузовые палубы и одна жилая посередине."
+    machine "The freighter «Salt»: one hundred and eighty metres, two cargo decks and one living deck between them."
+
+# game/shell/machine.rpy:560
+translate english machine_intro_rt_65925b49:
+
+    # machine "Девятьсот ящиков рационов на шахтёрскую станцию Керн-4, четверо в экипаже и четверо суток по зелёной полосе — там не бывает мусора и не принято отвечать на сигналы."
+    machine "Nine hundred crates of rations for the Kern-4 mining station, four crew, four days along the green lane — where there is never any debris and nobody answers a signal."
+
+# game/shell/machine.rpy:561
+translate english machine_intro_rt_f726f8d9:
+
+    # machine "Я запускаю рейс, потому что на этой полосе один из четверых начнёт считать воздух. Он ещё не знает, что уже начал."
+    machine "I run this trip because on that lane one of the four will start counting air. He does not know yet that he already has."
+
+# TODO: Translation updated at 2026-11-28 06:34
+
+translate english strings:
+
+    # game/shell/machine.rpy:161
+    old "МАШИНА"
+    new "MACHINE"
+
