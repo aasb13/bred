@@ -1,4 +1,4 @@
-# МАШИНА — The Machine
+# BRED
 
 A small anthology of short visual novels built with Ren'Py, all of it running inside one narrator.
 

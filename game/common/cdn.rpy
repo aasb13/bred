@@ -238,7 +238,7 @@ screen cdn_fetch():
         yalign 0.5
         spacing 0
 
-        text "МАШИНА":
+        text "BRED":
             font "fonts/NotoSerif-Regular.ttf"
             size 82
             color "#e9dcbe"

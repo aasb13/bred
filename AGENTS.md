@@ -90,7 +90,7 @@ bred/
 The series ships as **one Ren'Py build with one frame**, not one build per novel and not one menu
 screen per novel. A "novel" is a label plus a folder of assets.
 
-**The frame is МАШИНА.** The main menu is a single screen showing a machine the size of a planet:
+**The frame is the machine (the game is BRED).** The main menu is a single screen showing a machine the size of a planet:
 endless racks, cold blue light. It is the narrator and the container — every novel is a simulation
 running inside it. It is not a character in any story and never appears in a scene.
 

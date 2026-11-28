@@ -1,4 +1,4 @@
-"""Static server for the browser build of МАШИНА.
+"""Static server for the browser build of BRED.
 
 Ren'Py's web build is a handful of large files (`renpy.data`, `renpy.wasm`,
 `game.zip`) plus a directory of individual assets that the page pulls while the
