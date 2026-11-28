@@ -181,7 +181,7 @@ Mechanics that make it work:
 | SDK location | `~/renpy-sdk` (kept outside the repo on purpose) |
 | Project resolution | **1920×1080**, GUI generated at that size |
 | Theme | dark, accent `#0099cc`, boring `#000000` |
-| `config.name` / `build.name` | `bred` |
+| `config.name` / `build.name` | `BRED` / `bred` |
 | Python bundled with SDK | 3.12 (system Python 3.14 is not used) |
 
 ### 4.2 Commands
