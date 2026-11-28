@@ -59,11 +59,16 @@ worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberr
 ## Sprite skeleton
 
 ```
-STYLE_SPRITE, 1boy|1girl, solo, cowboy shot, standing, looking at viewer, arms at sides, straight-on front view, centered composition, figure fills the frame from mid-thigh to the top of the head, plain flat solid green background, simple background, flat even studio lighting, {character description}, {expression tag}
+STYLE_SPRITE, 1boy|1girl, solo, cowboy shot, standing, looking at viewer, arms at sides, straight-on front view, centered composition, whole head inside the frame with clear green space above the hair, the top of the head sits in the upper third of the image, nothing is cropped at any edge, plain flat solid green background, simple background, flat even studio lighting, {character description}, {expression tag}
 ```
 
 - `1boy` / `1girl` and `solo` are load-bearing: without them Anima happily draws two people.
 - `cowboy shot` is a real Danbooru tag and is what produces mid-thigh-up framing.
+- The framing clause used to read `figure fills the frame from mid-thigh to the top of the head`
+  and at 1024×1536 Anima obeyed it literally: the cranium landed on row 0 and a person looking
+  at the file saw half a face. It now asks for headroom instead. Measured on the same seed and
+  prompt with only that clause changed: rows 0–20 went from 14–25 px of opaque to none, and the
+  skull starts around row 40.
 - The plate is described twice (`plain flat solid green background`, `simple background`) because one
   is not enough to keep scenery out.
 - `{expression tag}` is one of the seven, plus the two extras. Put it last so it is not diluted.

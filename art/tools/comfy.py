@@ -103,7 +103,9 @@ def run(graph, dest, timeout=1800):
 
 # ------------------------------------------------------------------- graphs
 
-ANIMA_UNET = "anima-aesthetic-v1.0.safetensors"
+# The laptop set ships the Q5_K_M GGUF only, so the UNET loads through UnetLoaderGGUF
+# when the name ends in .gguf; the 8 GB box can point this at the safetensors.
+ANIMA_UNET = "anima-aesthetic-v1.0-Q5_K_M.gguf"
 ANIMA_CLIP = "qwen_3_06b_base.safetensors"
 ANIMA_VAE = "qwen_image_vae.safetensors"
 ANIMA_TURBO_LORA = "anima-turbo-lora-v0.2.safetensors"
@@ -113,7 +115,9 @@ def anima(prompt, negative, width, height, seed, steps=8, cfg=1.0,
           sampler="euler", scheduler="simple", turbo=True, prefix="vn/fw", batch=1):
     """Anima-Aesthetic txt2img. turbo=True -> 8 steps at CFG 1 with the turbo LoRA."""
     g = {
-        "1": {"class_type": "UNETLoader", "inputs": {"unet_name": ANIMA_UNET, "weight_dtype": "default"}},
+        "1": ({"class_type": "UnetLoaderGGUF", "inputs": {"unet_name": ANIMA_UNET}}
+              if ANIMA_UNET.endswith(".gguf") else
+              {"class_type": "UNETLoader", "inputs": {"unet_name": ANIMA_UNET, "weight_dtype": "default"}}),
         "2": {"class_type": "CLIPLoader", "inputs": {"clip_name": ANIMA_CLIP, "type": "stable_diffusion", "device": "default"}},
         "3": {"class_type": "VAELoader", "inputs": {"vae_name": ANIMA_VAE}},
         "5": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["2", 0], "text": prompt}},
