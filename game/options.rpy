@@ -21,6 +21,13 @@ define config.name = _("МАШИНА")
 define gui.show_name = True
 
 
+## Картинки в сборке не лежат, поэтому сканировать каталог images нечего: все имена
+## объявлены статически в game/common/assets.rpy (art/tools/gen_asset_defs.py).
+
+init -1000 python:
+    config.image_directories = []
+
+
 ## The version of the game.
 
 define config.version = "1.0"
@@ -224,6 +231,14 @@ init python:
     build.classify('.github/**', None)
     build.classify('AGENTS.md', None)
     build.classify('run.sh', None)
+    build.classify('deploy/**', None)
+
+    ## Арт и звук в настольные и телефонные сборки не кладём: их тянет загрузчик
+    ## из content/ на CDN один раз при первом запуске (game/common/cdn.rpy).
+    ## Веб-сборке они нужны на месте — там загрузчика нет, браузер сам стримит
+    ## их с того же хоста, поэтому список 'web' уходит только в неё.
+    build.classify('game/images/**', 'web')
+    build.classify('game/audio/**', 'web')
 
     # build.classify('game/**.png', 'archive')
     # build.classify('game/**.jpg', 'archive')

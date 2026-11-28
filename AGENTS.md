@@ -20,8 +20,11 @@ A **series of short visual novels** built with Ren'Py.
 
 ## 2. Ground rules
 
-1. **No runtime network access.** Never use `renpy.fetch`, `urlopen`, or any HTTP call from game
-   code. Bundle every font (`game/fonts/` or the SDK default), image, and audio file.
+1. **Network only through the content loader.** Game code reaches the network in exactly one
+   place: `game/common/cdn.rpy`, which fetches the versioned art/audio archive from the CDN once,
+   on first launch, and unpacks it into the save directory. Nothing else may call `urlopen` or
+   `renpy.fetch`, no picture or sound is bundled into the desktop and Android builds, and the web
+   build ships them loose so the browser streams them from the same host. Fonts stay bundled.
 2. **Images are generated, not fetched.** Never download an image into the repo. If an asset is
    missing, generate it through ComfyUI (§5) or leave a documented placeholder. Audio is the one
    exception, and only for music: CC0 or CC BY only, because CC BY needs a credit the game can give,

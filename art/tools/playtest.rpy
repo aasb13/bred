@@ -6,7 +6,9 @@
 ##   rm game/zz_playtest.rpy
 ##
 ## Runs the whole story at skip speed so every scene/show/say statement actually
-## executes, then prints "PLAYTEST OK" and quits. This exists because lint does
+## executes, then prints "PLAYTEST OK" and quits. The entry point is
+## `label playtest_boot`, which game/common/cdn.rpy calls from its splashscreen
+## after the content archive is in place. This exists because lint does
 ## not evaluate a say with image attributes — it only checks that images exist —
 ## which is exactly how a broken Character(image=...) definition shipped once.
 
@@ -45,7 +47,7 @@ screen fw_input_probe(prompt):
     timer 1.8 action Return("наблюдатель")
 
 
-label splashscreen:
+label playtest_boot:
 
     if not os.environ.get("FW_PLAYTEST"):
         return

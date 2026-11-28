@@ -14,7 +14,7 @@ screen main_menu():
 
     add Solid("#04060a")
 
-    if renpy.loadable("images/fw/bg machine hall.png"):
+    if renpy.loadable("images/fw/bg machine hall.webp"):
         add "bg machine hall"
         add Solid("#04060acc")
 
