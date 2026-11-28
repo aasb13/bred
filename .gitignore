@@ -34,3 +34,7 @@
 
 # Keystore files used for signing Android apps.
 /*.keystore
+
+# Android signing keys — never commit
+android.keystore
+bundle.keystore
