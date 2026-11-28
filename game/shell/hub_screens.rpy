@@ -18,6 +18,8 @@ screen main_menu():
         add "bg machine hall"
         add Solid("#04060acc")
 
+    use update_notice
+
     ## Колонка машины: статус. Слева — список симуляций.
 
     frame:

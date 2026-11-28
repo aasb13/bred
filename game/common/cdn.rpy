@@ -45,6 +45,8 @@ init -60 python:
     }
 
     cdn_update = None
+    cdn_update_state = "idle"   # idle / running / done
+    update_dismissed = ""       # version the player dismissed for this session
 
     # Mirrored out of `cdn_job` for the screen: text interpolation reads plain
     # names, and `cdn_job[status]` would look up a variable called `status`.
@@ -209,11 +211,14 @@ init -60 python:
 
     def cdn_check_update():
         """
-        Ask the host which version is current, in the background. The answer lands
-        in `cdn_update`; nothing is shown to the player and nothing blocks boot.
+        Ask the host which version is current. Runs off the main thread at startup
+        and keeps the answer in `cdn_update`, so the version notice can appear as
+        soon as the reply lands and never holds up the boot.
         """
 
-        global cdn_update
+        global cdn_update, cdn_update_state
+
+        cdn_update_state = "running"
 
         try:
             url = cdn_base() + "/updates.json"
@@ -222,6 +227,91 @@ init -60 python:
                 cdn_update = json.loads(response.read().decode("utf-8"))
         except Exception:
             cdn_update = None
+
+        cdn_update_state = "done"
+
+    def cdn_version_tuple(text):
+        """
+        "1.10.2" sorts after "1.9": compare numbers, never the bare strings.
+        """
+
+        parts = []
+        for piece in str(text or "").split("."):
+            digits = "".join(ch for ch in piece if ch.isdigit())
+            parts.append(int(digits) if digits else 0)
+        while len(parts) < 3:
+            parts.append(0)
+        return tuple(parts[:3])
+
+    def cdn_platform():
+        """
+        Which artefact this copy of the game should be updated with.
+        """
+
+        if renpy.emscripten:
+            return "web"
+        if renpy.android:
+            return "android"
+        if renpy.ios:
+            return "ios"
+        if sys.platform.startswith("win"):
+            return "windows"
+        if sys.platform == "darwin":
+            return "mac"
+        return "linux"
+
+    def cdn_update_release():
+        """
+        The release note for a version newer than this build, or None.
+        """
+
+        if not cdn_update:
+            return None
+        if cdn_version_tuple(cdn_update.get("version")) <= cdn_version_tuple(config.version):
+            return None
+        return cdn_update
+
+    def cdn_update_url():
+        release = cdn_update_release()
+        if release is None:
+            return ""
+        return release.get(cdn_platform()) or release.get("page") or ""
+
+    def cdn_update_open():
+        url = cdn_update_url()
+        if not url:
+            return
+        if renpy.emscripten:
+            renpy.emscripten.run_script("window.location.reload();")
+            return
+        renpy.open_url(url)
+
+    def cdn_update_dismiss():
+        release = cdn_update_release()
+        store.update_dismissed = (release or {}).get("version", "")
+
+    def cdn_update_wait(timeout=2.0):
+        """
+        Give the version check a moment to answer before the menu appears. Only
+        the first launch pays it: a returning player's splash ends at once, so the
+        notice would otherwise arrive after the menu is already drawn.
+        """
+
+        if not cdn_enabled():
+            return
+        end = time.time() + timeout
+        while cdn_update_state == "running" and time.time() < end:
+            time.sleep(0.05)
+
+    def cdn_update_wanted():
+        """
+        True while the player should still be told about a newer build.
+        """
+
+        release = cdn_update_release()
+        if release is None:
+            return False
+        return release.get("version") != update_dismissed
 
 
 screen cdn_fetch():
@@ -322,6 +412,7 @@ label splashscreen:
 
     if cdn_enabled():
         $ threading.Thread(target=cdn_check_update, daemon=True).start()
+        $ cdn_update_wait()
 
     if renpy.has_label("playtest_boot"):
         call playtest_boot
