@@ -54,6 +54,23 @@ A **series of short visual novels** built with Ren'Py.
    to keep the habit. If a change spans several independent parts, commit it as several commits —
    one per part — in the same pass.
 
+8. **This machine is not yours.** It is a person's laptop, and its RAM, its GPU and its
+   processes belong to them. Install what you were asked to install, then stop. Do not start
+   what nobody asked you to start — no ComfyUI server, no model load, no test render, no long
+   build, no download queue — unless the request says so in words. "Set up the environment"
+   means the environment, not a smoke test that runs it.
+
+   Before any job that loads weights or spawns a server, read `free -h` and
+   `nvidia-smi --query-gpu=memory.total,memory.used`. ComfyUI with a 4 GB card keeps most of a
+   model in system RAM, so a "small" render can ask for gigabytes there; with no swap on this
+   machine the kernel's answer is a hard OOM kill of whatever it picks, and that has already
+   taken the desktop down once. If free memory is not comfortably above what the job needs,
+   say so and wait for a decision instead of trying it.
+
+   Same for installs: `uv pip install` into a venv is fine when asked for. Replacing a system
+   package, a driver, or the person's global git config is not, and neither is leaving a
+   background process alive behind you — kill it and check with `pgrep` before you report.
+
 ## 3. Repository map
 
 ```
