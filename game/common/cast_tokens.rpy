@@ -4,20 +4,20 @@
 ## разные, а лица похожи; спрайты лежат в game/images/tokens/ и названы по
 ## схеме «tk <тег> <эмоция>».
 
-define kei = Character("Кэй", who_color="#a9c8e6")
+define kei = Character(_("Кэй"), who_color="#a9c8e6")
 
-define aya = Character("Ая", who_color="#e8c9a0", image="tk aya")
-define rin = Character("Рин", who_color="#b6c2cf", image="tk rin")
-define kana = Character("Кана", who_color="#c8b6a0", image="tk kana")
-define yuki = Character("Юки", who_color="#e8a97e", image="tk yuki")
-define nao = Character("Нао", who_color="#a9b8c8", image="tk nao")
+define aya = Character(_("Ая"), who_color="#e8c9a0", image="tk aya")
+define rin = Character(_("Рин"), who_color="#b6c2cf", image="tk rin")
+define kana = Character(_("Кана"), who_color="#c8b6a0", image="tk kana")
+define yuki = Character(_("Юки"), who_color="#e8a97e", image="tk yuki")
+define nao = Character(_("Нао"), who_color="#a9b8c8", image="tk nao")
 
 ## Служба: интерфейс, а не человек. Говорит системными строками.
-define service = Character("Тёплый контур", who_color="#7f8c99")
-define support = Character("поддержка", who_color="#8a8f96")
+define service = Character(_("Тёплый контур"), who_color="#7f8c99")
+define support = Character(_("поддержка"), who_color="#8a8f96")
 
 ## Модель без имени — то, что остаётся, когда снять все пять промптов.
-define model = Character("tk-1", who_color="#c0c8d0")
+define model = Character(_("tk-1"), who_color="#c0c8d0")
 
 
 ## Те же позиции, что и в первой новелле: канва 1024x1536, кроп по нижнему краю.
