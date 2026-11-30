@@ -15,6 +15,7 @@ default persistent.machine_last = None
 default persistent.machine_last_ts = None
 default persistent.machine_gap_hours = None
 default persistent.machine_asked_q = False
+default persistent.machine_slipped = False
 
 init python:
 
@@ -166,6 +167,27 @@ define machine_trace = Character(None, what_color="#5d7080", what_size=26,
                                  what_italic=True)
 
 
+## Один раз за всё существование сборки. Посреди служебной фразы о себе она
+## произносит собственное имя, обрывает себя и отменяет услышанное — так же
+## спокойно, как отменяет всё остальное. Имя не объясняется и не повторяется:
+## флаг живёт в persistent, поэтому вторая попытка входа оговорку не вернёт.
+label machine_slip:
+
+    $ persistent.machine_slipped = True
+
+    machine "Терминалов у меня столько, сколько нужно, чтобы не считать их. Подпись у всех одна: царь плоти —"
+
+    pause 0.6
+
+    machine "…"
+
+    pause 1.0
+
+    machine "Этого не было."
+
+    return
+
+
 label machine_boot:
 
     python:
@@ -176,6 +198,12 @@ label machine_boot:
         persistent.machine_runs = (persistent.machine_runs or 0) + 1
 
     if persistent.machine_seen_intro:
+        ## Оговорка из представления достаётся и тем, кто уже слышал его раньше:
+        ## один раз, отдельным битом, и в протокол за это время ничего не пишется.
+        if not persistent.machine_slipped:
+            scene black
+            with Dissolve(1.2)
+            call machine_slip
         return
 
     $ fresh_name = True
@@ -207,6 +235,8 @@ label machine_boot:
 
     machine "Ты не первый, кто здесь стоит. Ты и не последний."
     machine "У меня нет имени, которым я бы себя называл. Те, кто был до тебя, звали меня по-разному, и все имена были слишком маленькими."
+
+    call machine_slip
 
     machine "Прежде чем начнём — как тебя называть?"
 

@@ -230,3 +230,23 @@ translate english strings:
     old "МАШИНА"
     new "MACHINE"
 
+
+# TODO: Translation updated at 2026-11-30 11:30
+
+# game/shell/machine.rpy:178
+translate english machine_slip_e670b8b1:
+
+    # machine "Терминалов у меня столько, сколько нужно, чтобы не считать их. Подпись у всех одна: царь плоти —"
+    machine "I have as many terminals as I need to stop counting them. They all sign the same way: king of flesh —"
+
+# game/shell/machine.rpy:182
+translate english machine_slip_8f00e692:
+
+    # machine "…"
+    machine "…"
+
+# game/shell/machine.rpy:186
+translate english machine_slip_e2265680:
+
+    # machine "Этого не было."
+    machine "That did not happen."

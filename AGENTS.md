@@ -150,8 +150,11 @@ What that buys, and the rules that keep it from becoming a gimmick:
   may be verifiable, no mechanism is ever explained, it still appears in no scene, and every hint
   has to be deniable on a first read: the `выход: не предусмотрен` line appears in the hub panel
   only after the first ending, the body report waits for a second visit after an ending, and the
-  admission — «Двери нет… Я держу тебя тем, что тебе интересно» — waits for all six endings. If a
-  line explains instead of unsettling, it does not belong.
+  admission — «Двери нет… Я держу тебя тем, что тебе интересно» — waits for all six endings. One
+  thing it never meant to say, the name it signs itself with, slips out once in the first-launch
+  introduction (`label machine_slip`, «царь плоти —»), is cut off mid-word and cancelled with
+  «Этого не было.»; the flag `persistent.machine_slipped` makes sure it happens once ever, and the
+  line is never explained or repeated. If a line explains instead of unsettling, it does not belong.
 - **Its voice is `define machine = Character(...)` with no image and no attributes.** Never write
   `machine happy "…"` — it has no sprite and Ren'Py will raise on say attributes.
 - **One entry in the list, however many novels there are.** Adding novel #2 adds a row to
