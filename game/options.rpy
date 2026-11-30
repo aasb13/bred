@@ -30,7 +30,7 @@ init -1000 python:
 
 ## The version of the game.
 
-define config.version = "1.2"
+define config.version = "1.3"
 
 
 ## Text that is placed on the game's about screen. Place the text between the
@@ -84,6 +84,13 @@ define config.main_menu_music = None
 define config.has_sound = True
 define config.has_music = True
 define config.has_voice = False
+
+## Every sound in the game is Ogg Vorbis, and the web build ships nothing else.
+## Ren'Py's default demands Ogg *and* MPEG before it turns the browser's audio
+## decoder on, and one missing type silences the entire build — a Chromium
+## built without proprietary codecs has no MP3 and would play the web version
+## mute. Ask for the format that is actually on disk.
+define config.webaudio_required_types = ["audio/ogg"]
 
 
 ## To allow the user to play a test sound on the sound or voice channel,
