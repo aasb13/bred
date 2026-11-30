@@ -6,7 +6,7 @@
 label tk_chapter_one:
 
     $ save_name = "Тёплый контур — гл. 1"
-    $ tk_music("rain", fade=3.0)
+    $ tk_music("downpour", fade=3.0)
 
     scene bg tk room night
     with dissolve
@@ -18,7 +18,7 @@ label tk_chapter_one:
     "Экран вспыхивает белым и на секунду заливает комнату светом, в котором всё становится серым."
     "Сверху — строка. Единственная."
 
-    $ tk_music("service", fade=3.5)
+    $ tk_music("app", fade=3.5)
 
     service "кого ты хочешь встретить?"
 

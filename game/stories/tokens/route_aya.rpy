@@ -61,7 +61,7 @@ label tk_route_aya:
     "Она вернулась к своей чашке. Не ждала благодарности и, кажется, не заметила, что сделала что-то."
 
     $ save_name = "Тёплый контур — гл. 3"
-    $ tk_music("service", fade=3.0)
+    $ tk_music("app", fade=3.0)
 
     centered "{font=fonts/NotoSerif-Regular.ttf}{size=+26}{color=#d8c9a0}Глава третья{/color}{/size}\n{size=+6}Дождь{/size}{/font}"
 

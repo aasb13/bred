@@ -9,7 +9,7 @@ default tk_speaker = None
 label tk_ch6:
 
     $ save_name = "Тёплый контур — гл. 6"
-    $ tk_music("rain")
+    $ tk_music("downpour")
 
     kei "Я не знаю, кем."
 
@@ -85,7 +85,7 @@ label tk_ch6:
 
         "Я нажал «да». Не потому что хотел. Потому что палец уже был там."
 
-        $ tk_music("service", fade=5.0)
+        $ tk_music("app", fade=5.0)
 
         "Пятнадцать секунд."
 

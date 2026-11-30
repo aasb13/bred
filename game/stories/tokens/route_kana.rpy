@@ -105,7 +105,7 @@ label tk_route_kana:
     hide tk kana
     with dissolve
 
-    $ tk_music("rain", fade=2.0)
+    $ tk_music("downpour", fade=2.0)
 
     $ save_name = "Тёплый контур — гл. 3"
 
@@ -187,7 +187,7 @@ label tk_route_kana:
 
     kana "Потому что у меня нет слов. Есть только то, что я знаю, и это не то же самое."
 
-    $ tk_music("service", fade=3.0)
+    $ tk_music("app", fade=3.0)
 
     "Гул меняется. Ровный, чуть металлический, как будто где-то далеко включился холодильник размером с дом."
 

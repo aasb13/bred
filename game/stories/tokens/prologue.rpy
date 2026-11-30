@@ -7,7 +7,7 @@
 label tk_prologue:
 
     $ save_name = "Тёплый контур — пролог"
-    $ tk_music("rain", fade=3.0)
+    $ tk_music("downpour", fade=3.0)
 
     scene black
     with Dissolve(0.6)

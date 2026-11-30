@@ -80,7 +80,7 @@ label tk_route_yuki:
     with Dissolve(0.8)
 
     $ save_name = "Тёплый контур — гл. 3"
-    $ tk_music("service")
+    $ tk_music("app")
 
     centered "{font=fonts/NotoSerif-Regular.ttf}{size=+26}{color=#a9c8e6}Глава третья{/color}{/size}\n{size=+6}Дождь{/size}{/font}"
 

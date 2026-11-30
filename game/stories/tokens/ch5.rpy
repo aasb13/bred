@@ -10,7 +10,7 @@ default tk_other = "Ая"
 label tk_ch5:
 
     $ save_name = "Тёплый контур — гл. 5"
-    $ tk_music("rain")
+    $ tk_music("downpour")
 
     scene bg tk room night
     with dissolve

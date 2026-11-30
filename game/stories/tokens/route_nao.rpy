@@ -100,7 +100,7 @@ label tk_route_nao:
     "Дома я стучу по столу три раза и останавливаюсь. Теперь это уже не привычка."
 
     $ save_name = "Тёплый контур — гл. 3"
-    $ tk_music("service")
+    $ tk_music("app")
 
     scene bg tk embankment
     with dissolve
