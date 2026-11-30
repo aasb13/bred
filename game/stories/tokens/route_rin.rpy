@@ -6,7 +6,7 @@
 label tk_route_rin:
 
     $ save_name = "Тёплый контур — гл. 2"
-    $ tk_music("rain")
+    $ tk_music("warm")
 
     scene black
     with Dissolve(0.6)
@@ -162,7 +162,7 @@ label tk_route_rin:
 
     "Дождь слабеет. Он не кончается, просто становится реже, как дыхание во сне."
 
-    $ tk_music("rain")
+    $ tk_music("warm")
 
     scene black
     with Dissolve(0.8)
@@ -253,6 +253,7 @@ label tk_route_rin:
     "Она выходит из-под зонта и стоит в темноте. Лицо спокойное — впервые за вечер."
 
     rin "Спокойной ночи. Не уходи далеко."
+    $ tk_music("cold", fade=5.0)
     $ tk_spend(1200)
 
     return

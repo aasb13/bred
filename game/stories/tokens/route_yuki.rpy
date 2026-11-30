@@ -10,7 +10,7 @@
 label tk_route_yuki:
 
     $ save_name = "Тёплый контур — гл. 2"
-    $ tk_music("rain")
+    $ tk_music("warm")
 
     scene black
     with Dissolve(0.6)
@@ -167,7 +167,7 @@ label tk_route_yuki:
     with Dissolve(0.8)
 
     $ save_name = "Тёплый контур — гл. 4"
-    $ tk_music("rain")
+    $ tk_music("warm")
 
     centered "{font=fonts/NotoSerif-Regular.ttf}{size=+26}{color=#a9c8e6}Глава четвёртая{/color}{/size}\n{size=+6}Два кофе{/size}{/font}"
 
@@ -231,6 +231,7 @@ label tk_route_yuki:
     "У двери она оборачивается. Свет из магазина ложится ей на лицо снизу, как из телефона."
 
     yuki "Спокойной ночи. Не уходи далеко."
+    $ tk_music("cold", fade=5.0)
     $ tk_spend(1200)
 
     return

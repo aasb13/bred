@@ -7,7 +7,7 @@
 label tk_route_nao:
 
     $ save_name = "Тёплый контур — гл. 2"
-    $ tk_music("rain")
+    $ tk_music("warm")
 
     scene bg tk embankment
     with dissolve
@@ -180,7 +180,7 @@ label tk_route_nao:
     nao "Страшно. Но это единственное, что я умею. Прости."
 
     $ save_name = "Тёплый контур — гл. 4"
-    $ tk_music("rain")
+    $ tk_music("warm")
 
     scene bg tk embankment
     with dissolve
@@ -286,6 +286,7 @@ label tk_route_nao:
 
     nao "Спокойной ночи. Не уходи далеко."
 
+    $ tk_music("cold", fade=5.0)
     $ tk_spend(1200)
 
     return

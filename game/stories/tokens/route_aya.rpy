@@ -6,7 +6,7 @@
 
 label tk_route_aya:
 
-    $ tk_music("rain", fade=3.0)
+    $ tk_music("warm", fade=3.0)
 
     $ save_name = "Тёплый контур — гл. 2"
 
@@ -126,7 +126,7 @@ label tk_route_aya:
     "Слово «сохранён» стояло на экране четыре секунды и погасло, будто его стёрли изнутри."
 
     $ save_name = "Тёплый контур — гл. 4"
-    $ tk_music("rain", fade=4.0)
+    $ tk_music("warm", fade=4.0)
 
     centered "{font=fonts/NotoSerif-Regular.ttf}{size=+26}{color=#d8c9a0}Глава четвёртая{/color}{/size}\n{size=+6}Свидание{/size}{/font}"
 
@@ -191,6 +191,7 @@ label tk_route_aya:
 
     aya warm "Спокойной ночи. Не уходи далеко."
 
+    $ tk_music("cold", fade=5.0)
     $ tk_spend(1200)
 
     return

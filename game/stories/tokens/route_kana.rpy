@@ -8,7 +8,7 @@ label tk_route_kana:
 
     $ tk_girl = "kana"
     $ save_name = "Тёплый контур — гл. 2"
-    $ tk_music("rain", fade=3.0)
+    $ tk_music("warm", fade=3.0)
 
     scene black
     with Dissolve(0.6)
@@ -200,7 +200,7 @@ label tk_route_kana:
 
     centered "{font=fonts/NotoSerif-Regular.ttf}{size=+26}{color=#c8b6a0}Глава четвёртая{/color}{/size}\n{size=+6}Свидание{/size}{/font}"
 
-    $ tk_music("rain", fade=3.0)
+    $ tk_music("warm", fade=3.0)
 
     scene bg tk port rain
     with Dissolve(1.2)
@@ -286,6 +286,7 @@ label tk_route_kana:
 
     kana "Спокойной ночи. Не уходи далеко."
 
+    $ tk_music("cold", fade=5.0)
     $ tk_spend(1200)
 
     hide tk kana
