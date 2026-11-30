@@ -15,7 +15,7 @@ init python:
     ## иначе подложка и гул отбирали бы друг у друга единственный music.
     renpy.music.register_channel("ambient", mixer="music", loop=True, stop_on_mute=True)
 
-    def rt_hum(on=True, fade=4.0, volume=0.30):
+    def rt_hum(on=True, fade=4.0, volume=0.55):
         """Гул «Мыши». Тихо, ровно, под всем, что бы ни играло сверху."""
         if on and renpy.loadable("audio/rt/hum.ogg"):
             renpy.music.set_volume(volume, delay=fade, channel="ambient")
@@ -24,7 +24,7 @@ init python:
         else:
             renpy.music.stop(channel="ambient", fadeout=fade)
 
-    def rt_music(name=None, fade=2.5, volume=0.40):
+    def rt_music(name=None, fade=2.5, volume=0.50):
         """Подложка: audio/rt/<name>.ogg — hull, drift, air."""
         if name is None:
             renpy.music.stop(channel="music", fadeout=fade)

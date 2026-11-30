@@ -1,9 +1,14 @@
 ## Audio helpers.
 ##
-## Every track is generated procedurally into game/audio/fw/ (see
-## art/tools/audio_gen.py). Nothing here downloads anything, and every call is
-## guarded by renpy.loadable, so the novel still plays correctly if a track is
-## missing — the game simply goes quiet.
+## The music beds in game/audio/fw/ are sourced CC0/CC BY tracks, prepared by
+## art/tools/music_prep.py and credited in art/audio-credits.md; the effects are
+## synthesised by art/tools/audio_gen.py. Nothing here downloads anything, and
+## every call is guarded by renpy.loadable, so the novel still plays correctly if
+## a track is missing — the game simply goes quiet.
+##
+## Beds are prepared to -21 LUFS and played at half level, which lands a bed a
+## few dB under dialogue. That 0.50 is the same in all three novels; anything
+## quieter disappears under the narration on laptop speakers.
 
 init python:
 

@@ -9,7 +9,7 @@ label rt_ch5:
 
     $ save_name = "Рацион — гл. 5"
     $ rt_power = 20
-    $ rt_music("air", fade=6.0, volume=0.34)
+    $ rt_music("air", fade=6.0, volume=0.46)
 
     scene black
     with Dissolve(0.6)

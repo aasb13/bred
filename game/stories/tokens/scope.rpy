@@ -37,7 +37,7 @@ init python:
         """Число с неразрывными пробелами: 4 812."""
         return "{:,}".format(store.tk_tokens).replace(",", " ")
 
-    def tk_music(name=None, fade=2.0, volume=0.42):
+    def tk_music(name=None, fade=2.0, volume=0.50):
         """Подложка новеллы: audio/tk/<name>.ogg, тихо, с кроссфейдом."""
         if name is None:
             renpy.music.stop(channel="music", fadeout=fade)

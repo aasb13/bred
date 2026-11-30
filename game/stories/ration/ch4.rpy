@@ -8,7 +8,7 @@ label rt_ch4:
 
     $ save_name = "Рацион — гл. 4"
     $ rt_power = 100
-    $ rt_music("drift", fade=6.0, volume=0.34)
+    $ rt_music("drift", fade=6.0, volume=0.50)
 
     scene black
     with dissolve
