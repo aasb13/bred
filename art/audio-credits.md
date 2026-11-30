@@ -38,12 +38,21 @@ rebuilds it.
 
 1. **Loudness** — a single linear gain so the track keeps its own dynamics, targeting
    **−21 LUFS integrated** with the true peak held at or under −3 dBFS. These play under dialogue,
-   so they sit lower than a music release would.
+   so they sit lower than a music release would. When a linear gain would break the peak ceiling the
+   gain used to be *backed off* instead, which silently shipped dense material 4 dB soft; now a
+   look-ahead limiter catches the peaks and the target is actually reached. `music_prep.py gain`
+   re-levels a bed that is already looped without touching its seam.
 2. **Loop seam** — the last two seconds are folded into the first two with an equal-power
    (`acrossfade`, `qsin`) crossfade and the file is cut so it loops with no click. A composed track
    almost never loops cleanly end to end, and a click is the one defect a player notices instantly
    in a quiet scene.
 3. **Encode** — OGG Vorbis, 44.1 kHz stereo, `-q:a 5`.
+
+The file level is only half of the playback level: the game plays the music channel at **0.50** of
+the file in all three novels (`fw_music`, `tk_music`, `rt_music`), so a −21 LUFS bed reaches the
+player around −27 LUFS, a few dB under dialogue. Novels that played their beds at 0.34–0.42 were
+measured at −34 LUFS and could not be heard at all; that inconsistency, not missing files, was why
+«Тёплый контур» seemed to have no music.
 
 Measured after processing:
 
@@ -70,6 +79,35 @@ which the game gives on its credits screen and here:
 
 If this novel is ever distributed, that credit must ship with it, in the game and in the store page.
 
+## Novel #2 — «Тёплый контур»
+
+This one ran on two beds, both of which were raw downloads that never went through
+`music_prep.py`: 6 dB under the rest of the series, with no licence recorded anywhere. Chapter one
+had no music at all, and six files took turns between two tracks. Five beds now cover it, all CC0,
+all prepped by the same command as everything else.
+
+| file | title | author | licence | source | plays when |
+| --- | --- | --- | --- | --- | --- |
+| `rain.ogg` | rain and thunders | kindland | **CC0** | <https://opengameart.org/content/rain-and-thunders> | the room over the shop, the night, the prologue |
+| `service.ogg` | Ai Contact | of far different nature | **CC0** | <https://opengameart.org/content/ai-contact> | the app speaks: cold, synthetic, polite |
+| `warm.ogg` | Chill lofi inspired | omfgdude | **CC0** | <https://opengameart.org/content/chill-lofi-inspired> | the girl answers; chapters two and four of every route |
+| `cold.ogg` | Insistent: background loop | yd | **CC0** | <https://opengameart.org/content/insistent-background-loop> | the journal, the last payment, the tariff |
+| `end.ogg` | Next to You | joth | **CC0** | <https://opengameart.org/content/next-to-you> | the morning after the app is closed |
+
+`rain.ogg` runs a six-second crossfade rather than the usual two: its seam ratio at two seconds was
+2.9, and at six it is 1.1 — the loop point is as smooth as the rain itself. `service.ogg` is 53 s,
+the shortest bed in the series, but it only ever plays under two or three screens of the app talking.
+
+Measured:
+
+| file | length | LUFS in | gain | LUFS out | true peak | seam ÷ average sample step |
+| --- | --- | --- | --- | --- | --- | --- |
+| `rain.ogg` | 272.8 s | −20.4 | −0.6 dB | −21.2 | −2.8 dBFS | 1.10 |
+| `service.ogg` | 53.5 s | −9.1 | −11.9 dB | −21.1 | −11.0 dBFS | 0.42 |
+| `warm.ogg` | 122.1 s | −22.1 | +1.1 dB | −21.1 | −3.7 dBFS | 0.00 |
+| `cold.ogg` | 125.7 s | −19.5 | −1.5 dB | −21.0 | −7.1 dBFS | 0.07 |
+| `end.ogg` | 80.5 s | −22.9 | +1.9 dB | −21.0 | −5.2 dBFS | 0.69 |
+
 ## Novel #3 — «Рацион»
 
 The freighter had one sound and no music: `hum.ogg`, the drive drone, which is a hull noise rather
@@ -91,12 +129,13 @@ Prepared with the same command and the numbers `music_prep.py` reports:
 | file | length | LUFS in | gain | LUFS out | true peak | seam ÷ average sample step |
 | --- | --- | --- | --- | --- | --- | --- |
 | `hull.ogg` | 151.6 s | −16.5 | −4.5 dB | −21.0 | −7.5 dBFS | 0.93 |
-| `drift.ogg` | 132.4 s | −22.3 | −2.5 dB | −24.8 | −2.9 dBFS | 0.03 |
+| `drift.ogg` | 132.4 s | — | +3.8 dB | −21.1 | −3.5 dBFS | 0.03 |
 | `air.ogg` | 116.0 s | −26.8 | +5.8 dB | −21.0 | −6.0 dBFS | 0.52 |
 
-`drift.ogg` lands below the usual −21 LUFS because its true peak sits at −2.9 dBFS: the material is
-dense drone with little headroom, and raising it further would clip the seam. It plays at 0.34 in
-the script, under the radio, so the integrated level is right where it should be.
+`drift.ogg` first shipped at −24.8 LUFS because its peak sat at −2.9 dBFS and the gain was backed
+off to protect it; at 0.34 in the script it reached the player at −34 LUFS, which is silence. It was
+re-levelled with `music_prep.py gain`, so its seam is untouched, and every novel now plays beds at
+0.50.
 
 The `--fade` flag the script documents was never parsed — it always used two seconds. Fixed while
 preparing `air.ogg`, whose two-second seam clicked (ratio 3.8); four seconds brings it to 0.52.
