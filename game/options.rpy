@@ -85,11 +85,12 @@ define config.has_sound = True
 define config.has_music = True
 define config.has_voice = False
 
-## Every sound in the game is Ogg Vorbis, and the web build ships nothing else.
-## Ren'Py's default demands Ogg *and* MPEG before it turns the browser's audio
-## decoder on, and one missing type silences the entire build — a Chromium
-## built without proprietary codecs has no MP3 and would play the web version
-## mute. Ask for the format that is actually on disk.
+## Every sound in the game is Ogg Vorbis, and the web build ships nothing else,
+## so the decoder gate asks for the format that is actually on disk: Ren'Py
+## disables browser audio unless every listed type can be played. Measured on
+## 2026-11-30: LibreWolf answers "maybe" for both audio/ogg and audio/mpeg, so
+## this list is not what silences a build there — a mute tab there came from a
+## stale page, not from the gate. It stays Ogg-only because MPEG is not shipped.
 define config.webaudio_required_types = ["audio/ogg"]
 
 
