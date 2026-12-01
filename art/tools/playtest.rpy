@@ -70,6 +70,24 @@ label playtest_boot:
             renpy.quit()
         return
 
+    if os.environ.get("FW_PLAYTEST") == "yan":
+        $ _preferences.text_cps = 0
+        $ _preferences.skip_unseen = True
+        $ _preferences.transitions = 0
+        $ config.skipping = "fast"
+        call yan_prologue
+        call yan_ch1
+        call yan_ch2
+        call yan_ch3
+        call yan_ch4
+        call yan_ch5
+        call yan_ch6
+        python:
+            import sys
+            print("YAN OK", flush=True); sys.stdout.flush()
+            renpy.quit()
+        return
+
     if os.environ.get("FW_PLAYTEST") == "say_shot":
         $ _preferences.text_cps = 0
         $ _preferences.transitions = 0
