@@ -42,7 +42,7 @@
 | `yan` | Ян Коваж, 19 | 440401 | young man, short dark brown hair, flat dull eyes, narrow face, plain grey linen tunic with a rope belt, a leather knife sheath at the hip, clean hands |
 | `ijik` | Иржик Медведь, 24 | 440402 | young man, broad shoulders, shaggy brown hair, a thin scar through one eyebrow, stubble, brown leather vest over a dirty shirt, a knife on the belt |
 | `mother` | мать, 45 | 440403 | middle-aged woman, greying brown hair under a dark headscarf, tired lined face, dark wool dress with a woven belt, a plain wooden cross on a cord |
-| `bandit` | старший разбойник | 440404 | heavy-set man, shaved head, a long scar across the cheek, broken nose, ragged fur vest over chainmail, a heavy knife in the belt |
+| `bandit` | Матоуш, старший разбойник | 440404 | heavy-set man, shaved head, a long scar across the cheek, broken nose, ragged fur vest over chainmail, a heavy knife in the belt |
 
 Одежда одна на все эмоции. Спрайты в кадре до середины бедра, глаза на одной линии у всех:
 фигуры стоят рядом в одной сцене, и разный рост читается как разная камера.
