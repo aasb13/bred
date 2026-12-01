@@ -37,9 +37,11 @@ STYLE_SPRITE = ("masterpiece, best quality, safe, anime illustration, clean line
                 "design, @kantoku")
 
 NEG_SPRITE = ("worst quality, low quality, blurry, jpeg artifacts, chromatic aberration, "
+              "text, letters, words, glyphs, annotation, label, caption, arrow, diagram, "
+              "character sheet, reference sheet, watermark, signature, border, frame, "
               "2girls, 2boys, multiple people, crowd, extra limbs, extra arms, extra fingers, "
               "cropped head, out of frame, scenery, landscape, gradient background, "
-              "text, watermark, signature, border, frame, modern clothing, glasses, hat")
+              "modern clothing, glasses, hat")
 
 POSE = ("cowboy shot, standing, facing viewer, arms at sides, plain flat solid green "
         "background, simple background, flat even studio lighting, whole head inside the "
@@ -47,7 +49,11 @@ POSE = ("cowboy shot, standing, facing viewer, arms at sides, plain flat solid g
 
 W, H = 768, 1152
 FINAL_W, FINAL_H = 1024, 1536
-STEPS, CFG = 8, 1.0
+# Турбо (8 шагов, CFG 1.0) не оценивает негатив вовсе, а Anima на пустой
+# плашке дорисовывает поверх лица подписи с выносками — те самые «иероглифы».
+# Поэтому спрайты «Ножа» идут полным рецептом: 30 шагов, CFG 4.0, где негатив
+# работает. Пеловы четыре кадра в «Рационе» по той же причине считались так.
+STEPS, CFG = 30, 4.0
 MAX_ATTEMPTS = 1
 
 CHARACTERS = {
@@ -93,6 +99,20 @@ CHARACTERS = {
                  "face, sleeves rolled past the elbow, a dark wool dress with a clean apron, "
                  "flour on her forearms"),
     },
+    "keeper": {
+        "gender": "1boy",
+        "seed": 440409,
+        "desc": ("man, 50 years old, bald crown with grey hair at the sides, heavy jowls, small "
+                 "squinting eyes, a greasy apron over a brown wool tunic, a leather purse at "
+                 "his belt, thick fingers"),
+    },
+    "cook": {
+        "gender": "1girl",
+        "seed": 440410,
+        "desc": ("woman, 45 years old, plump, red-faced from the stove, brown hair tied up "
+                 "under a faded scarf, sleeves rolled to the elbow, a stained apron over a grey "
+                 "wool dress, flour on her hands"),
+    },
     "neighbour": {
         "gender": "1girl",
         "seed": 440408,
@@ -108,6 +128,10 @@ EMOTIONS = {
     "fear": "wide eyes, raised inner eyebrows, parted lips, frightened expression, sweat",
     "grin": "wide boastful grin, teeth showing, chin raised, proud expression",
     "angry": "furrowed brow, gritted teeth, glaring at viewer, angry expression",
+    "surprised": "wide eyes, raised eyebrows, open mouth, taken aback expression",
+    "sad": "sad expression, downcast eyes, closed mouth, hurt and tired face",
+    "hurt": "pained expression, half-closed eyes, sweat on the forehead, pale skin",
+    "thinking": "thinking, eyes turned aside, lips pressed together, uneasy expression",
 }
 
 # Рассказчик спрайта не получает: в этой серии первого лица на экране нет
@@ -173,7 +197,9 @@ def main(argv):
             if only is not None and (tag, expr) not in only:
                 continue
             dest = os.path.join(OUT_DIR, "%s %s.png" % (tag, expr))
-            if os.path.exists(dest) and only is None:
+            ## Уже сконвертированный спрайт лежит как .webp: PNG удаляет
+            ## to_webp --prune, и проверка одного .png перерисовывала готовое.
+            if (os.path.exists(dest) or os.path.exists(dest[:-4] + ".webp")) and only is None:
                 print("skip (exists): %s" % os.path.basename(dest), flush=True)
                 continue
             plate = os.path.join(RAW_DIR, "%s_%s_plate.png" % (tag, expr))
@@ -182,7 +208,7 @@ def main(argv):
                 print("gen seed %d: %s" % (spec["seed"], os.path.basename(dest)), flush=True)
                 t0 = time.time()
                 comfy.run(comfy.anima(prompt, NEG_SPRITE, W, H, spec["seed"],
-                                      steps=STEPS, cfg=CFG, turbo=True,
+                                      steps=STEPS, cfg=CFG, turbo=False,
                                       prefix="vn/yan_plate"),
                           plate, timeout=1800)
                 key_and_store(plate, dest, tag, expr)

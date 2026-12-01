@@ -47,6 +47,11 @@ screen fw_input_probe(prompt):
     timer 1.8 action Return("наблюдатель")
 
 
+screen _yan_shot(path):
+
+    timer 1.2 action Function(renpy.screenshot, path)
+
+
 label playtest_boot:
 
     if not os.environ.get("FW_PLAYTEST"):
@@ -62,6 +67,19 @@ label playtest_boot:
         python:
             import sys
             print("RT5 OK ending=%r" % rt_ending, flush=True); sys.stdout.flush()
+            renpy.quit()
+        return
+
+    if os.environ.get("FW_PLAYTEST") == "say_shot":
+        $ _preferences.text_cps = 0
+        $ _preferences.transitions = 0
+        scene bg yan izba
+        show mother neutral at yan_center
+        show screen _yan_shot("/home/desu/bred/art/raw/yan/say_shot.png")
+        mother "Долгая реплика для проверки окна: она должна помещаться целиком, имя не должно наезжать на первую строку, и нижняя строка не должна вылезать за панель."
+        python:
+            import sys
+            print("SHOT DONE", flush=True); sys.stdout.flush()
             renpy.quit()
         return
 

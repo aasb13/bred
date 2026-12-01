@@ -12,6 +12,8 @@ define bandit2 = Character(_("Молодой"), who_color="#95906f", image="band
 define taverner = Character(_("Трактирщик"), who_color="#b9a98e", image="taverner")
 define hostess = Character(_("Хозяйка"), who_color="#c9b3a0", image="hostess")
 define neighbour = Character(_("Соседка"), who_color="#8a8f96", image="neighbour")
+define keeper = Character(_("Хозяин"), who_color="#bfae90", image="keeper")
+define cook = Character(_("Стряпуха"), who_color="#cbb49b", image="cook")
 
 
 transform yan_center:

@@ -156,10 +156,13 @@ ENTRIES = [
                "thing in it"),
          neg=NEG_CG),
     dict(file="cg yan ijik.png", seed=440113,
-         subject=("a close shot inside a dark tent, a young man asleep on his side with his "
-                  "knees drawn up, his face peaceful and young, another young man kneeling over "
-                  "him holding a short dagger near his throat without touching it, the sleeper's "
-                  "hair in the kneeling man's hand"),
+         subject=("a close shot inside a dark tent at night, a young man asleep on his side "
+                  "with his knees drawn up: broad shoulders, shaggy brown hair, a thin pale scar "
+                  "through one eyebrow, stubble, a brown leather vest over a grey shirt, his "
+                  "face peaceful and turned towards the light; over him, kneeling and seen from "
+                  "behind so his own face is not visible, a second young man in a grey linen "
+                  "tunic holding a short dagger near the sleeper's throat, one hand in the "
+                  "sleeper's hair"),
          light=("dim red ember light from an opening in the tent, the sleeping face the "
                 "brightest thing in the frame"),
          tail=("the moment is held, nothing is happening yet, the blade is close and the hand "

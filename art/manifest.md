@@ -201,7 +201,7 @@ Common to every row: **Anima-Aesthetic v1.0 Q5_K_M** (`UnetLoaderGGUF`), `qwen_3
 | `bg yan village.png` | 440108 | 30 / 4.0 | 111 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
 | `cg yan bread.png` | 440114 | 30 / 4.0 | 93 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
 | `cg yan camp.png` | 440112 | 30 / 4.0 | 95 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
-| `cg yan ijik.png` | 440113 | 30 / 4.0 | 90 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
+| `cg yan ijik.png` | 440113 | 30 / 4.0 | 93 s, потом 120 s | STYLE_BG, a close shot inside a dark tent at night, a young man asleep on his side with his knees drawn up: broad shoulders, shaggy brown hair, a thin pale scar through one eyebrow, stubble, a brown leather vest over a grey shirt, his face peaceful and turned towards the light; over him, kneeling and seen from behind so his own face is not visible, a second young man holding a short dagger near the sleeper's throat … *(второй прогон: в первом спящий был не похож на Иржика)* |
 | `cg yan knife.png` | 440111 | 30 / 4.0 | 97 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
 
 ## Sprites — 768×1152 render, keyed, Lanczos to 1024×1536 RGBA
