@@ -78,13 +78,21 @@ CHARACTERS = {
                  "a brown wool tunic, a leather purse at his belt, broad thick fingers"),
         "frames": ["neutral", "warm"],
     },
-    "cook": {
-        "gender": "1girl",
-        "seed": 440410,
-        "desc": ("a plump middle-aged woman, red-faced from the stove, brown hair tied up "
-                 "under a faded scarf, sleeves rolled to the elbow, a stained apron over a "
-                 "grey wool dress, flour dusted on her hands"),
-        "frames": ["neutral", "warm"],
+    "shopman": {
+        "gender": "1boy",
+        "seed": 440411,
+        "desc": ("a well fed townsman of about fifty, short grey beard, hair combed back, "
+                 "a clean dark blue wool tunic under a spotless white linen apron, a wide "
+                 "leather belt, ink stained fingers, a wooden ruler held down at his side"),
+        "frames": ["neutral"],
+    },
+    "boy": {
+        "gender": "1boy",
+        "seed": 440412,
+        "desc": ("a skinny young boy of about ten, child, short brown hair, freckles, a "
+                 "patched grey linen shirt and an oversized white apron hanging past his "
+                 "knees, bare feet, a smudge of ink on one hand"),
+        "frames": ["neutral"],
     },
 }
 

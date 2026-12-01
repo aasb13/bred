@@ -135,6 +135,27 @@ ENTRIES = [
                 "in soft darkness"),
          tail=("the room is clean and quiet, the blankets smooth, empty room, no people in "
                "the frame")),
+    dict(file="bg yan square.png", seed=440112,
+         subject=("a wide market square of a medieval town in summer, grey cobblestones worn "
+                  "smooth in the middle, rows of wooden stalls with patched cloth awnings, "
+                  "barrels and crates, bunches of onions and strings of dried fish hanging "
+                  "from the beams, a low stone well in the middle of the square, tall gabled "
+                  "houses with plastered walls on all four sides, and over the roofs the grey "
+                  "wall and two square towers of a castle"),
+         light=("bright hazy summer daylight, strong sun on the cobbles, short hard shadows "
+                "under the awnings"),
+         tail=("the square is full of goods and nobody is in frame, stalls and barrels and "
+               "shadows only, empty square, no people in the frame")),
+    dict(file="bg yan shop.png", seed=440113,
+         subject=("the interior of a cloth merchant's shop, wooden shelves stacked with bolts "
+                  "of wool and linen cloth in dull reds, blues and undyed grey, a long counter "
+                  "with a brass balance and a set of iron weights, an open ledger book and a "
+                  "quill beside it, a box of ribbon rolls, a dark doorway to a back room, a "
+                  "swept wooden floor"),
+         light=("daylight through a small window and the open door, dust hanging in the air, "
+                "the back of the shop and the doorway in shadow"),
+         tail=("the shop is narrow and well kept, shelves to the ceiling, empty shop, no people "
+               "in the frame")),
     dict(file="cg yan knife.png", seed=440111,
          subject=("a dark peasant izba at night seen from behind a standing figure, the figure "
                   "in a grey linen tunic with a short kitchen knife raised in one hand, an "

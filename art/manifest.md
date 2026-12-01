@@ -189,6 +189,8 @@ Common to every row: **Anima-Aesthetic v1.0 Q5_K_M** (`UnetLoaderGGUF`), `qwen_3
 
 | file | seed | steps/cfg | render | prompt (style block abbreviated) |
 | --- | --- | --- | --- | --- |
+| `bg yan shop.png` | 440113 | 30 / 4.0 | 93 s | a cloth merchant's shop: shelves of wool and linen bolts, a brass balance and iron weights, an open ledger and quill, a dark doorway to the back room. Empty of people |
+| `bg yan square.png` | 440112 | 30 / 4.0 | 99 s | a medieval market square in summer: worn cobbles, stalls under patched awnings, onions and dried fish hanging, a low stone well, gabled houses, castle wall and two towers above the roofs. Empty of people |
 | `bg yan camp night.png` | 440106 | 30 / 4.0 | 114 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
 | `bg yan camp.png` | 440105 | 30 / 4.0 | 97 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
 | `bg yan inn.png` | 440109 | 30 / 4.0 | 99 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
@@ -223,3 +225,5 @@ Common to every row: **Anima-Aesthetic v1.0 Q5_K_M** (`UnetLoaderGGUF`), `qwen_3
 
 Четыре кадра Яна (`yan neutral`, `warm`, `cold`, `fear`) были отрендерены и не пошли в игру: рассказчик в этой серии спрайта не получает. Плашки лежат в `art/raw/yan/dropped/`.
 
+| `shopman neutral.png` | 440411 | 30 / 4.5 er_sde | лавочник лет пятидесяти, седая бородка, чистый передник, испачканные чернилами пальцы, линейка в руке |
+| `boy neutral.png` | 440412 | 30 / 4.5 er_sde | мальчик лет десяти, веснушки, передник на вырост, босые ноги, чернильное пятно на руке |
