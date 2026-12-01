@@ -97,6 +97,13 @@ style frame:
 
 screen say(who, what):
 
+    ## Длинная реплика раньше вылезала из окна: 278 px при кегле 33 вмещают
+    ## примерно 230 знаков, а в тексте бывает и 290. Окно выросло до 340, и
+    ## на совсем длинных строках кегль ужимается — иначе текст снова уходит
+    ## вниз за край.
+    $ _narr_len = len(what or "")
+    $ _narr_size = gui.text_size if _narr_len <= 240 else (30 if _narr_len <= 280 else 27)
+
     window:
         id "window"
 
@@ -107,7 +114,7 @@ screen say(who, what):
                 style "namebox"
                 text who id "who"
 
-        text what id "what"
+        text what id "what" size _narr_size
 
 
     ## If there's a side image, display it above the text. Do not display on the
@@ -135,7 +142,10 @@ style window:
     yalign gui.textbox_yalign
     ysize gui.textbox_height
 
-    background Image("gui/textbox.png", xalign=0.5, yalign=1.0)
+    ## Панель растянута по вертикали: картинка нарисована под 277 px, а окно
+    ## теперь 340. Верхние 60 px — мягкий край, всё под ним сплошной чёрный,
+    ## поэтому Frame с верхней границей 60 тянется без шва.
+    background Frame("gui/textbox.png", 0, 60, 0, 2)
 
 style namebox:
     xpos gui.name_xpos
