@@ -100,7 +100,7 @@ define gui.game_menu_background = "gui/game_menu.png"
 ## «Нож» поднял его с 278: длинные реплики в 280–290 знаков вылезали за нижний
 ## край. Сама картинка панели осталась прежней высоты — в screens.rpy она
 ## растянута Frame'ом по вертикали, а полоса под ней сплошная чёрная.
-define gui.textbox_height = 340
+define gui.textbox_height = 380
 
 ## The placement of the textbox vertically on the screen. 0.0 is the top, 0.5 is
 ## center, and 1.0 is the bottom.

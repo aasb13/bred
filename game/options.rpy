@@ -269,3 +269,8 @@ init python:
 ## by a slash.
 
 # define build.itch_project = "renpytom/test-project"
+
+## Отладка переполнения: движок пишет в text_overflow.txt каждую реплику,
+## которая не влезла в отведённую ей область. Включать на время проверки
+## вёрстки, в релизе — False.
+define config.debug_text_overflow = False

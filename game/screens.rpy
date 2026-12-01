@@ -97,13 +97,6 @@ style frame:
 
 screen say(who, what):
 
-    ## Длинная реплика раньше вылезала из окна: 278 px при кегле 33 вмещают
-    ## примерно 230 знаков, а в тексте бывает и 290. Окно выросло до 340, и
-    ## на совсем длинных строках кегль ужимается — иначе текст снова уходит
-    ## вниз за край.
-    $ _narr_len = len(what or "")
-    $ _narr_size = gui.text_size if _narr_len <= 240 else (30 if _narr_len <= 280 else 27)
-
     window:
         id "window"
 
@@ -114,7 +107,7 @@ screen say(who, what):
                 style "namebox"
                 text who id "who"
 
-        text what id "what" size _narr_size
+        text what id "what"
 
 
     ## If there's a side image, display it above the text. Do not display on the
@@ -168,6 +161,11 @@ style say_dialogue:
     xpos gui.dialogue_xpos
     xsize gui.dialogue_width
     ypos gui.dialogue_ypos
+
+    ## Границы области текста: с ними config.debug_text_overflow может сказать,
+    ## какая реплика не влезла, вместо того чтобы это искали глазами.
+    xmaximum gui.dialogue_width
+    ymaximum gui.textbox_height - gui.dialogue_ypos - 24
 
     adjust_spacing False
 
