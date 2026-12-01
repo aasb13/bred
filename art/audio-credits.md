@@ -49,7 +49,7 @@ rebuilds it.
 3. **Encode** — OGG Vorbis, 44.1 kHz stereo, `-q:a 5`.
 
 The file level is only half of the playback level: the game plays the music channel at **0.50** of
-the file in all three novels (`fw_music`, `tk_music`, `rt_music`), so a −21 LUFS bed reaches the
+the file in every novel (`fw_music`, `tk_music`, `rt_music`, `yan_music`), so a −21 LUFS bed reaches the
 player around −27 LUFS, a few dB under dialogue. Novels that played their beds at 0.34–0.42 were
 measured at −34 LUFS and could not be heard at all; that inconsistency, not missing files, was why
 «Тёплый контур» seemed to have no music.

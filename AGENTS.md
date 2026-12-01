@@ -81,6 +81,7 @@ bred/
 │   ├── stories/fireworks/  # novel #1: ch1.rpy … ch6.rpy
 │   ├── stories/tokens/     # novel #2: prologue, ch1, five routes, ch5, ch6
 │   ├── stories/ration/     # novel #3: prologue, ch1 … ch5
+│   ├── stories/yan/        # novel #4: prologue, ch1 … ch7 (part two not written)
 │   ├── tl/ru/              # Russian interface strings (config.language = "ru")
 │   ├── tl/english/         # the English translation: one stub file per story file
 │   ├── fonts/              # Noto Sans + Noto Serif, Cyrillic-verified, bundled
@@ -88,8 +89,8 @@ bred/
 │   ├── gui.rpy             # GUI variables — resolution, colours, fonts
 │   ├── screens.rpy         # stock screens; the only edit is `use fw_pref_language`
 │   │                       # + `use fw_pref_machine` in preferences
-│   ├── images/{fw,tokens,ration}/  # per-novel artwork — see §6
-│   ├── audio/{fw,tk,rt}/   # per-novel audio; music is sourced, effects synthesised
+│   ├── images/{fw,tokens,ration,yan}/  # per-novel artwork — see §6
+│   ├── audio/{fw,tk,rt,yan}/  # per-novel audio; music is sourced, effects synthesised
 │   ├── gui/                # launcher-generated button/bar/frame art — do not edit
 │   └── libs/               # third-party .rpy libraries, if ever needed
 ├── art/
@@ -157,7 +158,7 @@ What that buys, and the rules that keep it from becoming a gimmick:
   line is never explained or repeated. If a line explains instead of unsettling, it does not belong.
 - **Its voice is `define machine = Character(...)` with no image and no attributes.** Never write
   `machine happy "…"` — it has no sprite and Ren'Py will raise on say attributes.
-- **One entry in the list, however many novels there are.** Adding novel #2 adds a row to
+- **One entry in the list, however many novels there are.** Adding a novel adds a row to
   `screen main_menu`, a `label story_<slug>` in `game/shell/hub.rpy`, and its own folders. It does
   not add a screen.
 
@@ -718,8 +719,8 @@ image resolves (a missing image shows Ren'Py's grey "not found" placeholder, and
   1024², 1024×1536 and 1920×1080, QI2 Turbo (Q4 GGUF) at 1024² and 1920×1088 — plus sprite keying
   to RGBA (§5.5). Probe assets in `art/probes/`.
 - Missing models listed in §5.4: no background/character LoRAs yet, no SeedVR2 upscaler, no SAM 3.1.
-- **Novel #4 started: «Нож»** — `game/stories/yan/`, six chapters and a prologue, Russian, ends at
-  the inn where part two will begin. Adds two rules that hold for the whole series from here on:
+- **Novel #4 started: «Нож»** — `game/stories/yan/`, seven chapters and a prologue, Russian, ends on
+  the market square where the first plan is made; part two is not written. Adds two rules that hold for the whole series from here on:
   **a background never contains people** (the positive prompt says the room is empty and the
   negative names every human noun — a sleeping figure once got into an empty izba and the frame was
   thrown away), and **the first-person narrator has no sprite** (Yan is only ever seen on a CG, as
