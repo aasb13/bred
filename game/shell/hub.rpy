@@ -204,6 +204,7 @@ label story_yan:
 
     call yan_ch5
     call yan_ch6
+    call yan_ch7
 
     $ yan_music(None, fade=3.0)
 
