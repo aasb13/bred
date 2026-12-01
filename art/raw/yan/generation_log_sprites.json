@@ -1,0 +1,162 @@
+{
+ "bandit angry.png": {
+  "attempt": 1,
+  "character": "bandit",
+  "emotion": "angry",
+  "file": "bandit angry.png",
+  "ok": true,
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, heavy-set man, 35 years old, shaved head, a long white scar across one cheek, broken nose, small hard eyes, ragged fur vest over a rusted chainmail shirt, a heavy knife tucked in his belt, thick arms, furrowed brow, gritted teeth, glaring at viewer, angry expression, cowboy shot, standing, facing viewer, arms at sides, plain flat solid green background, simple background, flat even studio lighting, whole head inside the frame with clear green space above the hair, nothing cropped at any edge",
+  "render_s": 24.5,
+  "seed": 440404
+ },
+ "bandit neutral.png": {
+  "attempt": 1,
+  "character": "bandit",
+  "emotion": "neutral",
+  "file": "bandit neutral.png",
+  "ok": true,
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, heavy-set man, 35 years old, shaved head, a long white scar across one cheek, broken nose, small hard eyes, ragged fur vest over a rusted chainmail shirt, a heavy knife tucked in his belt, thick arms, neutral expression, calm face, closed mouth, looking at viewer, giving nothing away, cowboy shot, standing, facing viewer, arms at sides, plain flat solid green background, simple background, flat even studio lighting, whole head inside the frame with clear green space above the hair, nothing cropped at any edge",
+  "render_s": 212.7,
+  "seed": 440404
+ },
+ "bandit2 neutral.png": {
+  "attempt": 1,
+  "character": "bandit2",
+  "emotion": "neutral",
+  "file": "bandit2 neutral.png",
+  "ok": true,
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, young man, 22 years old, long greasy black hair tied back badly, thin moustache, hollow cheeks, dirty padded jacket over a hemp shirt, a short knife in the belt, a rope over one shoulder, neutral expression, calm face, closed mouth, looking at viewer, giving nothing away, cowboy shot, standing, facing viewer, arms at sides, plain flat solid green background, simple background, flat even studio lighting, whole head inside the frame with clear green space above the hair, nothing cropped at any edge",
+  "render_s": 26.5,
+  "seed": 440405
+ },
+ "hostess neutral.png": {
+  "attempt": 1,
+  "character": "hostess",
+  "emotion": "neutral",
+  "file": "hostess neutral.png",
+  "ok": true,
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, woman, 40 years old, brown hair tied back under a white kerchief, round calm face, sleeves rolled past the elbow, a dark wool dress with a clean apron, flour on her forearms, neutral expression, calm face, closed mouth, looking at viewer, giving nothing away, cowboy shot, standing, facing viewer, arms at sides, plain flat solid green background, simple background, flat even studio lighting, whole head inside the frame with clear green space above the hair, nothing cropped at any edge",
+  "render_s": 24.3,
+  "seed": 440407
+ },
+ "hostess warm.png": {
+  "attempt": 1,
+  "character": "hostess",
+  "emotion": "warm",
+  "file": "hostess warm.png",
+  "ok": true,
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, woman, 40 years old, brown hair tied back under a white kerchief, round calm face, sleeves rolled past the elbow, a dark wool dress with a clean apron, flour on her forearms, soft half smile, eyes slightly closed, warm satisfied expression, cowboy shot, standing, facing viewer, arms at sides, plain flat solid green background, simple background, flat even studio lighting, whole head inside the frame with clear green space above the hair, nothing cropped at any edge",
+  "render_s": 24.3,
+  "seed": 440407
+ },
+ "ijik angry.png": {
+  "attempt": 1,
+  "character": "ijik",
+  "emotion": "angry",
+  "file": "ijik angry.png",
+  "ok": true,
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, young man, 24 years old, broad shoulders and thick neck, shaggy brown hair, a thin pale scar through one eyebrow, stubble, brown leather vest over a dirty grey shirt with rolled sleeves, a long knife at the belt, bare forearms, furrowed brow, gritted teeth, glaring at viewer, angry expression, cowboy shot, standing, facing viewer, arms at sides, plain flat solid green background, simple background, flat even studio lighting, whole head inside the frame with clear green space above the hair, nothing cropped at any edge",
+  "render_s": 210.8,
+  "seed": 440402
+ },
+ "ijik grin.png": {
+  "attempt": 1,
+  "character": "ijik",
+  "emotion": "grin",
+  "file": "ijik grin.png",
+  "ok": true,
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, young man, 24 years old, broad shoulders and thick neck, shaggy brown hair, a thin pale scar through one eyebrow, stubble, brown leather vest over a dirty grey shirt with rolled sleeves, a long knife at the belt, bare forearms, wide boastful grin, teeth showing, chin raised, proud expression, cowboy shot, standing, facing viewer, arms at sides, plain flat solid green background, simple background, flat even studio lighting, whole head inside the frame with clear green space above the hair, nothing cropped at any edge",
+  "render_s": 33.0,
+  "seed": 440402
+ },
+ "ijik neutral.png": {
+  "attempt": 1,
+  "character": "ijik",
+  "emotion": "neutral",
+  "file": "ijik neutral.png",
+  "ok": true,
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, young man, 24 years old, broad shoulders and thick neck, shaggy brown hair, a thin pale scar through one eyebrow, stubble, brown leather vest over a dirty grey shirt with rolled sleeves, a long knife at the belt, bare forearms, neutral expression, calm face, closed mouth, looking at viewer, giving nothing away, cowboy shot, standing, facing viewer, arms at sides, plain flat solid green background, simple background, flat even studio lighting, whole head inside the frame with clear green space above the hair, nothing cropped at any edge",
+  "render_s": 337.3,
+  "seed": 440402
+ },
+ "mother angry.png": {
+  "attempt": 1,
+  "character": "mother",
+  "emotion": "angry",
+  "file": "mother angry.png",
+  "ok": true,
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, middle-aged woman, 45 years old, greying brown hair tied back under a dark linen headscarf, tired lined face, deep-set eyes, dark brown wool dress with a woven belt, a plain wooden cross on a cord at her neck, work-worn hands, furrowed brow, gritted teeth, glaring at viewer, angry expression, cowboy shot, standing, facing viewer, arms at sides, plain flat solid green background, simple background, flat even studio lighting, whole head inside the frame with clear green space above the hair, nothing cropped at any edge",
+  "render_s": 215.2,
+  "seed": 440403
+ },
+ "mother neutral.png": {
+  "attempt": 1,
+  "character": "mother",
+  "emotion": "neutral",
+  "file": "mother neutral.png",
+  "ok": true,
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, middle-aged woman, 45 years old, greying brown hair tied back under a dark linen headscarf, tired lined face, deep-set eyes, dark brown wool dress with a woven belt, a plain wooden cross on a cord at her neck, work-worn hands, neutral expression, calm face, closed mouth, looking at viewer, giving nothing away, cowboy shot, standing, facing viewer, arms at sides, plain flat solid green background, simple background, flat even studio lighting, whole head inside the frame with clear green space above the hair, nothing cropped at any edge",
+  "render_s": 211.0,
+  "seed": 440403
+ },
+ "neighbour neutral.png": {
+  "attempt": 1,
+  "character": "neighbour",
+  "emotion": "neutral",
+  "file": "neighbour neutral.png",
+  "ok": true,
+  "prompt": "1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, old woman, 60 years old, thin grey hair under a dark kerchief, deep lined face, small sharp eyes, a wool shawl over a dark dress, gnarled hands, neutral expression, calm face, closed mouth, looking at viewer, giving nothing away, cowboy shot, standing, facing viewer, arms at sides, plain flat solid green background, simple background, flat even studio lighting, whole head inside the frame with clear green space above the hair, nothing cropped at any edge",
+  "render_s": 24.3,
+  "seed": 440408
+ },
+ "taverner neutral.png": {
+  "attempt": 1,
+  "character": "taverner",
+  "emotion": "neutral",
+  "file": "taverner neutral.png",
+  "ok": true,
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, middle-aged man, 45 years old, short grey-brown hair, calm broad face, short beard, clean undyed linen shirt with rolled sleeves, a stained work apron, a wooden ladle in one hand, neutral expression, calm face, closed mouth, looking at viewer, giving nothing away, cowboy shot, standing, facing viewer, arms at sides, plain flat solid green background, simple background, flat even studio lighting, whole head inside the frame with clear green space above the hair, nothing cropped at any edge",
+  "render_s": 24.5,
+  "seed": 440406
+ },
+ "yan cold.png": {
+  "attempt": 1,
+  "character": "yan",
+  "emotion": "cold",
+  "file": "yan cold.png",
+  "ok": true,
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, young man, 19 years old, short dark brown hair combed flat, pale narrow face, dull grey eyes, thin mouth, plain unbleached linen tunic with a rope belt, a short leather knife sheath hanging at the hip, clean hands, expressionless, blank stare, lips pressed together, dead eyes, no smile, cowboy shot, standing, facing viewer, arms at sides, plain flat solid green background, simple background, flat even studio lighting, whole head inside the frame with clear green space above the hair, nothing cropped at any edge",
+  "render_s": 32.4,
+  "seed": 440401
+ },
+ "yan fear.png": {
+  "attempt": 1,
+  "character": "yan",
+  "emotion": "fear",
+  "file": "yan fear.png",
+  "ok": true,
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, young man, 19 years old, short dark brown hair combed flat, pale narrow face, dull grey eyes, thin mouth, plain unbleached linen tunic with a rope belt, a short leather knife sheath hanging at the hip, clean hands, wide eyes, raised inner eyebrows, parted lips, frightened expression, sweat, cowboy shot, standing, facing viewer, arms at sides, plain flat solid green background, simple background, flat even studio lighting, whole head inside the frame with clear green space above the hair, nothing cropped at any edge",
+  "render_s": 34.3,
+  "seed": 440401
+ },
+ "yan neutral.png": {
+  "attempt": 1,
+  "character": "yan",
+  "emotion": "neutral",
+  "file": "yan neutral.png",
+  "ok": true,
+  "prompt": "1boy, solo, masterpiece, best quality, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, artist:kantoku, young man, 19 years old, short dark brown hair combed flat, pale narrow face, dull grey eyes, thin mouth, plain unbleached linen tunic with a rope belt, a short leather knife sheath hanging at the hip, clean hands, neutral expression, calm face, closed mouth, looking at viewer, giving nothing away, cowboy shot, standing, facing viewer, arms at sides, plain flat solid green background, simple background, flat even studio lighting, whole head inside the frame with clear green space above the hair, nothing cropped at any edge",
+  "render_s": 66.4,
+  "seed": 440401
+ },
+ "yan warm.png": {
+  "attempt": 1,
+  "character": "yan",
+  "emotion": "warm",
+  "file": "yan warm.png",
+  "ok": true,
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, young man, 19 years old, short dark brown hair combed flat, pale narrow face, dull grey eyes, thin mouth, plain unbleached linen tunic with a rope belt, a short leather knife sheath hanging at the hip, clean hands, soft half smile, eyes slightly closed, warm satisfied expression, cowboy shot, standing, facing viewer, arms at sides, plain flat solid green background, simple background, flat even studio lighting, whole head inside the frame with clear green space above the hair, nothing cropped at any edge",
+  "render_s": 32.4,
+  "seed": 440401
+ }
+}

@@ -718,6 +718,18 @@ image resolves (a missing image shows Ren'Py's grey "not found" placeholder, and
   1024², 1024×1536 and 1920×1080, QI2 Turbo (Q4 GGUF) at 1024² and 1920×1088 — plus sprite keying
   to RGBA (§5.5). Probe assets in `art/probes/`.
 - Missing models listed in §5.4: no background/character LoRAs yet, no SeedVR2 upscaler, no SAM 3.1.
+- **Novel #4 started: «Нож»** — `game/stories/yan/`, six chapters and a prologue, Russian, ends at
+  the inn where part two will begin. Adds two rules that hold for the whole series from here on:
+  **a background never contains people** (the positive prompt says the room is empty and the
+  negative names every human noun — a sleeping figure once got into an empty izba and the frame was
+  thrown away), and **the first-person narrator has no sprite** (Yan is only ever seen on a CG, as
+  Jorn was in «Рацион»).
+- The box this repository is built on carries **one checkpoint only**: Anima-Aesthetic v1.0 Q5_K_M in
+  `~/ComfyUI-Shared/models/`, plus its Qwen encoder and VAE. QI2 is not installed here, and
+  `GET /models/diffusion_models` does not list the Anima GGUF even though `UnetLoaderGGUF` loads it —
+  check `/object_info/UnetLoaderGGUF`, not `/models`. Measured: **93 s** a 1280×720 background at 30
+  steps (Lanczos'd to 1920×1080 afterwards, because 1920×1080 natively is outside Anima's range and
+  costs 254 s), **24 s** a 768×1152 sprite at 8 steps turbo.
 
 ---
 

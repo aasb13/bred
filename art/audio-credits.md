@@ -166,3 +166,42 @@ The two attribution-licensed files must keep their credit wherever the game ship
 The engine loop is 23 s and is played as one shot under the loading scene, so it
 does not need a seam; the other five are under a second and are played from
 `rt_sfx()` in `game/stories/ration/scope.rpy`.
+
+## Novel #4 — «Нож»
+
+Five beds and six effects, all **CC0 1.0**, all downloaded once from OpenGameArt and committed, so
+the build still makes no request. The beds are prepared by `art/tools/music_prep.py` (loop seam,
+then one loudness target of −21 LUFS); the effects are levelled to −18 LUFS and cut short with
+ffmpeg, because a one-shot does not need a seam and does need to be audible.
+
+| file | use | title | author | licence | source |
+| --- | --- | --- | --- | --- | --- |
+| `hearth.ogg` | the izba, the tavern, the loft — the warm rooms | Medieval: The Old Tower Inn | RandomMind | **CC0 1.0** | <https://opengameart.org/content/medieval-the-old-tower-inn> |
+| `road.ogg` | the road to the forest, the ride south | Medieval: Exploration | RandomMind | **CC0 1.0** | <https://opengameart.org/content/medieval-exploration> |
+| `still.ogg` | the inn after everything — steady, fed, no dark note in it | Medieval: The Bard's Tale | RandomMind | **CC0 1.0** | <https://opengameart.org/content/medieval-the-bards-tale> |
+| `camp.ogg` | the camp, the boar, the last good evening | War Theme | Spring Spring | **CC0 1.0** | <https://opengameart.org/content/war-theme> |
+| `rain.ogg` | the night of the camp and the killing | rain and thunders (Dark Rainy Night ambience) | kindland | **CC0 1.0** | <https://opengameart.org/content/rain-and-thunders> |
+| `bowl.ogg` | a clay pot set down: the food, every time | 50 RPG sound effects | Kenney | **CC0 1.0** | <https://opengameart.org/content/50-rpg-sound-effects> |
+| `door.ogg` | the door closing on him, the neighbour at the door, the inn door | Door Open, Door Close Set | qubodup | **CC0 1.0** | <https://opengameart.org/content/door-open-door-close-set> |
+| `step.ogg` | walking out of the house, into the tavern, across the camp | Fantozzi's Footsteps (Grass/Sand & Stone) | qubodup | **CC0 1.0** | <https://opengameart.org/content/fantozzis-footsteps-grasssand-stone> |
+| `knife.ogg` | the hand coming down, twice | 50 RPG sound effects | Kenney | **CC0 1.0** | <https://opengameart.org/content/50-rpg-sound-effects> |
+| `horse.ogg` | the ride out of the camp — the last thing in chapter five | Horse Gallop on different surfaces (grass) | StephenSaldanha, via congusbongus | **CC0 1.0** | <https://opengameart.org/content/horse-gallop-on-different-surfaces> |
+| `boar.ogg` | the boar turning around | Animal or beast sounds (growl) | qubodup | **CC0 1.0** | <https://opengameart.org/content/animal-or-beast-sounds> |
+
+Seam ratios after preparation (a value near 1.0 means the loop point is as smooth as the music
+itself): `hearth` 1.34, `road` 1.51, `still` 0.49, `camp` 1.43, `rain` 3.46. The rain bed needed a
+twelve-second crossfade instead of four — it is noise, and a noise bed folds badly at a short seam.
+
+The horse went through three attempts: a universal-library trot ("Horse Trotting"), a
+public-domain whinny from Wikimedia Commons, and a six-horse recording, all rejected by ear. What
+shipped is the *grass* stride from congusbongus's foley pack, derived from StephenSaldanha's
+`SRS_Foley_Horse_Galloping` (CC0), repeated to three seconds so it reads as a departure rather than
+a single step.
+
+(An earlier attempt — a folio trot ("Horse Trotting") and a public-domain
+whinny from Wikimedia Commons — both came back from the owner as unusable, and he is right: the
+library trot is hands clapped against a table, and the whinny is a recording of a distressed animal
+fed through a bad microphone. The scene does not need it: Yan saddles a horse for the first time in
+his life, the horse stands and puts up with him, and silence under rain carries that better than a
+sound effect. Nothing was kept from either attempt; `art/raw/yan/dropped/horse_rejected.ogg` is the
+folio trot, kept only as the record of what was tried.

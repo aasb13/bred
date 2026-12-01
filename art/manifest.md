@@ -174,3 +174,52 @@ Pel's four frames are the only sprites in the series not rendered turbo: the eig
 samples at CFG 1.0, where the negative branch is never evaluated, and it kept seating small
 figures and debris on his hair. He takes the full 30-step, CFG 4 recipe at 46 s a frame, which
 is the one place the consistency rule in §5.8 is deliberately broken.
+
+
+---
+
+# Asset manifest — «Нож» (novel #4)
+
+Written by hand, not by `manifest.py`: that generator is wired to novel #1's tables. Rows are derived from `art/raw/yan/generation_log_*.json`, which the generators write as they run, so seed and prompt are exactly what was rendered.
+
+Common to every row: **Anima-Aesthetic v1.0 Q5_K_M** (`UnetLoaderGGUF`), `qwen_3_06b_base` encoder, `qwen_image_vae`, euler/simple.
+
+
+## Backgrounds and CGs — 1280×720 render, Lanczos to 1920×1080
+
+| file | seed | steps/cfg | render | prompt (style block abbreviated) |
+| --- | --- | --- | --- | --- |
+| `bg yan camp night.png` | 440106 | 30 / 4.0 | 114 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
+| `bg yan camp.png` | 440105 | 30 / 4.0 | 97 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
+| `bg yan inn.png` | 440109 | 30 / 4.0 | 99 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
+| `bg yan izba night.png` | 440102 | 30 / 4.0 | 119 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
+| `bg yan izba.png` | 440101 | 30 / 4.0 | 301 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
+| `bg yan loft.png` | 440110 | 30 / 4.0 | 115 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
+| `bg yan road.png` | 440104 | 30 / 4.0 | 111 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
+| `bg yan tavern.png` | 440103 | 30 / 4.0 | 101 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
+| `bg yan thicket.png` | 440107 | 30 / 4.0 | 105 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
+| `bg yan village.png` | 440108 | 30 / 4.0 | 111 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
+| `cg yan bread.png` | 440114 | 30 / 4.0 | 93 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
+| `cg yan camp.png` | 440112 | 30 / 4.0 | 95 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
+| `cg yan ijik.png` | 440113 | 30 / 4.0 | 90 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
+| `cg yan knife.png` | 440111 | 30 / 4.0 | 97 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
+
+## Sprites — 768×1152 render, keyed, Lanczos to 1024×1536 RGBA
+
+| file | character | emotion | seed | steps/cfg | render | prompt (style block abbreviated) |
+| --- | --- | --- | --- | --- | --- | --- |
+| `bandit angry.png` | bandit | angry | 440404 | turbo 8 / 1.0 | 24 s | 1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded a… |
+| `bandit neutral.png` | bandit | neutral | 440404 | turbo 8 / 1.0 | 213 s | 1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded a… |
+| `bandit2 neutral.png` | bandit2 | neutral | 440405 | turbo 8 / 1.0 | 26 s | 1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded a… |
+| `hostess neutral.png` | hostess | neutral | 440407 | turbo 8 / 1.0 | 24 s | 1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded … |
+| `hostess warm.png` | hostess | warm | 440407 | turbo 8 / 1.0 | 24 s | 1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded … |
+| `ijik angry.png` | ijik | angry | 440402 | turbo 8 / 1.0 | 211 s | 1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded a… |
+| `ijik grin.png` | ijik | grin | 440402 | turbo 8 / 1.0 | 33 s | 1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded a… |
+| `ijik neutral.png` | ijik | neutral | 440402 | turbo 8 / 1.0 | 337 s | 1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded a… |
+| `mother angry.png` | mother | angry | 440403 | turbo 8 / 1.0 | 215 s | 1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded … |
+| `mother neutral.png` | mother | neutral | 440403 | turbo 8 / 1.0 | 211 s | 1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded … |
+| `neighbour neutral.png` | neighbour | neutral | 440408 | turbo 8 / 1.0 | 24 s | 1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded … |
+| `taverner neutral.png` | taverner | neutral | 440406 | turbo 8 / 1.0 | 24 s | 1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded a… |
+
+Четыре кадра Яна (`yan neutral`, `warm`, `cold`, `fear`) были отрендерены и не пошли в игру: рассказчик в этой серии спрайта не получает. Плашки лежат в `art/raw/yan/dropped/`.
+

@@ -1,0 +1,114 @@
+{
+ "bg yan camp night.png": {
+  "attempt": 1,
+  "file": "bg yan camp night.png",
+  "ok": true,
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, the same bandit camp at night in heavy rain, two sagging wet tents, the campfire drowned and hissing, wet black ashes and steam, puddles in the churned mud, dark tree trunks, almost no light at all, only the dull red glow of drowned embers and a faint cold sheen on the wet canvas, the frame is dark blue and black, rain falling as streaks, empty camp, no people in the frame",
+  "render_s": 113.8,
+  "seed": 440106
+ },
+ "bg yan camp.png": {
+  "attempt": 1,
+  "file": "bg yan camp.png",
+  "ok": true,
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, a bandit camp in a forest thicket, two patched canvas tents, a campfire with an iron spit and a hanging pot, tree stumps used as seats, a saddle on the ground, axes and a coil of rope by a tent, smoke rising into pine branches, daylight filtered through the branches, the fire adding a small orange glow, the camp is poor and trampled, mud and pine needles everywhere, smoke hanging between the tree trunks, nobody in the camp, no people in the frame",
+  "render_s": 96.8,
+  "seed": 440105
+ },
+ "bg yan inn.png": {
+  "attempt": 1,
+  "file": "bg yan inn.png",
+  "ok": true,
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, a village inn interior, a wooden counter with a barrel and a row of clay mugs, shelves of pottery, a long table with benches, a wooden staircase going up, an iron cauldron in the hearth, clean rushes on the floor, warm firelight from the hearth, the staircase and the upper part of the room in half shadow, the room is clean and warm and smells of food, brighter than the izba, empty room, no people in the frame",
+  "render_s": 98.9,
+  "seed": 440109
+ },
+ "bg yan izba night.png": {
+  "attempt": 1,
+  "file": "bg yan izba night.png",
+  "ok": true,
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, the same empty peasant izba at night, a big whitewashed clay stove in the corner, a rough dark wooden table, a long bench with a folded grey wool blanket, dark wooden ceiling beams, a clay jar on a shelf, the shutter closed, an oil lamp on the table burning very low, a folded wool blanket left on the bench, everything still and nobody in the room, one dying candle flame as the only light, deep shadows thrown from the stove up to the ceiling, the room is nearly black, the bench and the lamp the only readable shapes, empty room, no people in the frame",
+  "render_s": 119.3,
+  "seed": 440102
+ },
+ "bg yan izba.png": {
+  "attempt": 1,
+  "file": "bg yan izba.png",
+  "ok": true,
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, a medieval eastern european peasant izba interior, a big whitewashed clay stove in the corner, a rough dark wooden table, a long bench with a folded grey wool blanket, dark wooden ceiling beams, a clay jar on a shelf, a clay bowl and a wooden spoon on the table, a small window with a closed wooden shutter, a bunch of dried herbs hanging from a beam, a coarse linen shirt drying by the stove, grey daylight through the small window, flat and cold, one dull ember glow from the stove mouth, the room is poor and swept clean, wood and clay and nothing else, empty room, no people in the frame",
+  "render_s": 300.9,
+  "seed": 440101
+ },
+ "bg yan loft.png": {
+  "attempt": 1,
+  "file": "bg yan loft.png",
+  "ok": true,
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, an attic room above an inn, three simple wooden beds with straw mattresses and grey wool blankets, a low sloped ceiling with heavy beams, a narrow window in the wall, a small oil lamp on the windowsill, a wooden chest, folded linen on the end of one bed, one small lamp as the only light, warm and close, the far corner of the attic in soft darkness, the room is clean and quiet, the blankets smooth, empty room, no people in the frame",
+  "render_s": 114.7,
+  "seed": 440110
+ },
+ "bg yan road.png": {
+  "attempt": 1,
+  "file": "bg yan road.png",
+  "ok": true,
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, a narrow forest road in a wet autumn, dark spruce trees crowding both sides, deep muddy wheel ruts, a fallen birch trunk at the edge of the road, grey overcast sky visible through the branches, flat overcast daylight, no sun, no shadows, the sky a pale grey strip, everything is wet and grey-green, the road goes into the forest and the forest closes over it, empty road, no people in the frame",
+  "render_s": 110.7,
+  "seed": 440104
+ },
+ "bg yan tavern.png": {
+  "attempt": 1,
+  "file": "bg yan tavern.png",
+  "ok": true,
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, a village tavern interior in the evening, low ceiling with dark beams, long rough tables and benches, tallow candles in clay saucers, a wooden counter with a barrel behind it, a stone hearth with an iron cauldron hanging over the fire, clay mugs and a wet rag on the counter, a shelf of mismatched pottery, bunches of onions hanging from a beam, warm yellow light from the hearth and the tallow candles, smoke in the air, the ceiling and the far corners in shadow, the room is warm, full of smoke, owned and lived in, empty room, no people in the frame",
+  "render_s": 100.9,
+  "seed": 440103
+ },
+ "bg yan thicket.png": {
+  "attempt": 1,
+  "file": "bg yan thicket.png",
+  "ok": true,
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, a narrow clearing in dense undergrowth, ferns and wet grass, twisted bushes, a shallow stream at the edge, no path, branches closing the frame on every side, a narrow grey opening of sky between the branches, most of the frame in green shadow, the place is choked with green and wet, no horizon, no way out of the frame, empty clearing, no people in the frame",
+  "render_s": 104.9,
+  "seed": 440107
+ },
+ "bg yan village.png": {
+  "attempt": 1,
+  "file": "bg yan village.png",
+  "ok": true,
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, a village under the wall of a stone castle, the grey stone wall and two square towers rising above the roofs, wooden houses with turf roofs, a cart stuck in the mud, puddles, an open wooden gate in the wall, smoke from chimneys, overcast afternoon, flat grey light, no sun, the castle wall fills the upper half of the frame and the village sits small under it, empty street, no people in the frame",
+  "render_s": 110.8,
+  "seed": 440108
+ },
+ "cg yan bread.png": {
+  "attempt": 1,
+  "file": "cg yan bread.png",
+  "ok": true,
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, a close shot of a warm inn table, an iron pot of hot porridge with butter melting in it, a thick slice of white bread beside it, a wooden spoon, two hands resting on the wood, steam rising, warm firelight from the side, the steam catching the light, the background soft and dark, the frame is warm, close and abundant, the hands are still and clean",
+  "render_s": 92.7,
+  "seed": 440114
+ },
+ "cg yan camp.png": {
+  "attempt": 1,
+  "file": "cg yan camp.png",
+  "ok": true,
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, a bandit camp at night in heavy rain, dark shapes lying between two sagging tents, one figure standing among them holding a short dagger at his side, a drowned campfire glowing red, rain falling as bright streaks through the embers' light, faces not visible, the only light is the red glow of the drowned fire, everything else black and wet, the frame is dark, cold and quiet, the standing figure is the only vertical thing in it",
+  "render_s": 94.6,
+  "seed": 440112
+ },
+ "cg yan ijik.png": {
+  "attempt": 1,
+  "file": "cg yan ijik.png",
+  "ok": true,
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, a close shot inside a dark tent, a young man asleep on his side with his knees drawn up, his face peaceful and young, another young man kneeling over him holding a short dagger near his throat without touching it, the sleeper's hair in the kneeling man's hand, dim red ember light from an opening in the tent, the sleeping face the brightest thing in the frame, the moment is held, nothing is happening yet, the blade is close and the hand is not moving",
+  "render_s": 90.5,
+  "seed": 440113
+ },
+ "cg yan knife.png": {
+  "attempt": 1,
+  "file": "cg yan knife.png",
+  "ok": true,
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, a dark peasant izba at night seen from behind a standing figure, the figure in a grey linen tunic with a short kitchen knife raised in one hand, an older woman asleep on top of the clay stove under a wool blanket, her face turned to the wall, one dying candle on the table, no blood, a single dying candle, warm on the raised hand and the blanket, the rest of the room almost black, the composition is still and quiet, the knife is small and ordinary, the horror is in how calm the frame is",
+  "render_s": 96.8,
+  "seed": 440111
+ }
+}

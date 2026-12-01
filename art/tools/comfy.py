@@ -139,6 +139,31 @@ def anima(prompt, negative, width, height, seed, steps=8, cfg=1.0,
     return g
 
 
+# The box this repository is built on ships one SDXL-family checkpoint and no
+# Anima UNET, so «Нож» renders through CheckpointLoaderSimple. See art/style.md,
+# section «Новелла №4», for why the recipe and the artist-tag syntax changed.
+SDXL_CKPT = "NoobAI-XL-v1.1.safetensors"
+
+
+def checkpoint(prompt, negative, width, height, seed, steps=26, cfg=5.0,
+               sampler="euler_ancestral", scheduler="karras", prefix="vn/yan",
+               batch=1, ckpt=SDXL_CKPT):
+    """SDXL-family txt2img through CheckpointLoaderSimple (NoobAI-XL at 26 steps / CFG 5)."""
+    return {
+        "1": {"class_type": "CheckpointLoaderSimple", "inputs": {"ckpt_name": ckpt}},
+        "2": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["1", 1], "text": prompt}},
+        "3": {"class_type": "CLIPTextEncode", "inputs": {"clip": ["1", 1], "text": negative}},
+        "4": {"class_type": "EmptyLatentImage", "inputs": {"width": width, "height": height, "batch_size": batch}},
+        "5": {"class_type": "KSampler", "inputs": {
+            "model": ["1", 0], "seed": seed, "steps": steps, "cfg": cfg,
+            "sampler_name": sampler, "scheduler": scheduler,
+            "positive": ["2", 0], "negative": ["3", 0],
+            "latent_image": ["4", 0], "denoise": 1.0}},
+        "6": {"class_type": "VAEDecode", "inputs": {"samples": ["5", 0], "vae": ["1", 2]}},
+        "7": {"class_type": "SaveImage", "inputs": {"images": ["6", 0], "filename_prefix": prefix}},
+    }
+
+
 def chroma_key(image_name, prefix="vn/fw_keyed", tolerance=0.15, softness=0.12,
                despill=0.65, edge_width=3, matte_cleanup=0.1, foreground_recover=0.35,
                edge_decontaminate=0.75, edge_choke=0.08, matte_method="screen_matte",
