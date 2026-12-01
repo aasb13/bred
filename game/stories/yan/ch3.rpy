@@ -34,6 +34,9 @@ label yan_ch3:
     hide mother
     with dissolve
 
+    show neighbour neutral at yan_near_left
+    with dissolve
+
     neighbour "Ян? Здорово живёшь. А мать где?"
     yan "К тётке ушла. В Мокрое."
     neighbour "В Мокрое? Что это её понесло?"
@@ -46,6 +49,9 @@ label yan_ch3:
     neighbour "А ты чего не на поле? Страда же."
     yan "Я уезжаю. К отцу, на войну."
     neighbour "А-а."
+
+    hide neighbour
+    with dissolve
 
     "Она уходит. Я стою в дверях и смотрю, как она идёт через двор, и вижу, что она идёт не к себе, а к следующему дому."
 

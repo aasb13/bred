@@ -47,6 +47,9 @@ label yan_ch6:
 
     "За стойкой стоит хозяин. У него тоже спокойное лицо. У него на всё спокойное лицо."
 
+    show taverner neutral at yan_center
+    with dissolve
+
     taverner "С дороги?"
     yan "С дороги."
     taverner "Есть будешь или пить?"
@@ -76,12 +79,15 @@ label yan_ch6:
 
     yan "Давай."
 
-    hide mother
+    hide taverner
     with dissolve
 
     scene bg yan inn with dissolve
 
     $ yan_sfx("bowl", 0.6)
+
+    show hostess neutral at yan_center
+    with dissolve
 
     "Хозяйка ставит передо мной горшок."
 
@@ -91,9 +97,15 @@ label yan_ch6:
 
     "Я ем и не могу остановиться, и когда доедаю, она, ничего не спрашивая, кладёт мне вторую добавку."
 
+    show hostess warm at yan_center
+    with dissolve
+
     hostess "Худой. Ешь."
 
     "Она говорит это, не глядя на меня, а глядя в горшок, и это лучшее, что мне говорили за год."
+
+    hide hostess
+    with dissolve
 
     scene bg yan loft with dissolve
 
@@ -115,16 +127,25 @@ label yan_ch6:
 
     "Хозяйка тоже почти не спрашивает. Почти."
 
+    show hostess neutral at yan_center
+    with dissolve
+
     hostess "Ты у меня за месяц ни разу не попросил соли."
     yan "Соли?"
     hostess "Все просят. Мужчины, которые с дороги, первым делом соль просят. Ты не просишь."
     yan "Я привык без."
+
+    hide hostess
+    with dissolve
 
     "Она минуту смотрит на меня, потом пожимает плечами и уходит."
 
     scene bg yan inn with dissolve
 
     "А на второй неделе приходит вопрос."
+
+    show hostess neutral at yan_center
+    with dissolve
 
     hostess "Ты из-под Вершова, да?"
     yan "Да."
@@ -149,9 +170,16 @@ label yan_ch6:
 
     yan "Мать ушла к тётке. В Мокрое."
 
+    show taverner neutral at yan_right
+    with dissolve
+
     "Хозяин в это время проходит мимо с бочкой и говорит, не останавливаясь:"
 
     taverner "Не приставай к человеку, мать. У него путь."
+
+    hide hostess
+    hide taverner
+    with dissolve
 
     "И всё. Она разворачивается к печи, он уходит с бочкой, а я остаюсь сидеть с пустой ложкой."
 

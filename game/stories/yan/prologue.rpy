@@ -74,6 +74,10 @@ label yan_prologue:
 
     mother "Отдай."
     yan "Нет."
+
+    show mother angry at yan_center
+    with dissolve
+
     mother "Отдай, Ян."
     yan "Нет."
 

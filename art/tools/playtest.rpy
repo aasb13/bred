@@ -125,6 +125,20 @@ label playtest_boot:
             renpy.quit()
         return
 
+    if os.environ.get("FW_PLAYTEST") == "inn_shot":
+        $ _preferences.text_cps = 0
+        $ _preferences.transitions = 0
+        scene bg yan inn
+        show taverner neutral at yan_right
+        show hostess warm at yan_center
+        show screen _yan_shot("/home/desu/bred/art/raw/yan/inn_shot.png")
+        hostess "Худой. Ешь."
+        python:
+            import sys
+            print("INN SHOT DONE", flush=True); sys.stdout.flush()
+            renpy.quit()
+        return
+
     if os.environ.get("FW_PLAYTEST") == "menutest":
         menu:
             "первый":
