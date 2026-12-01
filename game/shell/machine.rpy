@@ -22,7 +22,16 @@ init python:
     MACHINE_LOG_LIMIT = 40
 
     def machine_remember(who, text):
-        """Append one line to the persistent protocol. Survives everything."""
+        """Append one line to the persistent protocol. Survives everything.
+
+        Во время отката Ren'Py заново проигрывает операторы, чтобы восстановить
+        состояние, а persistent откатом не откатывается — и каждая прокрутка
+        назад дописывала в протокол те же строки ещё раз. Поэтому во время
+        отката запись пропускается: строка уже записана в первый проход.
+        """
+        if renpy.in_rollback():
+            return
+
         log = list(persistent.machine_log or [])
         log.append([who, text])
         if len(log) > MACHINE_LOG_LIMIT:

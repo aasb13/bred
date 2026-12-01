@@ -101,6 +101,30 @@ label playtest_boot:
             renpy.quit()
         return
 
+    if os.environ.get("FW_PLAYTEST") == "rollback":
+        ## Проверка отката через остановку времени: сколько строк протокола
+        ## дописывается за один проход и что остаётся после отката.
+        $ _preferences.text_cps = 0
+        $ _preferences.transitions = 0
+        $ _rb_step = 0
+        "первая реплика до остановки"
+        $ _rb_step += 1
+        if _rb_step == 1:
+            $ _rb_n0 = len(persistent.machine_log or [])
+            call machine_stop("проверка остановки времени")
+            $ _rb_n1 = len(persistent.machine_log or [])
+            $ _rb_can = renpy.can_rollback()
+            $ renpy.rollback(True)
+        python:
+            import sys
+            print("RB step", _rb_step, "log", _rb_n0, "->", _rb_n1, "can_rollback", _rb_can,
+                  "hist", len(_history_list), flush=True)
+            renpy.rollback(True)
+            print("RB after second rollback: log", len(persistent.machine_log or []), flush=True)
+            sys.stdout.flush()
+            renpy.quit()
+        return
+
     if os.environ.get("FW_PLAYTEST") == "menutest":
         menu:
             "первый":
