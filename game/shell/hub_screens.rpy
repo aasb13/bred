@@ -41,6 +41,7 @@ screen main_menu():
                 ("fireworks", _("Ночь фейерверков"), Start(), _("одна ночь · шесть глав · два рассвета")),
                 ("tokens", _("Тёплый контур"), Start("start_tokens"), _("пять имён · одна модель · один тариф")),
                 ("ration", _("Рацион"), Start("start_ration"), _("пять суток · четыре человека · девятьсот ящиков")),
+                ("yan", _("Нож"), Start("start_yan"), _("шесть глав · один нож · ни одного суда")),
             ]:
 
                 textbutton "[title]":
@@ -75,13 +76,22 @@ screen main_menu():
                         text _("не запускалась"):
                             size 20
                             color "#4e5761"
-                else:
+                elif slug == "ration":
                     if persistent.ending_ration == "beacon":
                         text _("пройдена · ты позвал"):
                             size 20
                             color "#7e8a96"
                     elif persistent.ending_ration == "drift":
                         text _("пройдена · одиннадцать суток"):
+                            size 20
+                            color "#7e8a96"
+                    else:
+                        text _("не запускалась"):
+                            size 20
+                            color "#4e5761"
+                else:
+                    if persistent.seen_yan:
+                        text _("пройдена · часть первая, до трактира"):
                             size 20
                             color "#7e8a96"
                     else:
@@ -226,6 +236,10 @@ init python:
         ("cg rt bunk", "Койка", "Рацион"),
         ("cg rt impact", "Попадание", "Рацион"),
         ("cg rt halves", "Две половины", "Рацион"),
+        ("cg yan knife", "Нож над спящей", "Нож"),
+        ("cg yan camp", "Лагерь под дождём", "Нож"),
+        ("cg yan ijik", "Кинжал у горла", "Нож"),
+        ("cg yan bread", "Горшок каши", "Нож"),
     ]
 
 
@@ -252,6 +266,17 @@ init python:
         ("boots.ogg", "Footsteps on different surfaces", "congusbongus", "CC BY 3.0"),
         ("engine.ogg", "Engine Sound", "kurt", "CC BY 3.0"),
         ("alarm.ogg", "Short alarm", "yd", "CC0"),
+        ("hearth.ogg", "The Old Tower Inn", "RandomMind", "CC0"),
+        ("road.ogg", "Exploration", "RandomMind", "CC0"),
+        ("still.ogg", "The Bard's Tale", "RandomMind", "CC0"),
+        ("camp.ogg", "War Theme", "Spring Spring", "CC0"),
+        ("rain.ogg", "Dark Rainy Night", "kindland", "CC0"),
+        ("bowl.ogg", "50 RPG sound effects", "Kenney", "CC0"),
+        ("knife.ogg", "50 RPG sound effects", "Kenney", "CC0"),
+        ("door.ogg", "Door Open, Door Close Set", "qubodup", "CC0"),
+        ("step.ogg", "Fantozzi's Footsteps", "qubodup", "CC0"),
+        ("boar.ogg", "Animal or beast sounds", "qubodup", "CC0"),
+        ("horse.ogg", "Horse Gallop on different surfaces", "StephenSaldanha", "CC0"),
     ]
 
 

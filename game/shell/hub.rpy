@@ -165,6 +165,56 @@ label story_ration:
     return
 
 
+## Четвёртая новелла: «Нож». Средневековая деревня, трактир, лесной лагерь.
+## Первая часть дописана до трактира у замка; дальше — вторая.
+
+label start_yan:
+
+    call machine_boot
+
+    call story_yan
+
+    return
+
+
+label story_yan:
+
+    $ persistent.seen_yan = True
+    $ persistent.ending_yan = None
+    $ yan_part = 1
+    $ fw_ending = None
+
+    $ yan_music(None, fade=1.0)
+
+    scene black
+    with Pause(0.4)
+
+    call machine_intro_yan
+
+    call yan_prologue
+    call yan_ch1
+    call yan_ch2
+
+    call machine_interject("yan_prayer")
+
+    call yan_ch3
+    call yan_ch4
+
+    call machine_stop("Я не считаю грехи. Но я считаю шаги: ты прошёл между палатками девять раз и ни разу не сбился.")
+
+    call yan_ch5
+    call yan_ch6
+
+    $ yan_music(None, fade=3.0)
+
+    scene black
+    with Dissolve(1.4)
+
+    call machine_eject("Кровать, обед и двадцать дней тишины. Я не сказал, что ты их заслужил. Я сказал, что ты их получил.")
+
+    return
+
+
 label story_fireworks:
 
     $ persistent.seen_fireworks = True
