@@ -59,6 +59,9 @@ def main(argv):
         json.dump(index, fh, ensure_ascii=False, indent=2)
 
     target = "%s/content/%d" % (args.root, version)
+    ## rsync не создаёт вложенные каталоги сам: без этого первый прогон падает
+    ## с «mkdir failed: No such file or directory».
+    subprocess.run(["ssh", args.host, "mkdir -p %s" % target], check=True)
     for source in SOURCES:
         cmd = ["rsync", "-a", "--delete", "--info=stats2",
                os.path.join(GAME, source) + "/", "%s:%s/%s/" % (args.host, target, source)]
