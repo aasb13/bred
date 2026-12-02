@@ -58,5 +58,15 @@
   "render_s": 92.4,
   "seed": 440411,
   "steps": 30
+ },
+ "taverner neutral.png": {
+  "cfg": 4.5,
+  "character": "taverner",
+  "emotion": "neutral",
+  "file": "taverner neutral.png",
+  "prompt": "1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku, a middle aged townsman, grey brown hair cut short, a calm broad face, a short beard, a clean undyed linen shirt with the sleeves rolled to the elbow, a stained work apron over it, a wooden ladle held down at his side, neutral expression, calm face, closed mouth, looking at viewer, giving nothing away, cowboy shot, standing, facing viewer, arms at sides, plain flat solid green background, simple background, flat even studio lighting, whole head inside the frame with clear green space above the hair, nothing cropped at any edge",
+  "render_s": 94.3,
+  "seed": 440413,
+  "steps": 30
  }
 }

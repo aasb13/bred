@@ -78,6 +78,16 @@ CHARACTERS = {
                  "a brown wool tunic, a leather purse at his belt, broad thick fingers"),
         "frames": ["neutral", "warm"],
     },
+    "taverner": {
+        "gender": "1boy",
+        "seed": 440413,
+        # Никаких чисел в описании: в турбо-кадре этого человека Anima нарисовала
+        # поверх плашки цифру «45» — она прочитала возраст из промпта как надпись.
+        "desc": ("a middle aged townsman, grey brown hair cut short, a calm broad face, a "
+                 "short beard, a clean undyed linen shirt with the sleeves rolled to the "
+                 "elbow, a stained work apron over it, a wooden ladle held down at his side"),
+        "frames": ["neutral"],
+    },
     "shopman": {
         "gender": "1boy",
         "seed": 440411,
