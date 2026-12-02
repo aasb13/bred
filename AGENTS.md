@@ -25,7 +25,10 @@ A **series of short visual novels** built with Ren'Py.
 
 1. **Network only through the content loader.** Game code reaches the network in exactly one
    place: `game/common/cdn.rpy`, which fetches the versioned art/audio archive from the CDN once,
-   on first launch, and unpacks it into the save directory. Nothing else may call `urlopen` or
+   on first launch, and unpacks it into the save directory. **The host stores those files loose**
+   (`content/<n>/images/`, `content/<n>/audio/`) and assembles `content/<n>/content.zip` itself on
+   the first request, caching it and rebuilding whenever something inside is newer — so a release
+   pushes only what changed through `art/tools/push_content.py` instead of re-uploading the archive. Nothing else may call `urlopen` or
    `renpy.fetch`, no picture or sound is bundled into the desktop and Android builds, and the web
    build ships them loose so the browser streams them from the same host. Fonts stay bundled.
 2. **Images are generated, not fetched.** Never download an image into the repo. If an asset is
