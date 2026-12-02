@@ -15,6 +15,7 @@ define neighbour = Character(_("Соседка"), who_color="#8a8f96", image="ne
 define keeper = Character(_("Хозяин"), who_color="#bfae90", image="keeper")
 define shopman = Character(_("Лавочник"), who_color="#b0a48c")
 define guard = Character(_("Стражник"), who_color="#8f9aa4", image="guard")
+define dealer = Character(_("Барышник"), who_color="#b3a07c", image="dealer")
 
 
 transform yan_center:

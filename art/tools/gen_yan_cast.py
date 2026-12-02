@@ -149,6 +149,17 @@ CHARACTERS = {
                  "leather belt, ink stained fingers, a wooden ruler held down at his side"),
         "frames": ["neutral", "angry"]
     },
+    # Барышник с торга: тот, кто покупает коня в шестой главе. Никаких чисел в
+    # описании — возраст и монеты Anima один раз уже приняла за надпись на плашке.
+    "dealer": {
+        "gender": "1boy",
+        "seed": 440430,
+        "desc": ("a wiry weathered horse trader, sunburned red face, broken nose, close cropped "
+                 "grey hair, a stained leather jerkin over a brown wool shirt, a thick leather "
+                 "purse and a short whip at his belt, a rope halter over one shoulder, narrow "
+                 "appraising eyes, muddy boots"),
+        "frames": ["neutral", "grin", "surprised"],
+    },
     "boy": {
         "gender": "1boy",
         "seed": 440412,
