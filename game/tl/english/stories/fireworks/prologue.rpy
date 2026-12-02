@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/stories/fireworks/prologue.rpy:13
 translate english fw_prologue_0a3625c8:
@@ -34,5 +34,19 @@ translate english fw_prologue_c5b4d559:
 translate english fw_prologue_d34dfdc4:
 
     # "Он был красивый. Это важно: он правда был красивый."
+    "It was beautiful. That matters: it really was beautiful."
+
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/stories/fireworks/prologue.rpy:14
+translate english fw_prologue_8c1f41bf:
+
+    # "Я знал это ещё вчера — стоял на платформе и читал объявление под стеклом. Запоминаю всё, что вижу, и до сих пор это мне ни разу не помогало."
+    "I knew that yesterday — I stood on the platform and read the notice under the glass. I remember everything I see, and it has never once helped me."
+
+# game/stories/fireworks/prologue.rpy:22
+translate english fw_prologue_8c5c55bb:
+
+    # "Он был красивый. Это важно: последнее, что в тот вечер было красивым."
     "It was beautiful. That matters: it really was beautiful."
 

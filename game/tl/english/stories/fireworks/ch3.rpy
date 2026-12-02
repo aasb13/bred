@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/stories/fireworks/ch3.rpy:12
 translate english fw_chapter_three_43fdaf7b:
@@ -845,4 +845,48 @@ translate english fw_chapter_three_02f57331:
 
     # "Мы вошли."
     "We went in."
+
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/stories/fireworks/ch3.rpy:53
+translate english fw_chapter_three_9a95ddaa:
+
+    # "Море было чёрное и почти не двигалось. В такой воде не видно ничего даже днём."
+    "The sea was black and barely moved. I thought that in water like that you can't see anything even in daylight."
+
+# game/stories/fireworks/ch3.rpy:57
+translate english fw_chapter_three_83c2d785:
+
+    # "Я прочитал его сверху донизу."
+    "I read it top to bottom, because I couldn't not read it."
+
+# game/stories/fireworks/ch3.rpy:65
+translate english fw_chapter_three_beb823e6:
+
+    # "Я стоял перед этим расписанием. Город всё это время был гораздо меньше, чем мне казалось."
+    "I stood looking at that timetable and thought that the town had been far smaller this whole time than I'd believed."
+
+# game/stories/fireworks/ch3.rpy:211
+translate english fw_chapter_three_fdfb4545:
+
+    # "Она снова достала лист. В темноте она не видела его, но держала на коленях. Так было легче думать."
+    "She took out the sheet again. In the dark she couldn't see it, but she held it on her knees — it was probably easier to think that way."
+
+# game/stories/fireworks/ch3.rpy:237
+translate english fw_chapter_three_2795a1fd:
+
+    # "Он сказал это без шутки, и это было страшнее всего, что случилось за ночь."
+    "He said it plainly, without a joke, and it was scarier than anything that had happened all night."
+
+# game/stories/fireworks/ch3.rpy:256
+translate english fw_chapter_three_21630b20:
+
+    # "Она споткнулась на рельсе — запнулась и выровнялась."
+    "She tripped on a rail. Not badly — just caught her foot and straightened up."
+
+# game/stories/fireworks/ch3.rpy:313
+translate english fw_chapter_three_c24430df:
+
+    # kaede "Тогда мы пройдём через школу. Это всё равно быстрее, чем вокруг."
+    kaede "Then we cut through the school. It's faster than going around anyway."
 

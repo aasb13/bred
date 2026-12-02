@@ -138,3 +138,19 @@ translate english strings:
     old "Ночь фейерверков"
     new "Ночь фейерверков"
 
+# TODO: Translation updated at 2026-12-02 05:43
+
+translate english strings:
+
+    # game/shell/hub_screens.rpy:40
+    old "Нож"
+    new "Нож"
+
+    # game/shell/hub_screens.rpy:40
+    old "шесть глав · один нож · ни одного суда"
+    new "шесть глав · один нож · ни одного суда"
+
+    # game/shell/hub_screens.rpy:94
+    old "пройдена · часть первая, до трактира"
+    new "пройдена · часть первая, до трактира"
+

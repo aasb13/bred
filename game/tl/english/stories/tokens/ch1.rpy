@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/stories/tokens/ch1.rpy:13
 translate english tk_chapter_one_21ca59fc:
@@ -393,4 +393,72 @@ translate english strings:
     # game/stories/tokens/ch1.rpy:110
     old "Нао — та, что извиняется."
     new "Nao — the one who apologizes."
+
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/stories/tokens/ch1.rpy:28
+translate english tk_chapter_one_b6293711:
+
+    # "Только лица, снятые кто где, и под каждым — короткая строка из справки о человеке."
+    "Only faces, photographed wherever, and under each one a short line, as if from a file on the person."
+
+# game/stories/tokens/ch1.rpy:31
+translate english tk_chapter_one_b3d27643:
+
+    # "Снята у окна: светлое каре, свитер на два размера больше, маленький серебряный брелок на ключице — его положили туда минуту назад."
+    "Photographed by a window: a light bob, a sweater two sizes too big, a small silver charm resting on her collarbone as if it had just been set there."
+
+# game/stories/tokens/ch1.rpy:40
+translate english tk_chapter_one_2ed6e4a4:
+
+    # "Просмотр — тоже разговор, только односторонний."
+    "Looking is a conversation too. Just a one-sided one."
+
+# game/stories/tokens/ch1.rpy:45
+translate english tk_chapter_one_a6324d50:
+
+    # "Она смотрит чуть мимо объектива. С фотографом говорить не собиралась."
+    "She looks slightly past the lens, as if the photographer wasn't the person she'd meant to talk to."
+
+# game/stories/tokens/ch1.rpy:54
+translate english tk_chapter_one_b957b351:
+
+    # "Пальто, водолазка, длинные каштановые волосы убраны низко. Спина прямая, подбородок ровно, руки сложены спокойно: решение она уже приняла за нас двоих."
+    "A coat, a turtleneck, long chestnut hair gathered low. Back straight, chin level, hands folded as if she isn't waiting for a decision but has already made it for both of us."
+
+# game/stories/tokens/ch1.rpy:56
+translate english tk_chapter_one_a2590f12:
+
+    # "Она единственная, кто не улыбается даже наполовину. Взгляд человека, который отметил, что я опоздал."
+    "She's the only one who doesn't smile even halfway. The look of someone who has noted that I'm late."
+
+# game/stories/tokens/ch1.rpy:57
+translate english tk_chapter_one_7c066f18:
+
+    # "В подписи одна строка, без вопросов и смайликов."
+    "The caption is one line, no questions and no emoji."
+
+# game/stories/tokens/ch1.rpy:65
+translate english tk_chapter_one_1e092f6d:
+
+    # "Она смеётся, и видно, что не для кадра. Кадр не успел это остановить."
+    "She's laughing, and it shows it isn't for the camera. The camera didn't get there in time."
+
+# game/stories/tokens/ch1.rpy:75
+translate english tk_chapter_one_f1f00a2f:
+
+    # "Она смотрит в пол. Потом всё-таки в камеру — её попросили."
+    "She's looking at the floor. Then at the camera after all — as if someone asked her to."
+
+# game/stories/tokens/ch1.rpy:87
+translate english tk_chapter_one_72f2ece7:
+
+    # "За окном дождь, в лавке внизу спит отец, и в комнате пахнет рыбой и мокрым деревом."
+    "Rain outside the window. My father asleep in the shop below. I'm nineteen, and the room smells of fish and wet wood."
+
+# game/stories/tokens/ch1.rpy:119
+translate english tk_chapter_one_cac1f850:
+
+    # "Остальные четыре гаснут без звука."
+    "The other four go dark without a sound, as if they'd never been there."
 

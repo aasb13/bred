@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/stories/ration/ch4.rpy:16
 translate english rt_ch4_f5abd10a:
@@ -745,4 +745,48 @@ translate english rt_ch4_5a4b940c:
 
     # "От рубки сюда сорок метров и две переборки, с фонарём это три минуты, и все три минуты слышно, как в корме ничего не гудит."
     "From the bridge it is forty metres and two bulkheads; with a torch that is three minutes, and for all three you can hear that nothing is humming aft."
+
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/stories/ration/ch4.rpy:16
+translate english rt_ch4_25ea361e:
+
+    # "Гул исчез вчера. С тех пор тишина в корабле такая плотная, что от неё болят уши."
+    "The hum stopped yesterday. Since then the silence inside the ship is so dense that it hurts your ears."
+
+# game/stories/ration/ch4.rpy:17
+translate english rt_ch4_0dc20245:
+
+    # "В ней слышно, как в соседнем отсеке кто-то перекладывает ключ с места на место и надеется, что это не он."
+    "In it I can hear someone in the next compartment moving a wrench from place to place and hoping it isn't them."
+
+# game/stories/ration/ch4.rpy:35
+translate english rt_ch4_e82be874:
+
+    # "Через неё шипит, тихо и без перерыва, как чайник за минуту до кипения."
+    "It hisses through it, low and without a break, like a kettle a minute before it boils."
+
+# game/stories/ration/ch4.rpy:103
+translate english rt_ch4_ef8b39e6:
+
+    # "В кают-компании горит лампа над столом. Теперь она одна на весь корабль и гордится этим."
+    "In the mess room a lamp burns over the table. It's the only one left on the whole ship now, and it seems proud of it."
+
+# game/stories/ration/ch4.rpy:108
+translate english rt_ch4_f474e6d7:
+
+    # "Тэсс стоит у раковины и моет посуду в тазике. Вода остыла, но она её не меняет."
+    "Tess stands at the sink washing dishes in a basin. The water in the basin has gone cold, but she doesn't change it."
+
+# game/stories/ration/ch4.rpy:129
+translate english rt_ch4_452fe99c:
+
+    # "Спокойно, как о погоде в порту. Руки не дрожат, и это хуже всего."
+    "She speaks calmly, the way people speak about the weather at the port. Her hands don't shake, and that's the worst of it."
+
+# game/stories/ration/ch4.rpy:221
+translate english rt_ch4_10493110:
+
+    # "Он смеётся. Смех в рации звучит как шипение, и я рад ему больше, чем счётчику."
+    "He laughs. Laughter over the radio sounds like hissing, and I'm gladder of it than of any news in a day."
 

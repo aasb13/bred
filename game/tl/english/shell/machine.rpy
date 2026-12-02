@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/shell/machine.rpy:109
 translate english machine_boot_3e762905:
@@ -250,3 +250,23 @@ translate english machine_slip_e2265680:
 
     # machine "Этого не было."
     machine "That did not happen."
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/shell/machine.rpy:616
+translate english machine_intro_yan_fa55b7e3:
+
+    # machine "Деревня под лесом, трактир у дороги, война в двух днях пути. Ни леса, ни ножа у меня нет: я считаю и без вещей."
+    machine "A village under the forest, a tavern by the road, a war two days' walk away. I have neither the forest nor the knife: I do the reckoning without the things themselves."
+
+# game/shell/machine.rpy:617
+translate english machine_intro_yan_71740ea5:
+
+    # machine "Я держу эту ночь открытой, потому что в ней есть человек, который уверен, что ему должны."
+    machine "I keep this night open because there is a man in it who is certain he is owed."
+
+# game/shell/machine.rpy:618
+translate english machine_intro_yan_b5f48830:
+
+    # machine "Такие всегда доходят до конца. Я смотрю, что с ними бывает после."
+    machine "Men like that always reach the end. I watch what happens to them after."
+

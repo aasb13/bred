@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/stories/tokens/ch6.rpy:14
 translate english tk_ch6_e33c0a4e:
@@ -431,4 +431,54 @@ translate english tk_ch6_d241d4b7:
 
     # "Наутро я его оттуда достал. Конечно, достал."
     "In the morning I took it out of there. Of course I did."
+
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/stories/tokens/ch6.rpy:65
+translate english tk_ch6_86219946:
+
+    # "Дальше ничего не было: ни точки, ни многоточия. Фразу перерезали."
+    "After that there was nothing. No full stop, no ellipsis — just a cut, as if the sentence had been slashed through."
+
+# game/stories/tokens/ch6.rpy:80
+translate english tk_ch6_8f001a3f:
+
+    # "Я ввёл двадцать цифр и подождал. Экран подумал секунду."
+    "I entered twenty digits and waited. The screen thought for exactly one second — no more, no less."
+
+# game/stories/tokens/ch6.rpy:96
+translate english tk_ch6_f97a3c6a:
+
+    # "Он не плакал и не жаловался. Сидел, и время шло, и это было самое одинокое, что я видел за осень."
+    "He didn't cry and he didn't complain. He sat there, and time passed, and it was the loneliest thing I saw all autumn."
+
+# game/stories/tokens/ch6.rpy:97
+translate english tk_ch6_36356283:
+
+    # "Потом камера отъехала: двор, мокрое бельё, свет в одном окне из девяти."
+    "Then the camera pulled back: a yard, wet laundry, a light in one window out of nine."
+
+# game/stories/tokens/ch6.rpy:139
+translate english tk_ch6_65276bbb:
+
+    # "Экран погас не сразу. Секунду в нём оставался её портрет, потом сжался в точку. Потом не стало и точки."
+    "The screen didn't go dark at once. Her portrait stayed in it for a second, then shrank to a point. Then the point was gone too."
+
+# game/stories/tokens/ch6.rpy:147
+translate english tk_ch6_90fb47e1:
+
+    # "Я написал это и отправил. Ответ пришёл через секунду."
+    "I typed it and sent it. The answer came a second later, as if it had been waiting."
+
+# game/stories/tokens/ch6.rpy:154
+translate english tk_ch6_4766fc4c:
+
+    # "Я смотрел на эти две строки. Человеку так не отвечают. Человек бы спросил, что случилось."
+    "I looked at those two lines and understood that this is not how you answer a person. A person would have asked what happened."
+
+# game/stories/tokens/ch6.rpy:156
+translate english tk_ch6_1325e89d:
+
+    # "В комнате стало тихо, настолько, что я услышал, как дождь идёт по крыше лавки, а не по стеклу."
+    "The room went very quiet. So quiet that I heard the rain on the shop roof instead of the glass."
 

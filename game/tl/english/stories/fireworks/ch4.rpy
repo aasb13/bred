@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/stories/fireworks/ch4.rpy:12
 translate english fw_chapter_four_d0e21a08:
@@ -695,4 +695,48 @@ translate english fw_chapter_four_8347a750:
 
     # "И увидели тоннель."
     "And we saw the tunnel."
+
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/stories/fireworks/ch4.rpy:21
+translate english fw_chapter_four_ed93bd7d:
+
+    # "В коридоре пахло мелом, мокрой тряпкой и чьими-то кроссовками — так пахнет здесь всегда. Только теперь к этому прибавилось что-то ещё. Сладковатое."
+    "The corridor smelled the way a school always smells: chalk, a wet rag, someone's sneakers. Only now something else had been added to it. Something sweetish."
+
+# game/stories/fireworks/ch4.rpy:64
+translate english fw_chapter_four_b4e0ec98:
+
+    # "Мне стало важно, чтобы этот след был на месте."
+    "Suddenly it mattered to me that the mark should still be there."
+
+# game/stories/fireworks/ch4.rpy:86
+translate english fw_chapter_four_554217ce:
+
+    # "Каэдэ долго смотрела на неё."
+    "Kaede gave her a long look."
+
+# game/stories/fireworks/ch4.rpy:166
+translate english fw_chapter_four_a55406c9:
+
+    # "Один раз. Кулаком. Железо сказало «бум», и звук ушёл по коридору."
+    "Once. With his fist. The iron said “boom”, and the sound went down the corridor like down a pipe."
+
+# game/stories/fireworks/ch4.rpy:206
+translate english fw_chapter_four_44aa2670:
+
+    # "Потом всё стихло, и за стеной, в спортзале, стало слышно, как кто-то плачет — очень тихо, с зажатым ртом."
+    "Then it went quiet, and in the quiet you could hear someone crying in the gym behind the wall — very quietly, with a hand over their mouth."
+
+# game/stories/fireworks/ch4.rpy:246
+translate english fw_chapter_four_230cb0af:
+
+    # "Я кивнул. Больше сделать было нечего."
+    "I nodded. I didn't know what else to do."
+
+# game/stories/fireworks/ch4.rpy:279
+translate english fw_chapter_four_b68f0a79:
+
+    # "Она пошла вперёд. За весь вечер она ни разу не спросила, как дела у кого-то другого. И ни разу не ошиблась."
+    "She walked on ahead, and I thought that all evening she hadn't once asked how anyone else was doing. And that all evening she hadn't once been wrong."
 

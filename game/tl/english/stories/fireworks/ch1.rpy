@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/stories/fireworks/ch1.rpy:15
 translate english fw_chapter_one_10a0d59a:
@@ -1013,4 +1013,78 @@ translate english fw_chapter_one_2d0a2283:
 
     # "Он был последним."
     "It was the last one."
+
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/stories/fireworks/ch1.rpy:21
+translate english fw_chapter_one_e064d25d:
+
+    # "Я знал его наизусть. Не из любви: всё, что я видел один раз, оставалось во мне и никуда не девалось."
+    "I knew it by heart. Not because I loved it. Everything I saw once simply stayed inside me and never went anywhere."
+
+# game/stories/fireworks/ch1.rpy:36
+translate english fw_chapter_one_572651ee:
+
+    # "Фонарики в Хамаде вешают на одни и те же крюки с тысяча девятьсот восьмидесятого года. Я знал, какие два перегорают: видел в позапрошлом году, и с тех пор помнил."
+    "The lanterns in Hamada hang from the same hooks they have hung from since nineteen eighty. I knew which two burn out, because I saw it once, two years ago, and I remembered it ever since."
+
+# game/stories/fireworks/ch1.rpy:91
+translate english fw_chapter_one_893ff3b9:
+
+    # "Мио посмотрела на меня честным лицом. Она никогда не врёт. Этим она и страшна."
+    "Mio looked at me with an absolutely honest face. She never lies. That is the frightening part."
+
+# game/stories/fireworks/ch1.rpy:130
+translate english fw_chapter_one_332da4f4:
+
+    # "Спорить с ней было бесполезно: она уже решила спасать рыбу, и это не обсуждалось."
+    "Arguing with her was pointless. She had already decided she was going to save the fish, and that was not open to discussion."
+
+# game/stories/fireworks/ch1.rpy:144
+translate english fw_chapter_one_d589d5c5:
+
+    # "Её юката была цвета ночного неба, и на ней почти не было узора. Так одеваются по принципу «чтобы никто не подумал, что мне весело»."
+    "Her yukata was the colour of the night sky and had almost no pattern on it. As if she chose her clothes on the principle of 'so that nobody thinks I'm having fun'."
+
+# game/stories/fireworks/ch1.rpy:158
+translate english fw_chapter_one_a2acc0cb:
+
+    # "Она сказала это ровно, как читают расписание. Я тогда подумал: она любит, когда всё разложено по пунктам."
+    "She said it flatly, the way you read a timetable. I thought then that she simply liked having everything laid out in steps."
+
+# game/stories/fireworks/ch1.rpy:179
+translate english fw_chapter_one_8f84a01b:
+
+    # "Она не шутила — ни разу за три года, что я её знал."
+    "She wasn't joking. She never joked, not once in the three years I had known her."
+
+# game/stories/fireworks/ch1.rpy:232
+translate english fw_chapter_one_372a7163:
+
+    # "Первый залп был низкий, глухой — где-то далеко уронили шкаф."
+    "The first shell was low and dull, as if a wardrobe had been dropped somewhere far away."
+
+# game/stories/fireworks/ch1.rpy:239
+translate english fw_chapter_one_ab55a154:
+
+    # "Я запомнил всех. Не нарочно — так вышло."
+    "I memorised all of them. Not because I meant to. It just turned out that way."
+
+# game/stories/fireworks/ch1.rpy:321
+translate english fw_chapter_one_823f22ad:
+
+    # "Мы шли вдоль ларьков, и я считал. Двенадцать шагов до угла, налево, между домами — там переулок, которого нет на карте и который знают только местные."
+    "We went along the stalls and I counted. Twelve steps to the corner, then left, then between the houses — there's an alley there that only the locals know, because it isn't on the map."
+
+# game/stories/fireworks/ch1.rpy:353
+translate english fw_chapter_one_8270b60b:
+
+    # "Я запомнил и это. Тогда это ничего не значило."
+    "I memorised that. At the time I thought nothing of it."
+
+# game/stories/fireworks/ch1.rpy:367
+translate english fw_chapter_one_6a759cea:
+
+    # "И только тогда я понял, что город, в котором я знаю каждый поворот, стал незнакомым."
+    "And only then did I understand that the town where I knew every turn had become completely unfamiliar."
 

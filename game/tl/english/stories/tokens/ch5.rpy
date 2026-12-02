@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/stories/tokens/ch5.rpy:18
 translate english tk_ch5_40d13beb:
@@ -569,4 +569,78 @@ translate english tk_ch5_4c3cc98d:
 
     # "Портрет не гас. В углу экрана ровно горело: 8 000."
     "The portrait didn't go out. In the corner of the screen it burned steadily: 8 000."
+
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/stories/tokens/ch5.rpy:26
+translate english tk_ch5_0b93c270:
+
+    # "Слушал и считал — лёд, вода, пауза. В доме были звуки, которые я знал наизусть, и мне это нравилось."
+    "I listened and counted — ice, water, pause. The house had sounds I knew by heart, and I liked that."
+
+# game/stories/tokens/ch5.rpy:48
+translate english tk_ch5_46d7d236:
+
+    # "Открыл второй чат, тот, что читал каждый вечер. На том же месте стояло «ха»."
+    "I opened the second chat, the one I read every evening. In it, in the same place, stood “ha”."
+
+# game/stories/tokens/ch5.rpy:75
+translate english tk_ch5_69800bc5:
+
+    # "Я написал ей — в тот самый чат."
+    "I wrote to her in the chat I read every evening."
+
+# game/stories/tokens/ch5.rpy:102
+translate english tk_ch5_c26068e7:
+
+    # "Я дочитал до конца и вернулся к первой строке. Ровная, короткая, без единой оговорки."
+    "I read to the end and went back to the first line. It was even and short, like a verdict."
+
+# game/stories/tokens/ch5.rpy:106
+translate english tk_ch5_fb60166d:
+
+    # "Ждал, что внутри что-нибудь дёрнется — обида, например. Ничего не дёрнулось."
+    "I waited for something inside to twitch — resentment, say. Nothing twitched."
+
+# game/stories/tokens/ch5.rpy:108
+translate english tk_ch5_43178396:
+
+    # "Одно из имён я назвал вслух. Прозвучало как название улицы, а не как человек."
+    "One of the names I said out loud. It sounded like the name of a street, not a person."
+
+# game/stories/tokens/ch5.rpy:109
+translate english tk_ch5_c4063b14:
+
+    # "Повторил тише. Во второй раз оно не значило ничего."
+    "I repeated it quieter. The second time it meant nothing."
+
+# game/stories/tokens/ch5.rpy:120
+translate english tk_ch5_6527b77f:
+
+    # "Поле осталось, курсор стоял на месте. Я стёр текст и больше не пробовал."
+    "The field stayed, the cursor sat where it was. I erased the text and didn't try again."
+
+# game/stories/tokens/ch5.rpy:127
+translate english tk_ch5_97a8ef7b:
+
+    # "Пришло то же самое, слово в слово. Между двумя разами курсор мигнул дважды."
+    "The same thing came back, word for word. Between the two attempts the cursor blinked twice."
+
+# game/stories/tokens/ch5.rpy:128
+translate english tk_ch5_f3af6b83:
+
+    # "Подождал ещё немного. Журнал больше не ответил — ни ошибкой, ни извинением."
+    "I waited a little longer. The log didn't answer again, not with an error, not with an apology."
+
+# game/stories/tokens/ch5.rpy:130
+translate english tk_ch5_503af861:
+
+    # "Потом закрыл его и открыл чат."
+    "Then I closed it and opened the chat."
+
+# game/stories/tokens/ch5.rpy:157
+translate english tk_ch5_9b93d453:
+
+    # "Я слушал, как это звучит в комнате. Не «кто ты» и не «что ты» — «кем». Слово из вакансии."
+    "I listened to how it sounded in the room. Not “who are you” and not “what are you”. “What.” As if it were about a job."
 

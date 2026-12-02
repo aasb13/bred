@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/stories/tokens/route_aya.rpy:16
 translate english tk_route_aya_ea49822c:
@@ -527,4 +527,72 @@ translate english tk_route_aya_81eb83f3:
 
     # aya warm "Спокойной ночи. Не уходи далеко."
     aya warm "Good night. Don't go far."
+
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/stories/tokens/route_aya.rpy:20
+translate english tk_route_aya_0a6d55ac:
+
+    # "В кафе у порта было четыре столика и одна лампа над тем, что у окна. Дождь шёл по стеклу так ровно, что его можно было принять за часть стены."
+    "The café at the port had four tables and one lamp above the one by the window. The rain moved down the glass so evenly it seemed part of the wall rather than weather."
+
+# game/stories/tokens/route_aya.rpy:24
+translate english tk_route_aya_978f0d94:
+
+    # "Я зашёл туда, чтобы не идти домой. Зайти и прийти — разные вещи, и между ними столько времени, сколько ещё можно ничего не решать."
+    "I went in so as not to go home. Going in and arriving are different things, and the difference between them is measured by how much longer you can decide nothing."
+
+# game/stories/tokens/route_aya.rpy:37
+translate english tk_route_aya_a97b86fe:
+
+    # aya warm "В тот, который был. Ты не обязан его помнить."
+    aya warm "The one that there was. You're not obliged to remember it."
+
+# game/stories/tokens/route_aya.rpy:39
+translate english tk_route_aya_5b4c9128:
+
+    # "Она сказала это так спокойно, что стало слышно дождь. В какао было слишком мало сахара и слишком много густоты, и это оказалось ровно то, что я выбрал бы сам."
+    "She said it as calmly as people talk about the rain outside. The cocoa had too little sugar and too much thickness, and that turned out to be exactly what I would have chosen myself."
+
+# game/stories/tokens/route_aya.rpy:56
+translate english tk_route_aya_f2025f1b:
+
+    # "Я сидел спиной к двери и оборачивался каждые полминуты. Не от страха. Так было надо, и я давно перестал спрашивать у себя, почему."
+    "I sat with my back to the door and turned around every half minute. Not out of fear — it just had to be done, and I had long stopped asking myself why."
+
+# game/stories/tokens/route_aya.rpy:61
+translate english tk_route_aya_8d5727d4:
+
+    # "Она вернулась к своей чашке. Благодарности не ждала и не заметила, что сделала что-то."
+    "She went back to her cup. She wasn't waiting to be thanked, and seemed not to have noticed she'd done anything."
+
+# game/stories/tokens/route_aya.rpy:70
+translate english tk_route_aya_14347986:
+
+    # "Лампа над столиком гудела. Она гудела всю ночь; раньше я не слышал, а теперь услышал и не мог перестать."
+    "The lamp over the table hummed. It had been humming all night; I just hadn't heard it before, and now I had heard it and couldn't stop."
+
+# game/stories/tokens/route_aya.rpy:139
+translate english tk_route_aya_3d047702:
+
+    # "Ая переставила свою чашку так, что наши руки оказались рядом, но не коснулась. Поставила ближе — решение было её, а не моим."
+    "Aya moved her cup so that our hands ended up next to each other, but she didn't touch me. Just put it closer, as if it were her own decision and not mine."
+
+# game/stories/tokens/route_aya.rpy:148
+translate english tk_route_aya_000417dd:
+
+    # "Она сказала это ровно, вежливо, и замолчала так, будто дальше начиналась стена."
+    "She said it evenly and politely, the way people talk at an information desk. And then went quiet as though a wall began just past it."
+
+# game/stories/tokens/route_aya.rpy:158
+translate english tk_route_aya_db1e6c81:
+
+    # "Мне девятнадцать, и я не знаю, как это делается. Никто не знает, а все делают вид."
+    "I'm nineteen and I don't know how this is done. I think nobody knows, but everyone makes a show of it anyway."
+
+# game/stories/tokens/route_aya.rpy:168
+translate english tk_route_aya_98d3a1bf:
+
+    # "Я не знал, куда девать вторую руку, и положил её на спинку стула. Она ничего не заметила."
+    "I didn't know where to put my other hand. Then I stopped knowing and put it on the back of the chair, and that turned out to be right, because she didn't notice anything."
 

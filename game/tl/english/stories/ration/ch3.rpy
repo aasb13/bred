@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/stories/ration/ch3.rpy:15
 translate english rt_ch3_f20991dc:
@@ -637,4 +637,96 @@ translate english rt_ch3_6b131fa1:
 
     # "Это не запас корабля. Корабль в оторванной корме держит давление на честном слове, и воздух Пел носит с собой — в баллоне, за спиной, вместе с фонарём."
     "That is not the ship's supply. What is left of the stern is holding pressure on good faith, and Pel carries his air with him, in a bottle, on his back, along with the torch."
+
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/stories/ration/ch3.rpy:22
+translate english rt_ch3_e047e29d:
+
+    # "Тэсс сидит в правом кресле, как в своём. Ноги на перекладине, руки на коленях, глаза на полосу."
+    "Tess sits in the right-hand seat as if it were built for her. Feet on the footrail, hands on her knees, eyes on the lane."
+
+# game/stories/ration/ch3.rpy:47
+translate english rt_ch3_2bb61d36:
+
+    # "Кружка приклеена к панели изолентой в двух местах. Изоленту наклеил я вчера, чтобы не искать её по всей рубке."
+    "The mug is taped to the panel in two places. I taped it there yesterday so I wouldn't have to search the whole cockpit for it."
+
+# game/stories/ration/ch3.rpy:72
+translate english rt_ch3_89cff378:
+
+    # "Я не спросил, что Тэсс об этом думает. Я писал бумаги на станцию и хотел кофе."
+    "I didn't ask what Tess thought about it. I was writing papers to the station and wanting coffee."
+
+# game/stories/ration/ch3.rpy:73
+translate english rt_ch3_172a7a8e:
+
+    # "Сайя смотрит в окно. Я смотрю на неё и на полосу и прикидываю, что напишу в отчёте, если всё будет хорошо."
+    "Saya looks out the window. I look at her and at the lane and work out what I'll write in the report if everything goes well."
+
+# game/stories/ration/ch3.rpy:80
+translate english rt_ch3_4949be24:
+
+    # "Звук приходит раньше света, и не сразу: волной — сначала удар в левый борт, потом через трюм, потом уже в корму, и в корме что-то перестаёт держать."
+    "The sound arrives before the light, and not all at once: in a wave, first a blow to the port side, then through the hold, then the stern, and in the stern something stops holding."
+
+# game/stories/ration/ch3.rpy:100
+translate english rt_ch3_6d248666:
+
+    # "И то, что первым делом проверил, на месте ли мои ноги."
+    "And I remember that the first thing I did was check that my legs were still there."
+
+# game/stories/ration/ch3.rpy:108
+translate english rt_ch3_52496fe1:
+
+    # "Он шёл под нами все трое суток, и я перестал его слышать. Теперь слышно, как я дышу."
+    "It ran under everything for three days, and I stopped hearing it. Now I can hear myself breathing."
+
+# game/stories/ration/ch3.rpy:129
+translate english rt_ch3_b8915885:
+
+    # "Тэсс говорит это так, будто называет цифру, а не беду."
+    "Tess says it without pressure. She has the voice of a person naming a number, not a disaster."
+
+# game/stories/ration/ch3.rpy:145
+translate english rt_ch3_c65b0557:
+
+    # "Оттуда далеко видно внутрь кормы. Она открыта с нашей стороны, как ящик без крышки."
+    "From there you can see far into the stern. It's open on our side, like an open crate."
+
+# game/stories/ration/ch3.rpy:150
+translate english rt_ch3_6cc2cafe:
+
+    # "Кабели вырваны и висят. Искры падают на пол и гаснут. Аварийный свет один, у самого края, и от него всё кажется чужим."
+    "The cables are torn out and hanging. Sparks fall to the floor and go out. There's one emergency light, right at the edge, and everything is cold in it."
+
+# game/stories/ration/ch3.rpy:163
+translate english rt_ch3_94ab59ce:
+
+    # "Я возвращаюсь к пульту и пробую запустить привод — так поступают все, когда не знают, что ещё сделать."
+    "I go back to the console and do what everyone does when they don't know what to do. I try to start the drive."
+
+# game/stories/ration/ch3.rpy:173
+translate english rt_ch3_573fb084:
+
+    # "Я убираю палец с кнопки. В рубке становится тихо, и тишина эта тяжелее прежней."
+    "I lift my finger off the button. The cockpit goes very quiet, and the quiet isn't empty. It's heavy."
+
+# game/stories/ration/ch3.rpy:181
+translate english rt_ch3_cf2932fc:
+
+    # "Это звучит как цифра в накладной."
+    "He says it evenly, like a figure on a waybill."
+
+# game/stories/ration/ch3.rpy:206
+translate english rt_ch3_edbfca23:
+
+    # "Она уже достаёт из-под сиденья сумку, и в ней стучит железо."
+    "She's already pulling the bag out from under the seat, and there's iron knocking about inside it."
+
+# game/stories/ration/ch3.rpy:207
+translate english rt_ch3_76bbcb61:
+
+    # "Ожоги на руках старые, мелкие. Она ими не трясёт, а держит ключ и смотрит на меня."
+    "The burns on her hands are old and small. She doesn't shake them out; she holds the wrench and looks at me."
 

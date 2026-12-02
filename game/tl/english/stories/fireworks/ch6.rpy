@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/stories/fireworks/ch6.rpy:11
 translate english fw_chapter_six_04d25432:
@@ -839,4 +839,78 @@ translate english fw_port_departure_0661767b:
 
     # "Как тогда, на фестивале."
     "Like then, at the festival."
+
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/stories/fireworks/ch6.rpy:40
+translate english fw_port_intime_f630893a:
+
+    # "Это единственное слово, которое я запомню из этого утра."
+    "I thought that would be the only word I'd remember from that morning."
+
+# game/stories/fireworks/ch6.rpy:44
+translate english fw_port_intime_e4b12912:
+
+    # "Парень кричал ещё секунд десять. Потом его увели двое из очереди — не грубо, под локти, — и он больше не кричал."
+    "The lad shouted for another ten seconds or so. Then two people from the queue led him away — not roughly, just led him off by the elbows — and he stopped shouting."
+
+# game/stories/fireworks/ch6.rpy:47
+translate english fw_port_intime_962bbffd:
+
+    # "В этой очереди Дайти остановился."
+    "And that was when, in that queue, Daichi suddenly stopped."
+
+# game/stories/fireworks/ch6.rpy:56
+translate english fw_port_intime_b02ce713:
+
+    # "Она ничего не сказала. Подошла и взяла его за плечи. Они постояли так секунд пять, и никто из нас не решился смотреть."
+    "She said nothing. She just came over and took him by the shoulders, and they stood like that for about five seconds, and none of us dared to watch."
+
+# game/stories/fireworks/ch6.rpy:72
+translate english fw_port_intime_b2737127:
+
+    # "Очередь была короткая. Двадцать человек, может, тридцать. Люди стояли молча, и в этой очереди было больше ужаса, чем во всём тоннеле."
+    "The queue was short. Twenty people, maybe thirty. People stood in silence, and there was more horror in that silence than in the whole tunnel."
+
+# game/stories/fireworks/ch6.rpy:115
+translate english fw_port_intime_9455736d:
+
+    # "Матрос опустил фонарь. Отступил на полшага в сторону, освобождая трап."
+    "The sailor lowered the torch. He didn't say a word — he simply stepped half a pace to the side, clearing the gangway."
+
+# game/stories/fireworks/ch6.rpy:130
+translate english fw_port_intime_1c06534f:
+
+    # "Она сказала это тихо и ровно. Так говорят то, что решили заранее."
+    "She said it very quietly and very evenly, and I understood that she had rehearsed it the whole way from the tunnel."
+
+# game/stories/fireworks/ch6.rpy:141
+translate english fw_port_intime_c3f62d4d:
+
+    # "Хината посмотрела на неё и медленно улыбнулась."
+    "Hinata looked at her and smiled very slowly."
+
+# game/stories/fireworks/ch6.rpy:168
+translate english fw_port_intime_5f557b3c:
+
+    # "Дайти взял Хинату за плечи и ничего не сказал. Он стоял так секунды три, а потом матрос тронул его за локоть, и он пошёл."
+    "Daichi took Hinata by the shoulders and said nothing. He just stood like that for about three seconds, and then the sailor touched his elbow, and he went."
+
+# game/stories/fireworks/ch6.rpy:170
+translate english fw_port_intime_18e58f71:
+
+    # "Он не обернулся. Не мог."
+    "He didn't turn round. I think he couldn't."
+
+# game/stories/fireworks/ch6.rpy:245
+translate english fw_port_late_df7b1016:
+
+    # "Она закричала. Первый раз за всю ночь, громко, во всё горло — единственное, что она могла сделать, и оно ничего не меняло."
+    "She screamed. The first time all night, loud, at the top of her voice — and it was the only thing she could do, and it was pointless."
+
+# game/stories/fireworks/ch6.rpy:342
+translate english fw_port_departure_5148f139:
+
+    # "Оно было некрасивое — низкое, красное, слишком большое. Оно легло на воду, и вода стала розовой, и всё, что было ночью, показалось нарисованным."
+    "It was ugly — low, red, too big. It lay down on the water, and the water turned pink, and everything that had happened that night suddenly looked painted."
 

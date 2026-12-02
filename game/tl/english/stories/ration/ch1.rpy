@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/stories/ration/ch1.rpy:12
 translate english rt_ch1_2d43283a:
@@ -745,4 +745,30 @@ translate english rt_ch1_0c36dc2c:
 
     # "Гул под палубой выравнивается — значит, Пел договорился с приводом. Через две переборки слышно только интонацию: слова корпус съедает на второй, поэтому на борту говорят по рации, даже когда оба стоят на одном корабле."
     "The hum under the deck levels out, which means Pel has come to terms with the drive. Two bulkheads away you can only hear the intonation: the hull eats the words at the second one, which is why people on board talk over the radio even when both of them are on the same ship."
+
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/stories/ration/ch1.rpy:66
+translate english rt_ch1_a83f2fee:
+
+    # "Мы поворачиваемся к ней одновременно. Первый раз за сутки мы сходимся без спора."
+    "We turn towards her at the same time. In the first day it's the only thing we've agreed on without an argument."
+
+# game/stories/ration/ch1.rpy:109
+translate english rt_ch1_846886ca:
+
+    # "Он говорит это без улыбки, будто предупреждает, и я не смеюсь."
+    "He says it without a smile, as if warning me, and for some reason I don't laugh."
+
+# game/stories/ration/ch1.rpy:129
+translate english rt_ch1_5847f72f:
+
+    # "Тэсс не смеётся. Она не делает выводов вслух, если вывод можно сделать молча."
+    "Tess doesn't laugh. She never draws conclusions aloud when a conclusion can be drawn in silence."
+
+# game/stories/ration/ch1.rpy:195
+translate english rt_ch1_e3bd9ab8:
+
+    # "Я дописываю накладную. Она молчит. Нам так удобно — мы это умеем."
+    "I finish the waybill. She says nothing. This silence isn't heavy — we know how to do this."
 

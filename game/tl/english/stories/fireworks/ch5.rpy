@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/stories/fireworks/ch5.rpy:12
 translate english fw_chapter_five_97748c31:
@@ -1095,4 +1095,60 @@ translate english strings:
     # game/stories/fireworks/ch5.rpy:194
     old "Остаться с ней. Пока она не встанет."
     new "Stay with her. Until she gets up."
+
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/stories/fireworks/ch5.rpy:37
+translate english fw_chapter_five_551439a3:
+
+    # "Шутки в его голосе не было совсем, и от этого стало страшнее, чем от всего, что было за вечер."
+    "He said it without any joke in it, and that made it worse than anything else that evening."
+
+# game/stories/fireworks/ch5.rpy:46
+translate english fw_chapter_five_3b48efb0:
+
+    # "Хината села на бетонный отбойник у входа и ничего не сказала."
+    "Hinata sat down on the concrete barrier by the entrance. Just sat down, without saying a word."
+
+# game/stories/fireworks/ch5.rpy:111
+translate english fw_chapter_five_9f98d7cc:
+
+    # hinata "Я знаю. Я всё знаю. Три часа знаю, и всё это время думаю только об этом."
+    hinata "I know. I know all of it. I've known for three hours, and I've thought of nothing else the whole time."
+
+# game/stories/fireworks/ch5.rpy:122
+translate english fw_chapter_five_0851387b:
+
+    # "Мио подошла и опустилась рядом. Не обняла, не заплакала. Взяла её за здоровую руку."
+    "Mio came over and sat down beside her. She didn't hug her, didn't cry. She just sat down and took her good hand."
+
+# game/stories/fireworks/ch5.rpy:128
+translate english fw_chapter_five_ebfa42a4:
+
+    # "Хината засмеялась. Один короткий, невесёлый звук."
+    "Hinata laughed. One short sound, with nothing cheerful in it at all."
+
+# game/stories/fireworks/ch5.rpy:142
+translate english fw_chapter_five_2aa431d8:
+
+    # "Я сел на асфальт рядом с ней. Восемьсот метров темноты были впереди, шесть часов утра — где-то за ними, и всё это уже случилось однажды, а я медленно это вспоминал."
+    "I sat down on the asphalt beside her. Eight hundred metres of darkness lay ahead, and six in the morning was somewhere beyond it, and I had the feeling that all of this had already happened and I was just slowly remembering it."
+
+# game/stories/fireworks/ch5.rpy:149
+translate english fw_chapter_five_77f6e849:
+
+    # "Она стояла с листком в руке, и в её голосе не было ни капли жалости. Не холодность — способ не развалиться."
+    "She stood with the sheet of paper in her hand, and there wasn't a drop of pity in her voice — and for the first time I understood that this wasn't coldness, it was a way of not falling apart."
+
+# game/stories/fireworks/ch5.rpy:250
+translate english fw_tunnel_wait_abeebb9c:
+
+    # "И села рядом. Не ушла вперёд, не стала спорить дальше. Села на холодный бетон в своей ночной юкате и стала ждать вместе со всеми."
+    "And she sat down beside us. She didn't walk ahead, she didn't keep arguing. She sat on the cold concrete in her night yukata and waited with the rest of us."
+
+# game/stories/fireworks/ch5.rpy:331
+translate english fw_tunnel_crossing_61763c60:
+
+    # "Мы стояли в полной темноте, и в двух метрах от нас кто-то дышал."
+    "We stood in absolute darkness, and two metres away from us someone was breathing."
 

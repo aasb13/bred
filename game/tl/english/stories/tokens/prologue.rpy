@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/stories/tokens/prologue.rpy:15
 translate english tk_prologue_0c8e35a5:
@@ -310,5 +310,61 @@ translate english tk_prologue_128bcea7:
 translate english tk_prologue_c945a148:
 
     # "Я ложусь на спину и держу телефон обеими руками, как держат что-то, что может выскользнуть."
+    "I lie back and hold the phone in both hands, the way you hold something that might slip out of them."
+
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/stories/tokens/prologue.rpy:20
+translate english tk_prologue_96fb606a:
+
+    # "Дождь в Хамаде идёт так, будто его никто не включал. Он есть с октября по март: ровный, без начала, без конца."
+    "The rain in Hamada falls as if nobody ever switched it on. It's just there from October to March: steady, with no beginning and no end."
+
+# game/stories/tokens/prologue.rpy:23
+translate english tk_prologue_b2a94c5b:
+
+    # "Рядом есть люди, но в комнате тихо, и я давно перестал это замечать."
+    "Not because there's nobody nearby. Because the room is quiet, and I stopped noticing that a long time ago."
+
+# game/stories/tokens/prologue.rpy:25
+translate english tk_prologue_2bd7f5f7:
+
+    # "Кровать стоит у стены. Стол — у окна. Между ними три шага, и я знаю их наизусть."
+    "The bed stands against the wall. The desk by the window. Three steps between them, and I know them by heart, the way I know the whole town."
+
+# game/stories/tokens/prologue.rpy:29
+translate english tk_prologue_58d87f29:
+
+    # "В Хамаде читать нечего. Новости приходят с опозданием на сутки, а всё остальное я уже видел один раз и запомнил."
+    "There's nothing to read in Hamada. The news arrives a day late, and everything else I've already seen once and remembered."
+
+# game/stories/tokens/prologue.rpy:35
+translate english tk_prologue_97d4d8e4:
+
+    # "Сегодня даже этого нет. Телефон лежит на груди, экран гаснет и загорается от моего дыхания."
+    "Tonight there's nothing to read. The phone lies on my chest, the screen dims and lights up with my breathing."
+
+# game/stories/tokens/prologue.rpy:41
+translate english tk_prologue_fcb0071c:
+
+    # "Первая строка описания короткая. Её писали для человека:"
+    "The first line of the description is short, as if it were written not for a store but for a person:"
+
+# game/stories/tokens/prologue.rpy:87
+translate english tk_prologue_9c7a476c:
+
+    # "Курсор мигает ровно, медленнее, чем я дышу."
+    "The cursor blinks evenly, like a metronome, only slower."
+
+# game/stories/tokens/prologue.rpy:107
+translate english tk_prologue_6e1441b3:
+
+    # "И всё же теперь там кто-то есть."
+    "Only now there's someone in the quiet."
+
+# game/stories/tokens/prologue.rpy:109
+translate english tk_prologue_a3b14d78:
+
+    # "Я ложусь на спину и держу телефон обеими руками."
     "I lie back and hold the phone in both hands, the way you hold something that might slip out of them."
 

@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/stories/ration/prologue.rpy:12
 translate english rt_prologue_aaed0030:
@@ -306,5 +306,43 @@ translate english rt_prologue_758d117c:
 translate english rt_prologue_75e69086:
 
     # "Гул встаёт под палубой — ровный, живой, как чужое дыхание в соседней комнате. Он приходит не в уши, а в подошвы: сто восемьдесят метров металла передают его снизу вверх, до самых зубов."
+    "The hum rises under the deck, even and alive, like someone else breathing in the next room. It does not come in through the ears but through the soles: a hundred and eighty metres of metal passing it upward, all the way to the teeth."
+
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/stories/ration/prologue.rpy:18
+translate english rt_prologue_a3518742:
+
+    # "Вблизи в ней не узнаёшь корабль: дом, который поставили на бок, — длинный, узкий, без окон по бортам, с одной надстройкой сверху, где живут."
+    "Up close she does not look like a ship. She looks like a house laid on its side: long, narrow, no windows along the sides, one deckhouse on top where people live."
+
+# game/stories/ration/prologue.rpy:49
+translate english rt_prologue_8471cdc2:
+
+    # "Привод отвечает гулом на вторую попытку и обиженным щелчком на третью. Пел вылезает с маслом на щеке, и по лицу видно, что выиграл."
+    "The drive answers with a hum on the second try and an offended click on the third. Pel crawls out with oil on his cheek, as if he's won something."
+
+# game/stories/ration/prologue.rpy:73
+translate english rt_prologue_6ac54a2d:
+
+    # "Сайя ставит её у трапа и смотрит вверх, на борт. Смотрит долго."
+    "Saya sets it down by the gangway and looks up at the hull, the way people look at a house they haven't lived in yet."
+
+# game/stories/ration/prologue.rpy:85
+translate english rt_prologue_3c5b7411:
+
+    # "Перед приёмкой приходит диспетчер с распечаткой."
+    "Before acceptance the dispatcher comes by. Not with an inspection — with a printout."
+
+# game/stories/ration/prologue.rpy:94
+translate english rt_prologue_09918598:
+
+    # "Последний поддон встаёт в трюм в одиннадцать сорок. Девятьсот ящиков стоят ровно, ремни натянуты."
+    "The last pallet goes into the hold at eleven forty. Nine hundred crates stand level, the straps pulled tight enough for a guitar string to envy."
+
+# game/stories/ration/prologue.rpy:104
+translate english rt_prologue_0f067ba8:
+
+    # "Гул встаёт под палубой — ровный и живой. Он приходит не в уши, а в подошвы: сто восемьдесят метров металла передают его снизу вверх, до самых зубов."
     "The hum rises under the deck, even and alive, like someone else breathing in the next room. It does not come in through the ears but through the soles: a hundred and eighty metres of metal passing it upward, all the way to the teeth."
 

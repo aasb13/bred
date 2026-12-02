@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/stories/ration/ch2.rpy:15
 translate english rt_ch2_c7f21ab6:
@@ -481,4 +481,48 @@ translate english rt_ch2_52182042:
 
     # "Ночью «Соль» слышно целиком: в корме тикает остывающий металл, в трюме ремни поскрипывают на грузе, где-то за двумя переборками кто-то закрывает дверцу. Четыре человека на сто восемьдесят метров — и всё равно кажется, что в соседней комнате ходит кто-то ещё."
     "At night you hear the whole “Salt” at once: metal ticking as it cools in the stern, straps creaking over the cargo in the hold, someone closing a cupboard two bulkheads away. Four people across a hundred and eighty metres, and it still sounds like someone else walking in the next room."
+
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/stories/ration/ch2.rpy:33
+translate english rt_ch2_4c2d2a19:
+
+    # "Она подтянула колено к груди и обхватила его руками."
+    "She drew one knee up to her chest and wrapped her arms around it, the way you wrap your hands around a mug in a cold room."
+
+# game/stories/ration/ch2.rpy:41
+translate english rt_ch2_8ddde0a3:
+
+    # "Я хотел возразить и не нашёл чем. Она говорила про себя без жалости, а значит, и я не мог."
+    "I wanted to object and realised I had nothing to object with. She was talking about herself without pity, which meant I couldn't either."
+
+# game/stories/ration/ch2.rpy:59
+translate english rt_ch2_1683d567:
+
+    # "Она сказала это, не поднимая глаз. Я не стал утешать — от утешения такие вещи становятся красивее, а не легче."
+    "She said it evenly and didn't raise her eyes. I didn't try to comfort her — comfort makes things like this prettier, not lighter."
+
+# game/stories/ration/ch2.rpy:96
+translate english rt_ch2_23c198fd:
+
+    # "В рубке холоднее, чем в каюте. Окно в темноту, и в стекле только наше отражение."
+    "The cockpit is colder than the cabin. A window onto the dark, and in the dark only our reflection."
+
+# game/stories/ration/ch2.rpy:110
+translate english rt_ch2_3bffeea4:
+
+    # "Спать она не ложилась. По лицу видно, что давно."
+    "She hadn't slept. Her face shows she hadn't slept for a long time."
+
+# game/stories/ration/ch2.rpy:137
+translate english rt_ch2_e4923849:
+
+    # "Отметка ушла с экрана: вышла за край и не вернулась."
+    "The mark left the screen. Not fading — it just went past the edge and didn't come back."
+
+# game/stories/ration/ch2.rpy:157
+translate english rt_ch2_fe1c653c:
+
+    # "Гул ушёл через четыре секунды. В рубке остался я один."
+    "The hum went away four seconds later. And at once you could hear that I was alone in the cockpit."
 

@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/stories/tokens/route_rin.rpy:14
 translate english tk_route_rin_58d6ee56:
@@ -941,4 +941,78 @@ translate english tk_route_rin_d2ae2f47:
 
     # rin "Спокойной ночи. Не уходи далеко."
     rin "Good night. Don't go far."
+
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/stories/tokens/route_rin.rpy:20
+translate english tk_route_rin_61417185:
+
+    # "Висит между домами, как бельё, которое забыли снять до зимы, и стекает по стенам не спеша."
+    "It hangs between the houses like laundry someone forgot to take down before winter, and runs down the walls without any hurry."
+
+# game/stories/tokens/route_rin.rpy:25
+translate english tk_route_rin_6b61cf50:
+
+    # "Вода идёт ей на плечи ровно и не сбивается. Она не ёжится и не смотрит на небо."
+    "The water lands on her shoulders evenly, as if on schedule. She doesn't hunch, and she doesn't look at the sky."
+
+# game/stories/tokens/route_rin.rpy:75
+translate english tk_route_rin_4f18fca9:
+
+    # "Разворачивается и идёт по лужам, не обходя их."
+    "She turns and walks through the puddles without going around them."
+
+# game/stories/tokens/route_rin.rpy:99
+translate english tk_route_rin_993472ae:
+
+    # "Произнесёшь — и это уже жалоба."
+    "Out loud, a thing like that sounds like a complaint."
+
+# game/stories/tokens/route_rin.rpy:112
+translate english tk_route_rin_e90644f9:
+
+    # "Всё равно осталась на самом краю. Половина её рукава под дождём."
+    "She stays at the very edge anyway. Half her sleeve is out in the rain."
+
+# game/stories/tokens/route_rin.rpy:135
+translate english tk_route_rin_a116d13f:
+
+    # rin "Это одно и то же. Ты не сказал названия."
+    rin "It's the same thing. You didn't say the name."
+
+# game/stories/tokens/route_rin.rpy:161
+translate english tk_route_rin_d52b23cc:
+
+    # "Она произносит это без нажима, как человек, который сложил два числа и принял результат."
+    "She says it without pressing. As if she'd added two numbers and accepted the result."
+
+# game/stories/tokens/route_rin.rpy:163
+translate english tk_route_rin_ba57fb36:
+
+    # "Дождь слабеет. Он не кончается, становится реже, как дыхание во сне."
+    "The rain weakens. It doesn't end, it just thins out, like breathing in sleep."
+
+# game/stories/tokens/route_rin.rpy:186
+translate english tk_route_rin_0c12bb75:
+
+    # "Шаг — и она рядом, плечом к плечу, и не касается меня ничем."
+    "She takes a step and stands beside me, shoulder to shoulder, and doesn't touch me with anything."
+
+# game/stories/tokens/route_rin.rpy:195
+translate english tk_route_rin_95fa5aca:
+
+    # rin "Хочешь. Ты молчишь об этом красиво."
+    rin "You want to. You're very graceful about saying nothing."
+
+# game/stories/tokens/route_rin.rpy:234
+translate english tk_route_rin_5a8b9416:
+
+    # "Зонт протекает в одном месте. Капли падают мне на руку ровно, в такт."
+    "The umbrella leaks in one place. Drops fall on my hand evenly, like a metronome."
+
+# game/stories/tokens/route_rin.rpy:241
+translate english tk_route_rin_90d591ae:
+
+    # "Она говорит это на улицу, не на меня. Скорее себе."
+    "She says it to the street, not to me. As if to herself."
 

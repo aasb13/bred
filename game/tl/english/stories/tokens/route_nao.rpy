@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/stories/tokens/route_nao.rpy:15
 translate english tk_route_nao_8d2c57ce:
@@ -971,4 +971,96 @@ translate english tk_route_nao_c2e4e361:
 
     # nao "Спокойной ночи. Не уходи далеко."
     nao "Good night. Don't go far."
+
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/stories/tokens/route_nao.rpy:17
+translate english tk_route_nao_a7558b7b:
+
+    # "Набережная в Хамаде кончается вместе с бетоном. Дальше вода и чёрное."
+    "In Hamada the embankment ends where the concrete ends. Beyond it there's water and black."
+
+# game/stories/tokens/route_nao.rpy:20
+translate english tk_route_nao_5362868a:
+
+    # "Сегодня я лежал там сорок минут и считал трещины в потолке."
+    "Today it was quieter there than yesterday. I lay for forty minutes counting the cracks in the ceiling."
+
+# game/stories/tokens/route_nao.rpy:29
+translate english tk_route_nao_c1d9c27b:
+
+    # "На часах одиннадцать. Стоит она здесь давно, только знать этого мне нечем."
+    "The clock says eleven. I think she's been standing here a long time, and at once I understand that I can't know that."
+
+# game/stories/tokens/route_nao.rpy:33
+translate english tk_route_nao_68458c7e:
+
+    # "Отвечает не сразу. Пауза короткая, но я успеваю пожалеть, что спросил."
+    "She doesn't answer at once. The pause is short, but I have time to regret asking."
+
+# game/stories/tokens/route_nao.rpy:65
+translate english tk_route_nao_f36e2073:
+
+    # "Она говорит тихо, и после каждой фразы оставляет паузу, чтобы её перебили."
+    "She talks as if every sentence were borrowed."
+
+# game/stories/tokens/route_nao.rpy:73
+translate english tk_route_nao_baf7349b:
+
+    # "Я стучу пальцем по перилу три раза. Привычка. Никто никогда не спрашивал, почему три."
+    "I tap my finger on the railing three times. Just a habit. Nobody has ever asked why three."
+
+# game/stories/tokens/route_nao.rpy:87
+translate english tk_route_nao_a44b9014:
+
+    # "Я думаю про комнату, про телефон, про вечер, который не выдержал."
+    "I think about the room, the phone, the silence I couldn't bear today."
+
+# game/stories/tokens/route_nao.rpy:111
+translate english tk_route_nao_fbb6b2f1:
+
+    # "Набережная блестит, как мокрое стекло."
+    "The embankment shines all over, like wet glass."
+
+# game/stories/tokens/route_nao.rpy:126
+translate english tk_route_nao_a8a091a1:
+
+    # "Она встаёт так близко, что я слышу, как дождь стучит по ткани зонта."
+    "She stands so close that I hear the rain striking the fabric, not the water."
+
+# game/stories/tokens/route_nao.rpy:146
+translate english tk_route_nao_13c8a8e9:
+
+    # "Она смотрит в сторону, подбородок вниз. Она не врёт. Это хуже."
+    "She looks away, chin down. I can see she isn't lying. That's worse."
+
+# game/stories/tokens/route_nao.rpy:215
+translate english tk_route_nao_0bdcdf48:
+
+    # "Спрашивает всерьёз. Так спрашивают, когда ответ что-то решает."
+    "She asks so seriously, as if something depended on the answer."
+
+# game/stories/tokens/route_nao.rpy:223
+translate english tk_route_nao_ee13d449:
+
+    # "Она ставит банку на перила и обхватывает её двумя руками."
+    "She sets the can on the railing and holds it with both hands, the way people hold a cup in the cold."
+
+# game/stories/tokens/route_nao.rpy:269
+translate english tk_route_nao_8d37bf87:
+
+    # "Она смотрит на воду, я на неё. Уходить не хочется, и час поздний."
+    "She looks at the water. I look at her and understand that I don't want to leave. And that the hour is late."
+
+# game/stories/tokens/route_nao.rpy:281
+translate english tk_route_nao_cd05d665:
+
+    # "Она не переспрашивает и ждёт продолжения. Этот вопрос важнее всех предыдущих."
+    "She doesn't ask again, only waits for me to go on, as if that question mattered more than all the ones before."
+
+# game/stories/tokens/route_nao.rpy:285
+translate english tk_route_nao_6c3310a7:
+
+    # "Она давно решила, что будет вот так, и лицо у неё теперь спокойное."
+    "Her face is calm, as if she had decided long ago that it would be this way."
 

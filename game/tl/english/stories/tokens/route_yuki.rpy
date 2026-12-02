@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/stories/tokens/route_yuki.rpy:18
 translate english tk_route_yuki_6a2fa03d:
@@ -659,4 +659,60 @@ translate english tk_route_yuki_e3adaca1:
 
     # yuki "Спокойной ночи. Не уходи далеко."
     yuki "Good night. Don't go far."
+
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/stories/tokens/route_yuki.rpy:27
+translate english tk_route_yuki_7a3f25c5:
+
+    # "У входа тянет льдом. Над хлебом воздух свежий, будто его привезли минуту назад. В таких магазинах ночь выглядит одинаково по всей Японии."
+    "The fish shelf by the entrance smells of ice. The bread shelf smells as if the bread was just here. In stores like these, night looks the same all over Japan."
+
+# game/stories/tokens/route_yuki.rpy:61
+translate english tk_route_yuki_0d484ce5:
+
+    # "Не упрёк. Так говорит человек, который описывает то, что видел."
+    "She doesn't say it like a reproach. She says it like a person describing something they saw."
+
+# game/stories/tokens/route_yuki.rpy:66
+translate english tk_route_yuki_736dbce3:
+
+    # yuki "И не извиняйся за то, что молчишь. Молчание тоже речь, только без слов."
+    yuki "And don't apologise for staying quiet. Silence is speech too, only without words."
+
+# game/stories/tokens/route_yuki.rpy:119
+translate english tk_route_yuki_0d417951:
+
+    # "Она смотрит на меня поверх банки, и в её глазах нет того, что бывает у человека, который ошибся."
+    "She looks at me over the can, and there isn't a drop in her eyes of what a person has when they've made a mistake."
+
+# game/stories/tokens/route_yuki.rpy:135
+translate english tk_route_yuki_d2873851:
+
+    # "И тут же, без перехода, звук включается обратно: она снова говорит быстро."
+    "And then, with no transition, the sound comes back on — she's talking fast again, as if nothing had happened."
+
+# game/stories/tokens/route_yuki.rpy:144
+translate english tk_route_yuki_6ff9a27d:
+
+    # "Я достаю телефон. Пишу: «Не уходи сегодня так быстро». Смотрю на это шесть секунд и стираю. Поле пустеет."
+    "I take out my phone. I type: “Don't leave so fast today”. I look at it for six seconds and erase it. The field empties as if nothing had been there."
+
+# game/stories/tokens/route_yuki.rpy:155
+translate english tk_route_yuki_0bb34240:
+
+    # "Я держу телефон и смотрю в пустое поле. Поле помнит."
+    "I hold the phone and look at the empty field. The field remembers."
+
+# game/stories/tokens/route_yuki.rpy:156
+translate english tk_route_yuki_d1d31be3:
+
+    # "Стёртое не стирается. Оно перестаёт быть моим."
+    "What's erased doesn't erase. It just stops being mine."
+
+# game/stories/tokens/route_yuki.rpy:212
+translate english tk_route_yuki_da6e6ff4:
+
+    # "Она смотрит в пол. Потом говорит громче, чем нужно, и всё ещё не поднимая глаз."
+    "She looks at the floor. Then she says it louder than she needs to, still without lifting her eyes."
 

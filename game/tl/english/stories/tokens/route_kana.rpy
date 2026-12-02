@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/stories/tokens/route_kana.rpy:16
 translate english tk_route_kana_f51c3647:
@@ -593,4 +593,90 @@ translate english tk_route_kana_27050714:
 
     # kana "Спокойной ночи. Не уходи далеко."
     kana "Good night. Don't go far."
+
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/stories/tokens/route_kana.rpy:50
+translate english tk_route_kana_2b71ac49:
+
+    # "Я беру. Ручка холодная, зонт тяжёлый, и от этого становится легче."
+    "I take it. The handle is cold, the umbrella heavy, and for some reason that makes it easier."
+
+# game/stories/tokens/route_kana.rpy:63
+translate english tk_route_kana_59550556:
+
+    # "Пальто у неё кремовое, дождь его не берёт. Не каждая ткань так умеет, и я никогда не узнаю, какая."
+    "Her coat is cream, the rain doesn't touch it. I think about how not every fabric can do that, and how I'll never learn which ones can."
+
+# game/stories/tokens/route_kana.rpy:71
+translate english tk_route_kana_f504c6be:
+
+    # "Я не отвечаю. Она сказала про меня то, что я знал и никогда не формулировал."
+    "I don't answer. I have nothing to answer: she said about me something I knew and had never put into words."
+
+# game/stories/tokens/route_kana.rpy:82
+translate english tk_route_kana_556defae:
+
+    # "Я держу свой двумя руками, как школьник, и ни разу за дорогу не спрашиваю, куда мы идём."
+    "I hold mine with both hands like a schoolboy, and catch myself having never once asked where exactly we're going."
+
+# game/stories/tokens/route_kana.rpy:149
+translate english tk_route_kana_3e5e0eae:
+
+    # "Она произносит это без нажима. И хуже всего, что без нажима."
+    "She says it evenly. And the evenness makes it worse than shouting would have."
+
+# game/stories/tokens/route_kana.rpy:151
+translate english tk_route_kana_3aec17d7:
+
+    # "Ответить мне нечего, и это тоже ответ."
+    "I look at her and understand that I don't know what to answer, and that this is an answer too."
+
+# game/stories/tokens/route_kana.rpy:192
+translate english tk_route_kana_e6546c06:
+
+    # "Гул меняется. Чуть металлический, низкий, будто далеко включился холодильник размером с дом."
+    "The hum changes. Even, slightly metallic, as if somewhere far off a refrigerator the size of a house had switched on."
+
+# game/stories/tokens/route_kana.rpy:194
+translate english tk_route_kana_b94f919f:
+
+    # "Она замечает это раньше меня и на секунду поднимает голову — слушает собственный голос."
+    "She notices it before I do and lifts her head for a second, as if listening to her own voice."
+
+# game/stories/tokens/route_kana.rpy:210
+translate english tk_route_kana_d75e9415:
+
+    # "Фонарь над нами мигает через раз и не гаснет — как человек, который изо всех сил не засыпает."
+    "The lamp above us flickers every other beat — not going out, blinking, like someone fighting with all their strength not to fall asleep."
+
+# game/stories/tokens/route_kana.rpy:225
+translate english tk_route_kana_bac3b56f:
+
+    # "Фраза обрывается на середине, и оборвал её не я."
+    "The sentence breaks off in the middle. It takes me a moment to understand that I'm not the one who broke it — as if it had been switched off mid-word."
+
+# game/stories/tokens/route_kana.rpy:235
+translate english tk_route_kana_16ec691b:
+
+    # "Она делает полшага назад и снова вперёд. Дождь стучит по зонту."
+    "She takes half a step back and forward again. The rain beats on the umbrella like a metronome."
+
+# game/stories/tokens/route_kana.rpy:254
+translate english tk_route_kana_95c14de1:
+
+    # "На «три» она делает шаг и оказывается ближе, чем был воздух."
+    "On “three” she takes a step. Doesn't embrace me, doesn't kiss me — she's simply closer than the air was."
+
+# game/stories/tokens/route_kana.rpy:258
+translate english tk_route_kana_bbe2c9f7:
+
+    # "Пальто пахнет мокрой шерстью. Я стою неподвижно: двинуться — тоже решение, а решений я сегодня не принимал."
+    "Her coat smells of wet wool. I stand and don't move, because moving is a decision too, and I haven't made any decisions today."
+
+# game/stories/tokens/route_kana.rpy:271
+translate english tk_route_kana_587f032c:
+
+    # kana "Я не могу перестать. Это не характер. Так я собрана. Ты попал в очередь, и очередь дошла."
+    kana "I can't stop. It isn't character. That's how I'm built. You got in the queue, and the queue came round."
 

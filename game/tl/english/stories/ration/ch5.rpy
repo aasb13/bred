@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/stories/ration/ch5.rpy:17
 translate english rt_ch5_ca82fa5d:
@@ -539,4 +539,42 @@ translate english rt_ch5_2035afdb:
 
     # "Воздуха в ней много: не один объём, а семь отсеков, и герметичны из них четыре. Считать его Тэсс начала ещё вчера, и цифра на пульте — не про корабль. Корабля больше нет. Цифра про то, что осталось."
     "There is a lot of air in it: not one volume but seven compartments, and four of them still sealed. Tess started counting it yesterday, and the number on the panel is not about the ship. There is no ship any more. The number is about what is left."
+
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/stories/ration/ch5.rpy:29
+translate english rt_ch5_460e8aeb:
+
+    # "Заплата на обшивке держит. Воздух в передней половине почти не уходит. Больше хорошего за сутки нет."
+    "The patch on the hull holds. Air in the front half barely leaves, and that's the only good news in a day."
+
+# game/stories/ration/ch5.rpy:53
+translate english rt_ch5_9fe9d6b6:
+
+    # "Он называет число так, как называют время до автобуса."
+    "He says it evenly, the way people give the time until the bus."
+
+# game/stories/ration/ch5.rpy:92
+translate english rt_ch5_999aec94:
+
+    # "Тэсс говорит это как человек, который давно перестал спорить с картой."
+    "She says it without pressure. Like a person who stopped arguing with the map long ago."
+
+# game/stories/ration/ch5.rpy:171
+translate english rt_ch5_beacon_00f36f87:
+
+    # "Сайя берёт меня за руку. Чтобы в комнате было два человека, а не один."
+    "Saya takes my hand. Not out of fear, just so that there are two people in the room and not one."
+
+# game/stories/ration/ch5.rpy:208
+translate english rt_ch5_drift_66418d2c:
+
+    # "Об этом мы не говорим. Просто переносим в рубку три ящика рационов — то, что везли шахтёрам."
+    "We don't talk about it. We just carry three crates of rations into the cockpit, the ones we were hauling to the miners."
+
+# game/stories/ration/ch5.rpy:231
+translate english rt_ch5_drift_64fecb48:
+
+    # tess "Мы бы всё равно не успели."
+    tess "We wouldn't have made it anyway."
 

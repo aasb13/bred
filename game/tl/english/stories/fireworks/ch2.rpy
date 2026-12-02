@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-11-27 23:54
+# TODO: Translation updated at 2026-11-27 23:54
 
 # game/stories/fireworks/ch2.rpy:12
 translate english fw_chapter_two_b97bcf19:
@@ -1217,4 +1217,90 @@ translate english fw_chapter_two_038709cd:
 
     # "Никто не сказал ни слова про салют. Но я думал о нём всю дорогу — о том, как он собрал их всех в одну точку, а потом замолчал."
     "Nobody said a word about the fireworks. But I thought about them the whole way — about how they had gathered all of them into one point, and then fell silent."
+
+# TODO: Translation updated at 2026-12-02 05:43
+
+# game/stories/fireworks/ch2.rpy:27
+translate english fw_chapter_two_63ab7a64:
+
+    # "Она вошла первой. Смелость тут ни при чём: она не могла стоять и ждать, пока кто-то другой решит."
+    "She went in first. Not because she was brave — because she couldn't stand and wait for someone else to decide."
+
+# game/stories/fireworks/ch2.rpy:98
+translate english fw_chapter_two_9c87bcec:
+
+    # "Она была права, и я не сразу сообразил почему. Кондиционер. Он работал. В городе без электричества — работал кондиционер."
+    "She was right, and it took me a moment to see why. The air conditioner. It was running. In a town without electricity, an air conditioner was running."
+
+# game/stories/fireworks/ch2.rpy:99
+translate english fw_chapter_two_92d45599:
+
+    # "Свет в комбини был не случайностью. Что-то ещё работало."
+    "The light in the convenience store was not an accident. Something else was still running."
+
+# game/stories/fireworks/ch2.rpy:151
+translate english fw_chapter_two_585348e5:
+
+    # "Один остановился у двери и прижался лицом к стеклу. У него было лицо человека, который устал и очень хочет спать."
+    "One of them stopped at the door and pressed his face to the glass. He had the face of a man who is tired and wants very much to sleep."
+
+# game/stories/fireworks/ch2.rpy:158
+translate english fw_chapter_two_f50af4d0:
+
+    # "Потом тот, у двери, повернул голову — резко, как будто услышал что-то за спиной, — и ушёл. Остальные ушли за ним, один за другим, по команде, которой мы не слышали."
+    "Then the one at the door turned his head — sharply, as if he had heard something behind him — and left. The others went after him, one after another, as if they had been called."
+
+# game/stories/fireworks/ch2.rpy:160
+translate english fw_chapter_two_106e7308:
+
+    # "Снаружи стало тихо, и в этой тишине стал слышен весь город."
+    "Outside it went quiet, and in that quiet the town could be heard whole."
+
+# game/stories/fireworks/ch2.rpy:162
+translate english fw_chapter_two_739211c4:
+
+    # "Где-то работала сигнализация — одна, далеко, на той стороне залива. Где-то лаяла собака. Она замолчала и больше не залаяла."
+    "Somewhere an alarm was going — one, far off, on the other side of the bay. Somewhere a dog was barking. Then the dog fell silent and didn't bark again."
+
+# game/stories/fireworks/ch2.rpy:181
+translate english fw_chapter_two_a53b7485:
+
+    # "Его телефон завибрировал."
+    "Then his phone buzzed."
+
+# game/stories/fireworks/ch2.rpy:203
+translate english fw_chapter_two_e4510cd5:
+
+    # "Через минуту всё стихло."
+    "A minute later it went quiet."
+
+# game/stories/fireworks/ch2.rpy:299
+translate english fw_chapter_two_7478f98a:
+
+    # "Все разошлись по полкам — каждый делал вид, что чем-то занят."
+    "Then everyone drifted apart to the shelves — each pretending to be busy with something."
+
+# game/stories/fireworks/ch2.rpy:307
+translate english fw_chapter_two_bf8d6c60:
+
+    # "Я сел рядом. За весь вечер это было первое честное «нет»."
+    "I sat down beside her. It was the first honest 'no' of the evening."
+
+# game/stories/fireworks/ch2.rpy:326
+translate english fw_chapter_two_f7203c37:
+
+    # "Делал не специально. Я всегда это делаю."
+    "I didn't do it on purpose. I always do it."
+
+# game/stories/fireworks/ch2.rpy:397
+translate english fw_chapter_two_e132996d:
+
+    # "Она не стала объяснять. Объяснения не было."
+    "She didn't start explaining. Probably because there was no explanation."
+
+# game/stories/fireworks/ch2.rpy:421
+translate english fw_chapter_two_1c9d43c1:
+
+    # "Она сказала это спокойно. Она повторяла это себе всю дорогу от комбини до двери."
+    "She said it calmly. I understood that she had been repeating it to herself the whole way from the konbini to the door."
 
