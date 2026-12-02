@@ -76,7 +76,50 @@ CHARACTERS = {
         "desc": ("a heavy middle-aged man, receding hairline, bald on top with grey hair at "
                  "the temples, thick jowls, small squinting eyes, a greasy white apron over "
                  "a brown wool tunic, a leather purse at his belt, broad thick fingers"),
-        "frames": ["neutral", "warm"],
+        "frames": ["neutral", "warm", "cold"],
+    },
+    # Персонажи первого сета: у них уже есть neutral, здесь только новые эмоции.
+    # Описания взяты из gen_yan_sprites.py без чисел: «45 years old» однажды
+    # превратилось в надпись «45» над головой.
+    "mother": {
+        "gender": "1girl",
+        "seed": 440420,
+        "desc": ("a middle aged woman, greying brown hair tied back under a dark linen "
+                 "headscarf, a tired lined face, deep set eyes, a dark brown wool dress with a "
+                 "woven belt, a plain wooden cross on a cord at her neck, work worn hands"),
+        "frames": ["neutral", "sad", "cold"],
+    },
+    "ijik": {
+        "gender": "1boy",
+        "seed": 440421,
+        "desc": ("a young man, broad shoulders and thick neck, shaggy brown hair, a thin pale "
+                 "scar through one eyebrow, stubble, a brown leather vest over a dirty grey "
+                 "shirt with rolled sleeves, a long knife at the belt, bare forearms"),
+        "frames": ["neutral", "cold"],
+    },
+    "hostess": {
+        "gender": "1girl",
+        "seed": 440422,
+        "desc": ("a plump middle aged woman, brown hair under a pale linen cap, a round kind "
+                 "face, a white apron over a grey wool dress, sleeves rolled to the elbow, "
+                 "flour on her hands"),
+        "frames": ["neutral", "tired"],
+    },
+    "neighbour": {
+        "gender": "1girl",
+        "seed": 440423,
+        "desc": ("a lean village woman past fifty, a dark headscarf tied under the chin, a "
+                 "sharp narrow face, quick narrow eyes, a patched brown shawl over a grey "
+                 "linen dress, a basket on one arm"),
+        "frames": ["neutral", "curious"],
+    },
+    "bandit2": {
+        "gender": "1boy",
+        "seed": 440424,
+        "desc": ("a young man with long greasy black hair tied back badly, a thin moustache, "
+                 "hollow cheeks, a dirty padded jacket over a hemp shirt, a short knife in the "
+                 "belt, a rope over one shoulder"),
+        "frames": ["neutral", "grin"],
     },
     "taverner": {
         "gender": "1boy",
@@ -86,7 +129,17 @@ CHARACTERS = {
         "desc": ("a middle aged townsman, grey brown hair cut short, a calm broad face, a "
                  "short beard, a clean undyed linen shirt with the sleeves rolled to the "
                  "elbow, a stained work apron over it, a wooden ladle held down at his side"),
-        "frames": ["neutral"],
+        "frames": ["neutral", "warm"]
+    },
+    "guard": {
+        "gender": "1boy",
+        "seed": 440425,
+        # Без чисел и без слова «helmet» рядом с цветом: Anima однажды нарисовала
+        # цифру возраста над головой.
+        "desc": ("a tired town watchman, a kettle hat with a wide brim pushed back on his "
+                 "head, stubble, a quilted linen jack over a dirty shirt, a leather belt with a "
+                 "short sword, a long spear held upright in one hand, mud on his boots"),
+        "frames": ["neutral", "bored"],
     },
     "shopman": {
         "gender": "1boy",
@@ -94,7 +147,7 @@ CHARACTERS = {
         "desc": ("a well fed townsman of about fifty, short grey beard, hair combed back, "
                  "a clean dark blue wool tunic under a spotless white linen apron, a wide "
                  "leather belt, ink stained fingers, a wooden ruler held down at his side"),
-        "frames": ["neutral"],
+        "frames": ["neutral", "angry"]
     },
     "boy": {
         "gender": "1boy",
@@ -102,13 +155,22 @@ CHARACTERS = {
         "desc": ("a skinny young boy of about ten, child, short brown hair, freckles, a "
                  "patched grey linen shirt and an oversized white apron hanging past his "
                  "knees, bare feet, a smudge of ink on one hand"),
-        "frames": ["neutral"],
+        "frames": ["neutral", "scared"]
     },
 }
 
 EMOTIONS = {
     "neutral": "neutral expression, calm face, closed mouth, looking at viewer, giving nothing away",
     "warm": "soft half smile, eyes slightly closed, warm satisfied expression",
+    "cold": "cold flat expression, narrowed eyes, pressed lips, looking at viewer, giving nothing away",
+    "sad": "sad expression, downcast eyes, mouth turned down at the corners, tired drawn face",
+    "tired": "tired expression, heavy eyelids, drawn face, no smile, looking at viewer",
+    "curious": "curious expression, head tilted slightly, one eyebrow raised, looking sideways",
+    "angry": "angry expression, brows drawn down, frown, jaw set, mouth tight",
+    "scared": "frightened expression, wide open eyes, lips pressed together, shrinking back",
+    "grin": "wide mocking grin, narrowed eyes, teeth showing",
+    "surprised": "surprised expression, eyebrows raised, eyes wide open, mouth slightly open",
+    "bored": "bored indifferent expression, half closed eyes, slack mouth, looking past the viewer",
 }
 
 

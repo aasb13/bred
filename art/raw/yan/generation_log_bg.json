@@ -15,6 +15,14 @@
   "render_s": 96.8,
   "seed": 440105
  },
+ "bg yan gate.png": {
+  "attempt": 1,
+  "file": "bg yan gate.png",
+  "ok": true,
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, a village checkpoint at the end of a wooden bridge over a shallow river, a rough palisade of pointed logs with an open gate, a small guard hut of planks and thatch beside the gate, a striped barrier pole and a wooden bench, a lantern on a post, the grey stone castle wall and two towers in the distance behind the village roofs, willow trees on the far bank, late summer evening, the sun already down, cold blue dusk with one lantern burning yellow at the gate, the bridge planks are worn and wet, the water below is dark, the post is empty and the gate stands open, no people in the frame",
+  "render_s": 135.4,
+  "seed": 440114
+ },
  "bg yan inn.png": {
   "attempt": 1,
   "file": "bg yan inn.png",

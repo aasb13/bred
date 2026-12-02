@@ -118,6 +118,16 @@ ENTRIES = [
          light=("overcast afternoon, flat grey light, no sun"),
          tail=("the castle wall fills the upper half of the frame and the village sits small "
                "under it, empty street, no people in the frame")),
+    dict(file="bg yan gate.png", seed=440114,
+         subject=("a village checkpoint at the end of a wooden bridge over a shallow river, "
+                  "a rough palisade of pointed logs with an open gate, a small guard hut of "
+                  "planks and thatch beside the gate, a striped barrier pole and a wooden "
+                  "bench, a lantern on a post, the grey stone castle wall and two towers in "
+                  "the distance behind the village roofs, willow trees on the far bank"),
+         light=("late summer evening, the sun already down, cold blue dusk with one lantern "
+                "burning yellow at the gate"),
+         tail=("the bridge planks are worn and wet, the water below is dark, the post is empty "
+               "and the gate stands open, no people in the frame")),
     dict(file="bg yan inn.png", seed=440109,
          subject=("a village inn interior, a wooden counter with a barrel and a row of clay "
                   "mugs, shelves of pottery, a long table with benches, a wooden staircase "

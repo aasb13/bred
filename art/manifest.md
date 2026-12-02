@@ -189,6 +189,7 @@ Common to every row: **Anima-Aesthetic v1.0 Q5_K_M** (`UnetLoaderGGUF`), `qwen_3
 
 | file | seed | steps/cfg | render | prompt (style block abbreviated) |
 | --- | --- | --- | --- | --- |
+| `bg yan gate.png` | 440114 | 30 / 4.0 | 135 s | сторожевой пост у моста через речку: плетень из заострённых кольев, ворота, будка под соломой, шест с фонарём, за мостом деревня и стена замка. Людей в кадре нет |
 | `bg yan shop.png` | 440113 | 30 / 4.0 | 93 s | a cloth merchant's shop: shelves of wool and linen bolts, a brass balance and iron weights, an open ledger and quill, a dark doorway to the back room. Empty of people |
 | `bg yan square.png` | 440112 | 30 / 4.0 | 99 s | a medieval market square in summer: worn cobbles, stalls under patched awnings, onions and dried fish hanging, a low stone well, gabled houses, castle wall and two towers above the roofs. Empty of people |
 | `bg yan camp night.png` | 440106 | 30 / 4.0 | 114 s | masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai mako… |
@@ -221,6 +222,18 @@ Common to every row: **Anima-Aesthetic v1.0 Q5_K_M** (`UnetLoaderGGUF`), `qwen_3
 | `mother angry.png` | mother | angry | 440403 | turbo 8 / 1.0 | 215 s | 1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded … |
 | `mother neutral.png` | mother | neutral | 440403 | turbo 8 / 1.0 | 211 s | 1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded … |
 | `neighbour neutral.png` | neighbour | neutral | 440408 | turbo 8 / 1.0 | 24 s | 1girl, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded … |
+| `guard neutral.png` | 440425 | 30 / 4.5 er_sde | стражник: шлем с широкими полями на затылке, стёганый льняной подлатник, копьё в руке |
+| `guard bored.png` | 440425 | 30 / 4.5 er_sde | тот же стражник, скучающее лицо, полуприкрытые глаза, смотрит мимо |
+| `keeper cold.png` | 440409 | 30 / 4.5 er_sde | хозяин деревенского трактира, холодное лицо |
+| `mother sad.png` | 440420 | 30 / 4.5 er_sde | мать, печальное лицо, опущенные глаза |
+| `mother cold.png` | 440420 | 30 / 4.5 er_sde | мать, холодное лицо, сжатые губы |
+| `ijik cold.png` | 440421 | 30 / 4.5 er_sde | Иржик, холодное лицо, прищур |
+| `hostess tired.png` | 440422 | 30 / 4.5 er_sde | хозяйка, усталое лицо, тяжёлые веки |
+| `neighbour curious.png` | 440423 | 30 / 4.5 er_sde | соседка, любопытный прищур, голова чуть набок |
+| `bandit2 grin.png` | 440424 | 30 / 4.5 er_sde | Вацлав, широкая издевательская ухмылка |
+| `taverner warm.png` | 440413 | 30 / 4.5 er_sde | трактирщик у замка, мягкая полуулыбка |
+| `shopman angry.png` | 440411 | 30 / 4.5 er_sde | лавочник, злое лицо, сведённые брови |
+| `boy scared.png` | 440412 | 30 / 4.5 er_sde | мальчик, испуганное лицо, широко открытые глаза |
 | `taverner neutral.png` | taverner | neutral | 440406 | turbo 8 / 1.0 | 24 s | 1boy, solo, masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded a… |
 
 Четыре кадра Яна (`yan neutral`, `warm`, `cold`, `fear`) были отрендерены и не пошли в игру: рассказчик в этой серии спрайта не получает. Плашки лежат в `art/raw/yan/dropped/`.

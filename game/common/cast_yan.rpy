@@ -14,6 +14,7 @@ define hostess = Character(_("Хозяйка"), who_color="#c9b3a0", image="host
 define neighbour = Character(_("Соседка"), who_color="#8a8f96", image="neighbour")
 define keeper = Character(_("Хозяин"), who_color="#bfae90", image="keeper")
 define shopman = Character(_("Лавочник"), who_color="#b0a48c")
+define guard = Character(_("Стражник"), who_color="#8f9aa4", image="guard")
 
 
 transform yan_center:
