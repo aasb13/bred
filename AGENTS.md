@@ -8,11 +8,10 @@ and the conventions that keep the novels coherent.
 
 ## 0. How to work here
 
-Five rules about the agent, not about the code. They were written after a day of confident, wrong work.
+Five rules about the agent, not about the code.
 
 1. **An exit code is not evidence.** A script returning 0 says nothing about the files. Before saying a
-   change landed, look at the files themselves — names, dates, sizes, what is in the folder. `--prune`
-   returned success while deleting twenty-seven finished sprites.
+   change landed, look at the files themselves — names, dates, sizes, what is in the folder.
 2. **Read a destructive flag before using it.** `--prune`, `--force`, `--delete`, `rm`, `os.remove`:
    read the code that honours the flag and the condition it acts on, then run it. Never the other way
    round.
