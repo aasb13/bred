@@ -81,13 +81,16 @@ CHARACTERS = {
     # Персонажи первого сета: у них уже есть neutral, здесь только новые эмоции.
     # Описания взяты из gen_yan_sprites.py без чисел: «45 years old» однажды
     # превратилось в надпись «45» над головой.
+    # Набор перерисован одним прогоном: раньше кадры этих трёх делались разными
+    # сидами и разными рецептами (turbo 8 шагов и полный 30), поэтому в одном
+    # наборе оказывались разные люди.
     "mother": {
         "gender": "1girl",
         "seed": 440420,
         "desc": ("a middle aged woman, greying brown hair tied back under a dark linen "
                  "headscarf, a tired lined face, deep set eyes, a dark brown wool dress with a "
                  "woven belt, a plain wooden cross on a cord at her neck, work worn hands"),
-        "frames": ["neutral", "sad", "cold"],
+        "frames": ["neutral", "sad", "cold", "angry"],
     },
     "ijik": {
         "gender": "1boy",
@@ -103,7 +106,7 @@ CHARACTERS = {
         "desc": ("a plump middle aged woman, brown hair under a pale linen cap, a round kind "
                  "face, a white apron over a grey wool dress, sleeves rolled to the elbow, "
                  "flour on her hands"),
-        "frames": ["neutral", "tired"],
+        "frames": ["neutral", "tired", "warm"],
     },
     "neighbour": {
         "gender": "1girl",
@@ -224,6 +227,8 @@ def main(argv):
     ap = argparse.ArgumentParser()
     ap.add_argument("characters", nargs="*", help="one or more of: " + ", ".join(CHARACTERS))
     ap.add_argument("--report", action="store_true")
+    ap.add_argument("--force", action="store_true",
+                    help="re-render frames that already exist, for a named bad set")
     args = ap.parse_args(argv)
 
     os.makedirs(OUT_DIR, exist_ok=True)
@@ -235,7 +240,7 @@ def main(argv):
             continue
         for expr in spec["frames"]:
             dest = dest_for(tag, expr)
-            if exists(dest):
+            if exists(dest) and not args.force:
                 print("skip (exists): %s" % os.path.basename(dest), flush=True)
                 continue
             if args.report:
