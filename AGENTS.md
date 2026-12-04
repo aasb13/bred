@@ -100,7 +100,6 @@ bred/
 │   ├── yan-world.md        # «Нож»: место, время, деньги, география, власть
 │   ├── yan-people.md       # «Нож»: кто есть, как выглядит и говорит, чего хочет
 │   ├── yan-bible.md        # «Нож»: деньги, сроки, мотивы — таблицей
-│   ├── yan-arc.md          # «Нож»: части, главы, сквозные люди, развилки
 │   └── screens/            # screenshots of the package
 ├── art/
 │   ├── style.md            # the series look: artist tags, style blocks, seeds
