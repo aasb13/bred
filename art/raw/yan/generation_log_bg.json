@@ -103,6 +103,22 @@
   "render_s": 110.8,
   "seed": 440108
  },
+ "bg yan yard night.png": {
+  "attempt": 1,
+  "file": "bg yan yard night.png",
+  "ok": true,
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, the same empty peasant yard at night, a low wattle fence and a hanging gate, a stack of split firewood against the cottage wall, a rutted dirt road beyond, a bare tree, puddles holding the sky, a thin yellow line of light under the shut of the one small window, cold blue moonlight from above, one warm seam of light escaping the shuttered window, everything else in shadow, a dark empty yard, no people in the frame, nobody at the gate",
+  "render_s": 90.7,
+  "seed": 440117
+ },
+ "bg yan yard.png": {
+  "attempt": 1,
+  "file": "bg yan yard.png",
+  "ok": true,
+  "prompt": "masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto, the empty muddy yard of a poor peasant house in a bohemian village, a low wattle fence with a gap where the gate hangs, three hens pecking in the wet ground, a stack of split firewood against a low wooden cottage wall, a rutted dirt road beyond the fence, a bare tree, puddles between the stones, flat grey morning light under a wet sky, no sun, the mud and the wood the only warm tones, an empty yard nobody is standing in, no people in the frame",
+  "render_s": 94.7,
+  "seed": 440116
+ },
  "cg yan bread.png": {
   "attempt": 1,
   "file": "cg yan bread.png",
