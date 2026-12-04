@@ -65,7 +65,7 @@ POSE = ("cowboy shot, standing, facing viewer, arms at sides, plain flat solid g
 
 W, H = 768, 1152
 FINAL_W, FINAL_H = 1024, 1536
-STEPS, CFG, SAMPLER = 30, 4.5, "er_sde"
+STEPS, CFG, SAMPLER = 30, 4.0, "er_sde"
 
 CHARACTERS = {
     "keeper": {
@@ -76,7 +76,7 @@ CHARACTERS = {
         "desc": ("a heavy middle-aged man, receding hairline, bald on top with grey hair at "
                  "the temples, thick jowls, small squinting eyes, a greasy white apron over "
                  "a brown wool tunic, a leather purse at his belt, broad thick fingers"),
-        "frames": ["neutral", "warm", "cold"],
+        "frames": ["neutral", "cold"],
     },
     # Персонажи первого сета: у них уже есть neutral, здесь только новые эмоции.
     # Описания взяты из gen_yan_sprites.py без чисел: «45 years old» однажды
@@ -98,7 +98,7 @@ CHARACTERS = {
         "desc": ("a young man, broad shoulders and thick neck, shaggy brown hair, a thin pale "
                  "scar through one eyebrow, stubble, a brown leather vest over a dirty grey "
                  "shirt with rolled sleeves, a long knife at the belt, bare forearms"),
-        "frames": ["neutral", "cold"],
+        "frames": ["neutral", "cold", "grin"],
     },
     "hostess": {
         "gender": "1girl",
