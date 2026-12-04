@@ -70,6 +70,22 @@ ENTRIES = [
                 "up to the ceiling"),
          tail=("the room is nearly black, the bench and the lamp the only readable shapes, "
                "empty room, no people in the frame")),
+    dict(file="bg yan yard.png", seed=440116,
+         subject=("the empty muddy yard of a poor peasant house in a bohemian village, a low "
+                  "wattle fence with a gap where the gate hangs, three hens pecking in the wet "
+                  "ground, a stack of split firewood against a low wooden cottage wall, a "
+                  "rutted dirt road beyond the fence, a bare tree, puddles between the stones"),
+         light=("flat grey morning light under a wet sky, no sun, the mud and the wood the only "
+                "warm tones"),
+         tail=("an empty yard nobody is standing in, no people in the frame")),
+    dict(file="bg yan yard night.png", seed=440117,
+         subject=("the same empty peasant yard at night, a low wattle fence and a hanging gate, "
+                  "a stack of split firewood against the cottage wall, a rutted dirt road beyond, "
+                  "a bare tree, puddles holding the sky, a thin yellow line of light under the "
+                  "shut of the one small window"),
+         light=("cold blue moonlight from above, one warm seam of light escaping the shuttered "
+                "window, everything else in shadow"),
+         tail=("a dark empty yard, no people in the frame, nobody at the gate")),
     dict(file="bg yan tavern.png", seed=440103,
          subject=("a village tavern interior in the evening, low ceiling with dark beams, long "
                   "rough tables and benches, tallow candles in clay saucers, a wooden counter "

@@ -8,7 +8,7 @@
     "include_sqlite": false,
     "layout": null,
     "name": "BRED",
-    "numeric_version": 12,
+    "numeric_version": 13,
     "orientation": "sensorLandscape",
     "package": "org.bred.mashina",
     "permissions": [
@@ -20,5 +20,5 @@
     "update_always": true,
     "update_icons": true,
     "update_keystores": true,
-    "version": "1.12"
+    "version": "1.13"
 }
