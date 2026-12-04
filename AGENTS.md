@@ -627,6 +627,12 @@ Rules, in force for every generator in `art/tools/`:
    cheap way to get a description without a human is the vision CLI in §5.11 — sparingly.
 6. **Report, don't fix.** If a generator or a check disagrees with itself, the agent's job is to stop
    and report the file names — not to iterate. Ten silent retries cost more than one honest question.
+7. **No PIL as eyes.** An agent never uses PIL — crops, contact sheets, thumbnails, brightness
+   correlation, difference maps — to look at, compare or judge a rendered frame. PIL shows an agent
+   nothing: it returns numbers, and a number cannot tell whether two frames hold the same house or
+   the same face. To learn what is in a picture, use the description CLI in §5.11 or ask the person;
+   to show several frames, attach the files themselves. The repo's tools keep using PIL to encode
+   formats (`.webp`), never to decide anything.
 
 
 ### 5.11 Looking at an image without eyes — opencode
