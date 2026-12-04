@@ -96,6 +96,12 @@ bred/
 │   ├── audio/{fw,tk,rt,yan}/  # per-novel audio; music is sourced, effects synthesised
 │   ├── gui/                # launcher-generated button/bar/frame art — do not edit
 │   └── libs/               # third-party .rpy libraries, if ever needed
+├── docs/
+│   ├── yan-world.md        # «Нож»: место, время, деньги, география, власть
+│   ├── yan-people.md       # «Нож»: кто есть, как выглядит и говорит, чего хочет
+│   ├── yan-bible.md        # «Нож»: деньги, сроки, мотивы — таблицей
+│   ├── yan-arc.md          # «Нож»: части, главы, сквозные люди, развилки
+│   └── screens/            # screenshots of the package
 ├── art/
 │   ├── style.md            # the series look: artist tags, style blocks, seeds
 │   ├── spec-fireworks.md   # every asset novel #1 needs, with final filenames
