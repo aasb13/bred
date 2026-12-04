@@ -36,7 +36,7 @@ def targets():
 
 def convert(path):
     webp = path[:-4] + ".webp"
-    if os.path.exists(webp):
+    if os.path.exists(webp) and os.path.getmtime(webp) >= os.path.getmtime(path):
         return webp, 0
     im = Image.open(path)
     im.save(webp, "WEBP", quality=QUALITY, method=METHOD, exact=True)
