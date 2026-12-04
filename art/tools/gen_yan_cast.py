@@ -5,11 +5,8 @@
     python3 art/tools/gen_yan_cast.py keeper      # one character
     python3 art/tools/gen_yan_cast.py --report    # what is on disk, generate nothing
 
-Separate from `gen_yan_sprites.py` on purpose. That one produced the first
-twelve frames on the turbo recipe (8 steps, CFG 1.0) and is frozen: it is the
-record of how they were made. This one is the full recipe — 30 steps, CFG 4.0 —
-because at CFG 1.0 the negative is never evaluated and Anima draws caption
-labels over the face on an empty plate.
+Full recipe: 30 steps, CFG 4.0. At CFG 1.0 the negative is never evaluated and
+Anima draws caption labels over the face on an empty plate.
 
 A file that already exists is skipped, by `.png` or by `.webp`: `to_webp.py
 --prune` deletes the PNG, and checking only for the PNG once re-rendered a
@@ -78,12 +75,9 @@ CHARACTERS = {
                  "a brown wool tunic, a leather purse at his belt, broad thick fingers"),
         "frames": ["neutral", "cold"],
     },
-    # Персонажи первого сета: у них уже есть neutral, здесь только новые эмоции.
-    # Описания взяты из gen_yan_sprites.py без чисел: «45 years old» однажды
-    # превратилось в надпись «45» над головой.
-    # Набор перерисован одним прогоном: раньше кадры этих трёх делались разными
-    # сидами и разными рецептами (turbo 8 шагов и полный 30), поэтому в одном
-    # наборе оказывались разные люди.
+    # Числа в описании Anima принимает за надпись на плашке: возраст словами или
+    # никак. Весь набор персонажа идёт с одного сида и одного рецепта — иначе
+    # эмоции расходятся по лицам.
     "mother": {
         "gender": "1girl",
         "seed": 440420,
@@ -127,8 +121,7 @@ CHARACTERS = {
     "taverner": {
         "gender": "1boy",
         "seed": 440413,
-        # Никаких чисел в описании: в турбо-кадре этого человека Anima нарисовала
-        # поверх плашки цифру «45» — она прочитала возраст из промпта как надпись.
+        # Никаких чисел в описании: Anima читает возраст из промпта как надпись.
         "desc": ("a middle aged townsman, grey brown hair cut short, a calm broad face, a "
                  "short beard, a clean undyed linen shirt with the sleeves rolled to the "
                  "elbow, a stained work apron over it, a wooden ladle held down at his side"),
@@ -137,8 +130,8 @@ CHARACTERS = {
     "guard": {
         "gender": "1boy",
         "seed": 440425,
-        # Без чисел и без слова «helmet» рядом с цветом: Anima однажды нарисовала
-        # цифру возраста над головой.
+        # Без чисел и без слова «helmet» рядом с цветом: Anima рисует цифру
+        # возраста над головой.
         "desc": ("a tired town watchman, a kettle hat with a wide brim pushed back on his "
                  "head, stubble, a quilted linen jack over a dirty shirt, a leather belt with a "
                  "short sword, a long spear held upright in one hand, mud on his boots"),
