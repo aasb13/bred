@@ -6,6 +6,25 @@ and the conventions that keep the novels coherent.
 
 ---
 
+## 0. How to work here
+
+Five rules about the agent, not about the code. They were written after a day of confident, wrong work.
+
+1. **An exit code is not evidence.** A script returning 0 says nothing about the files. Before saying a
+   change landed, look at the files themselves — names, dates, sizes, what is in the folder. `--prune`
+   returned success while deleting twenty-seven finished sprites.
+2. **Read a destructive flag before using it.** `--prune`, `--force`, `--delete`, `rm`, `os.remove`:
+   read the code that honours the flag and the condition it acts on, then run it. Never the other way
+   round.
+3. **Do exactly what was named.** Three character sets means three sets, not all eleven. Sprites mean
+   sprite files, not a release build. Extra work is not initiative, it is damage.
+4. **Never fake eyes.** No PIL, no contact sheets, no brightness correlation, no difference maps to
+   decide what a picture shows. See §5.10 rule 7 and §5.11: a person looks, or the description CLI is
+   run, and nothing else.
+5. **Do not fill gaps by guessing.** When a request can be read two ways, ask one short question. Do
+   not pick the reading that produces more work, and do not assume the biggest reading is the wanted
+   one.
+
 ## 1. What this project is
 
 A **series of short visual novels** built with Ren'Py.
