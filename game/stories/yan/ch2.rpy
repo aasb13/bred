@@ -63,6 +63,8 @@ label yan_ch2:
     hide mother
     with dissolve
 
+    scene bg yan yard night with dissolve
+
     "Я стою в темноте перед своей дверью. Стою долго, пока не начинают мёрзнуть ноги, и всё жду, что засов поднимется обратно. Он не поднимается."
 
     scene bg yan izba night with dissolve
