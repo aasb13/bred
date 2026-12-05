@@ -116,7 +116,7 @@ label yan_ch2:
 
     scene bg yan izba night with dissolve
 
-    $ yan_sfx("knife", 1.0)
+    $ yan_sfx("splat", 1.0)
 
     "Я перерезаю ей горло. Одним движением, от уха до уха, как режут барана, и она не успевает ничего сказать."
 

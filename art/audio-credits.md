@@ -185,6 +185,7 @@ ffmpeg, because a one-shot does not need a seam and does need to be audible.
 | `door.ogg` | the door closing on him, the neighbour at the door, the inn door | Door Open, Door Close Set | qubodup | **CC0 1.0** | <https://opengameart.org/content/door-open-door-close-set> |
 | `step.ogg` | walking out of the house, into the tavern, across the camp | Fantozzi's Footsteps (Grass/Sand & Stone) | qubodup | **CC0 1.0** | <https://opengameart.org/content/fantozzis-footsteps-grasssand-stone> |
 | `knife.ogg` | the hand coming down, twice | 50 RPG sound effects | Kenney | **CC0 1.0** | <https://opengameart.org/content/50-rpg-sound-effects> |
+| `splat.ogg` | the cut across the mother's throat, chapter two | Wet Squish Slurp Impacts (impactsplat03) | Independent.nu | **CC0 1.0** | <https://opengameart.org/content/8-wet-squish-slurp-impacts> |
 | `horse.ogg` | the ride out of the camp — the last thing in chapter five | Horse Gallop on different surfaces (grass) | StephenSaldanha, via congusbongus | **CC0 1.0** | <https://opengameart.org/content/horse-gallop-on-different-surfaces> |
 | `boar.ogg` | the boar turning around | Animal or beast sounds (growl) | qubodup | **CC0 1.0** | <https://opengameart.org/content/animal-or-beast-sounds> |
 
