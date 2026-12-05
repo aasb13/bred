@@ -91,7 +91,7 @@ Common to every row unless noted: Anima-Aesthetic v1.0, `qwen_3_06b_base` encode
 
 ## Audio
 
-Four music beds are **sourced** (CC0 / CC BY) and processed by `art/tools/music_prep.py`; titles, authors and licences are in `art/audio-credits.md`. Sound effects and the heartbeat are synthesised by `art/tools/audio_gen.py` (numpy + ffmpeg); their levels and loop seams are in `art/audio-notes.md`.
+Four music beds are **sourced** (CC0 / CC BY) and processed by `art/tools/music_prep.py`; titles, authors and licences are in `art/audio-credits.md`. So is every sound effect.
 
 | file | use |
 | --- | --- |
@@ -103,7 +103,7 @@ Four music beds are **sourced** (CC0 / CC BY) and processed by `art/tools/music_
 | `machine_awe.ogg` | Ghosts in the Machine (Ruskerdax), CC0. Awe, smallness |
 | `machine_awe_deep.ogg` | Deep Space Array, CC0. The same, colder |
 | `machine_calm.ogg` | Endless Void, CC0. Menu, idle presence |
-| `heart.ogg` | synthesised. Under the bite at the end of chapter one |
+| `heart.ogg` | sourced. Under the bite at the end of chapter one |
 | `boom.ogg` | firework bursts |
 | `door.ogg` | the gym door, the convenience store door |
 | `step.ogg` | a single footstep in the tunnel |

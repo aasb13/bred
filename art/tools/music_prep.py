@@ -1,7 +1,7 @@
 """Prepare sourced music for the novel: normalise, crossfade into a seamless
 loop, and encode to OGG Vorbis for Ren'Py.
 
-The story's beds were previously synthesised by `audio_gen.py`. They were clean
+The story's beds are sourced recordings. They were clean
 but they were not music — they read as noise under dialogue. These are real
 tracks, all CC0 or CC BY from OpenGameArt, credited in `art/audio-credits.md`.
 

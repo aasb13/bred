@@ -23,6 +23,11 @@ Five rules about the agent, not about the code.
 5. **Do not fill gaps by guessing.** When a request can be read two ways, ask one short question. Do
    not pick the reading that produces more work, and do not assume the biggest reading is the wanted
    one.
+6. **Nothing is synthesised in code.** Music and every sound effect are downloaded from the internet
+   in CC0 or CC BY, credited in `art/audio-credits.md`. No numpy noise, no procedural beds, no
+   generated ogg or wav, no generator script — a hand-written sound is not a fallback, it is the
+   wrong answer. Images are the one thing rendered rather than downloaded, and only through ComfyUI
+   (§5).
 
 ## 1. What this project is
 
@@ -111,7 +116,7 @@ bred/
 │   ├── screens.rpy         # stock screens; the only edit is `use fw_pref_language`
 │   │                       # + `use fw_pref_machine` in preferences
 │   ├── images/{fw,tokens,ration,yan}/  # per-novel artwork — see §6
-│   ├── audio/{fw,tk,rt,yan}/  # per-novel audio; music is sourced, effects synthesised
+│   ├── audio/{fw,tk,rt,yan}/  # per-novel audio; beds and effects all downloaded
 │   ├── gui/                # launcher-generated button/bar/frame art — do not edit
 │   └── libs/               # third-party .rpy libraries, if ever needed
 ├── docs/
@@ -789,9 +794,10 @@ Rules specific to this novel:
   `art/tools/qa.py`: dusk and dawn frames up to 0.52, the festival night 0.46, the panic 0.34,
   everything else at night 0.30, and the two horror CGs 0.15. One global number would either
   bleach the tunnel or flatten the dusk.
-- **Audio is procedural.** There is no audio model, so `art/tools/audio_gen.py` synthesises every
-  bed and effect with numpy and encodes with ffmpeg. It is quiet by design and every playback call
-  is wrapped in `renpy.loadable`, so a missing track never breaks a scene.
+- **Audio is sourced, never built.** Every bed and effect is a real recording downloaded from the
+  internet in CC0 or CC BY and credited, because a synthesiser under a slow novel reads as static
+  and a hand-written noise burst never passes for a real object. Every playback call is wrapped in
+  `renpy.loadable`, so a missing track never breaks a scene.
 - **Two endings, one last image.** Both branches end on Мио with the flashlight. If a future edit
   changes one ending, change the shared final beat too or the structure falls apart.
 

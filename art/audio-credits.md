@@ -1,10 +1,10 @@
 # Audio credits — sourced music
 
-The novel's four music beds are **sourced**, not generated. Everything else in
-`game/audio/fw/` — the fireworks, the doors, the fluorescent buzz, the footstep,
-the heartbeat — is still synthesised by `art/tools/audio_gen.py`. For «Рацион»
-the effects are sourced too, because a hand-written noise burst cannot pass for a
-crate hitting concrete; see the last section.
+The novel's four music beds are **sourced**, not generated, and so is every
+effect this project ships: a hand-written noise burst cannot pass for a crate
+hitting concrete, so effects are downloaded exactly like the beds, and every
+source is recorded here. The first novel's effects predate this rule and are the
+one thing on disk not listed below.
 
 This is a deliberate exception to "everything is made by AI" (§1 of AGENTS.md). There is no audio
 model on this machine, and a procedural noise bed under a slow visual novel reads as static rather
