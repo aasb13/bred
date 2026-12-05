@@ -4,6 +4,7 @@
 
 default yan_part = 0
 default yan_choice = None
+default yan_ijik = None
 
 default persistent.seen_yan = False
 default persistent.ending_yan = None
