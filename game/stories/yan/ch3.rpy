@@ -26,14 +26,6 @@ label yan_ch3:
 
     $ yan_sfx("door", 0.5)
 
-    show mother neutral at yan_near_left
-    with dissolve
-
-    "Нет. Это не она. Это я так теперь слышу каждый стук в дверь — сначала матушка, потом кто угодно."
-
-    hide mother
-    with dissolve
-
     show neighbour neutral at yan_near_left
     with dissolve
 
