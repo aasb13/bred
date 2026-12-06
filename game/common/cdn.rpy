@@ -69,8 +69,19 @@ init -60 python:
     def cdn_dir():
         return os.path.join(config.savedir, "content", "v%d" % CDN["content"])
 
+    def cdn_local():
+        """
+        True while the artwork sits next to the script. A distribution carries no
+        `game/images` — `build.classify` leaves it out of every target except web —
+        so the archive is only ever needed where that directory is absent.
+        """
+
+        return os.path.isdir(os.path.join(config.gamedir, "images"))
+
     def cdn_ready():
         if not cdn_enabled():
+            return True
+        if cdn_local():
             return True
         return os.path.exists(os.path.join(cdn_dir(), ".complete"))
 
