@@ -22,7 +22,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 GAME = os.path.join(ROOT, "game")
-SOURCES = ("images", "audio")
+SOURCES = ("images", "audio", "text")
 
 
 def collect():

@@ -222,6 +222,12 @@ Mechanics that make it work:
   cross-novel saves are harmless.
 - **Progress is per novel**: `persistent.seen_<slug>`, `persistent.ending_<slug>`, set when a
   novel's label finishes and read by the hub to show what is unlocked.
+- **Dialogue is data.** Every say statement is `$ say_line(who, "<slug>/<chapter>:<key>", "текст")`:
+  the sentence is looked up in `game/text/<slug>/<chapter>.json` through the content loader and the
+  copy in the script is only the fallback. Change the JSON on the host and the next line a player
+  reaches is the new one — no build, no restart. `art/tools/text_extract.py --story <slug>` rewrites
+  the script and regenerates the JSON; a translated line carries both languages there
+  (`{"ru": …, "en": …}`) and `say_line` picks by `_preferences.language`.
 - **Shared look lives in `common/`**: one set of character definitions, transforms and the style
   block, so all novels are visibly one series.
 - **One build means one release.** A bug in one novel forces a patch of the whole anthology. If a

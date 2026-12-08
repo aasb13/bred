@@ -247,6 +247,7 @@ init python:
     ## их с того же хоста, поэтому список 'web' уходит только в неё.
     build.classify('game/images/**', 'web')
     build.classify('game/audio/**', 'web')
+    build.classify('game/text/**', None)
 
     # build.classify('game/**.png', 'archive')
     # build.classify('game/**.jpg', 'archive')

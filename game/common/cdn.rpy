@@ -105,7 +105,8 @@ init -60 python:
         images/ or audio/ is attempted once.
         """
 
-        if not (name.startswith("images/") or name.startswith("audio/")):
+        if not (name.startswith("images/") or name.startswith("audio/")
+                or name.startswith("text/")):
             return False
         if cdn_manifest is None:
             return True
