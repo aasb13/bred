@@ -40,20 +40,22 @@ A **series of short visual novels** built with Ren'Py.
 - **No artwork or audio in git.** `game/images/` and `game/audio/` are gitignored: the files stay on
   the build machine and reach the player through `content.zip` on the CDN (§2.1), so a clone holds
   only script, tooling and documentation.
-- **Every novel runs fully offline.** No network, no telemetry, no remote fonts, no "download
-  assets on first launch". A finished build must work on a machine with the cable pulled.
+- **Every novel runs fully offline once the content is on disk.** No telemetry, no remote fonts;
+  the only request a build makes is for content it does not hold yet, and a copy whose cache is
+  filled needs no network at all.
 - Art comes from a local ComfyUI instance (§5). Script is written directly in `.rpy`.
 
 ## 2. Ground rules
 
 1. **Network only through the content loader.** Game code reaches the network in exactly one
-   place: `game/common/cdn.rpy`, which fetches the versioned art/audio archive from the CDN once,
-   on first launch, and unpacks it into the save directory. **The host stores those files loose**
-   (`content/<n>/images/`, `content/<n>/audio/`) and assembles `content/<n>/content.zip` itself on
-   the first request, caching it and rebuilding whenever something inside is newer — so a release
-   pushes only what changed through `art/tools/push_content.py` instead of re-uploading the archive. Nothing else may call `urlopen` or
-   `renpy.fetch`, no picture or sound is bundled into the desktop and Android builds, and the web
-   build ships them loose so the browser streams them from the same host. Fonts stay bundled.
+   place: `game/common/cdn.rpy`. It reads `content/<n>/content.json`, then pulls the pictures and
+   sounds it lists **one file at a time** into `~/.renpy/<save_directory>/content/v<n>/`, skipping
+   what is already there; a file the library asks for before the sweep has reached it is fetched on
+   demand through the same loader callback. A content release therefore moves only what changed:
+   `art/tools/push_content.py` rsyncs the loose tree (`content/<n>/images/`, `content/<n>/audio/`)
+   and the index beside it. Nothing else may call `urlopen` or `renpy.fetch`, no picture or sound is
+   bundled into the desktop and Android builds, and the web build ships them loose so the browser
+   streams them from the same host. Fonts stay bundled.
 2. **Images are generated, not fetched.** Never download an image into the repo. If an asset is
    missing, generate it through ComfyUI (§5) or leave a documented placeholder. Audio is the one
    exception, and only for music: CC0 or CC BY only, because CC BY needs a credit the game can give,
