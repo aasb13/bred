@@ -21,7 +21,7 @@ rsync -az --delete /tmp/webbuild/ desu@213.138.68.130:/home/desu/srv/ascdn/
 Всё сразу — контент, веб, архивы, `updates.json` и само приложение — одним заходом:
 
 ```bash
-python3 art/tools/deploy.py --version 1.16 --content 11 --build-web
+./deploy.py --version 1.16 --content 11 --build-web
 ```
 
 `--no-server` оставляет `main.py` и юнит в покое; перезапуск требует sudo без пароля для

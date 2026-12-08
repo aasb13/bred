@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Push everything this project has to the CDN host, in one command.
 
-    python3 art/tools/deploy.py --version 1.16 --content 11
-    python3 art/tools/deploy.py --version 1.16 --content 11 --build-web
-    python3 art/tools/deploy.py --version 1.16 --dist /tmp/dist-1.16 --apk /tmp/apk
+    ./deploy.py --version 1.16 --content 11
+    ./deploy.py --version 1.16 --content 11 --build-web
+    ./deploy.py --version 1.16 --dist /tmp/dist-1.16 --apk /tmp/apk
 
 Order matters and is the order the host needs: the loose content tree first, then
 the web build, then the desktop archives and the APK, and `updates.json` last — a
@@ -25,7 +25,7 @@ import os
 import subprocess
 import sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ROOT = os.path.dirname(os.path.abspath(__file__))
 TOOLS = os.path.join(ROOT, "art", "tools")
 HOST = "desu@213.138.68.130"
 BASE_URL = "https://ascdn.mooo.com"
