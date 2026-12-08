@@ -153,7 +153,7 @@ init -60 python:
         build still wins.
         """
 
-        if CDN is None:
+        if CDN is None or cdn_local():
             return None
 
         path = cdn_path(name)

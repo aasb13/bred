@@ -21,8 +21,9 @@ init -50 python:
         content version.
         """
 
-        rom, _, chapter = key.partition(":")
-        if not chapter:
+        head, _, lookup = key.partition(":")
+        rom, _, chapter = head.partition("/")
+        if not (rom and chapter and lookup):
             return {}
 
         stamp = (rom, chapter, getattr(renpy.store, "cdn_content", 0))
@@ -58,7 +59,9 @@ init -50 python:
 
         entry = text_block(key).get(key.partition(":")[2])
 
-        if isinstance(entry, dict):
+        ## A translated line is a mapping of languages. `isinstance(..., dict)` is
+        ## useless here: the store rebinds `dict` to its rollback-aware subclass.
+        if hasattr(entry, "get"):
             line = entry.get(text_language()) or entry.get("ru") or fallback
         else:
             line = entry or fallback
