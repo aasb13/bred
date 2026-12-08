@@ -10,8 +10,8 @@ Gamma is used rather than a gain, so highlights roll off instead of clipping and
 the shadow detail survives. The exponent is solved numerically per image, which
 means re-running this is deterministic.
 
-    python3 art/tools/grade.py "game/images/fw/bg fw shore dawn.png" 0.60
-    python3 art/tools/grade.py --report game/images/fw/*.png
+    python3 scripts/grade.py "game/images/fw/bg fw shore dawn.png" 0.60
+    python3 scripts/grade.py --report game/images/fw/*.png
 """
 
 import os

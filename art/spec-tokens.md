@@ -69,7 +69,7 @@
 
 ## Аудио — `game/audio/tk/`
 
-Только CC0/CC-BY (см. `art/audio-credits.md`) или синтез через `art/tools/audio_gen.py`.
+Только CC0/CC-BY, скачанные из интернета и записанные в `art/audio-credits.md`.
 Пока в спеке:
 
 | файл | зачем |

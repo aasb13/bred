@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Send the art and audio to the CDN host as loose files.
 
-    python3 art/tools/push_content.py --version 7
-    python3 art/tools/push_content.py --version 7 --dry-run
+    python3 scripts/push_content.py --version 7
+    python3 scripts/push_content.py --version 7 --dry-run
 
 The host keeps `content/<n>/images/` and `content/<n>/audio/` as plain files and
 serves them one by one, which is what the game reads. That is why this script
@@ -20,7 +20,7 @@ import os
 import subprocess
 import sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GAME = os.path.join(ROOT, "game")
 SOURCES = ("images", "audio", "text")
 

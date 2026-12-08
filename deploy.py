@@ -26,7 +26,7 @@ import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-TOOLS = os.path.join(ROOT, "art", "tools")
+TOOLS = os.path.join(ROOT, "scripts")
 HOST = "desu@213.138.68.130"
 BASE_URL = "https://ascdn.mooo.com"
 

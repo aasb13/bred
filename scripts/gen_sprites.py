@@ -4,9 +4,9 @@ One command, safe to re-run: a file that already exists and passes qa.check_spri
 is skipped. Per-file prompt modifiers are chosen from the qa problems of the
 previous attempt, so a re-run fixes only what is actually broken.
 
-    python3 art/tools/gen_sprites.py                 # every character
-    python3 art/tools/gen_sprites.py ren             # one character
-    python3 art/tools/gen_sprites.py ren --force     # regenerate even if ok
+    python3 scripts/gen_sprites.py                 # every character
+    python3 scripts/gen_sprites.py ren             # one character
+    python3 scripts/gen_sprites.py ren --force     # regenerate even if ok
 
 Plates land in art/raw/fw/, keyed PNGs in game/images/fw/, and a record of
 prompt/seed/attempt for every file in art/raw/fw/generation_log.json.

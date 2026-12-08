@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Generate the sprites of the people «Нож» added after the first pass.
 
-    python3 art/tools/gen_yan_cast.py             # everything missing
-    python3 art/tools/gen_yan_cast.py keeper      # one character
-    python3 art/tools/gen_yan_cast.py --report    # what is on disk, generate nothing
+    python3 scripts/gen_yan_cast.py             # everything missing
+    python3 scripts/gen_yan_cast.py keeper      # one character
+    python3 scripts/gen_yan_cast.py --report    # what is on disk, generate nothing
 
 Full recipe: 30 steps, CFG 4.0. At CFG 1.0 the negative is never evaluated and
 Anima draws caption labels over the face on an empty plate.

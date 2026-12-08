@@ -64,7 +64,7 @@
 
 ## Аудио — `game/audio/rt/`
 
-Синтез через `art/tools/audio_gen.py` (как `machine_stop`), CC0/CC-BY при желании — по тем же
+CC0/CC-BY, скачанные из интернета (как `machine_stop`) — по тем же
 правилам, что и в `art/audio-credits.md`.
 
 | файл | зачем |

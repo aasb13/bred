@@ -6,7 +6,7 @@ modes that actually happen: wrong canvas, opaque "transparent" sprites, a plate
 that keyed badly, two figures instead of one, a background that came out too
 bright for a story set in the dark.
 
-    python3 art/tools/qa.py game/images/fw/*.png
+    python3 scripts/qa.py game/images/fw/*.png
 """
 
 # ВНИМАНИЕ (AGENTS.md §2.6 и §5.10): это измерительный прибор, а не привратник.

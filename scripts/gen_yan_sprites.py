@@ -6,9 +6,9 @@ LoRA, 8 steps, CFG 1.0, green plate — rendered at 768x1152 (2:3, inside the mo
 native range), keyed through VNCCSChromaKey and Lanczos'd to the 1024x1536 the
 engine's transforms assume.
 
-    python3 art/tools/gen_yan_sprites.py               # missing files only
-    python3 art/tools/gen_yan_sprites.py yan           # one character
-    python3 art/tools/gen_yan_sprites.py --only yan:cold ijik:grin
+    python3 scripts/gen_yan_sprites.py               # missing files only
+    python3 scripts/gen_yan_sprites.py yan           # one character
+    python3 scripts/gen_yan_sprites.py --only yan:cold ijik:grin
 
 Per AGENTS.md §2.6 an existing file is skipped, a frame is rendered once, and
 nothing re-renders on a measurement.

@@ -1,8 +1,8 @@
 ## Audio helpers.
 ##
 ## The music beds in game/audio/fw/ are sourced CC0/CC BY tracks, prepared by
-## art/tools/music_prep.py and credited in art/audio-credits.md; the effects are
-## synthesised by art/tools/audio_gen.py. Nothing here downloads anything, and
+## scripts/music_prep.py and credited in art/audio-credits.md; the effects are
+## downloaded, like the beds. Nothing here downloads anything at runtime, and
 ## every call is guarded by renpy.loadable, so the novel still plays correctly if
 ## a track is missing — the game simply goes quiet.
 ##

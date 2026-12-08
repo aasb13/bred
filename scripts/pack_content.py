@@ -4,8 +4,8 @@ The game no longer reads an archive: `game/common/cdn.rpy` pulls the loose files
 listed in `content/<n>/content.json`, one at a time. This script still packs the
 tree into `content.zip` when a single file is more convenient than a directory.
 
-    python3 art/tools/pack_content.py --out /tmp/cdn
-    python3 art/tools/pack_content.py --out /tmp/cdn --version 2
+    python3 scripts/pack_content.py --out /tmp/cdn
+    python3 scripts/pack_content.py --out /tmp/cdn --version 2
 
 The number must match `content` in game/cdn.json: a new number is a new archive,
 and every install fetches it once.
@@ -18,7 +18,7 @@ import os
 import sys
 import zipfile
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GAME = os.path.join(ROOT, "game")
 SOURCES = ("images", "audio")
 EXCLUDE_EXT = (".rpy", ".rpyc", ".rpyb", ".txt")

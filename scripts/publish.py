@@ -5,13 +5,13 @@ Copies the desktop archives to dl/, the APK to apk/, the web build to the site
 root (leaving content/, dl/, apk/ and updates.json alone), then writes the file
 every launched copy of the game reads to learn whether a newer version exists.
 
-    art/tools/publish.py --version 1.1 --dist /tmp/dist-11 --web /tmp/web-11 \
+    scripts/publish.py --version 1.1 --dist /tmp/dist-11 --web /tmp/web-11 \
         --apk /tmp/apk-11
 
 `--build-web` builds the web release with the SDK first, so publishing the
 browser copy is one command:
 
-    art/tools/publish.py --version 1.1 --build-web
+    scripts/publish.py --version 1.1 --build-web
 
 Both the file names and the checksums come from the build output itself, so a
 release can only advertise artefacts that are really on the host.
@@ -52,7 +52,7 @@ def build_web(version):
     """Run the SDK's web build and return the directory it wrote."""
 
     sdk = os.environ.get("RENPY_SDK") or os.path.expanduser("~/renpy-sdk")
-    project = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    project = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     destination = "/tmp/web-%s" % version
 
     subprocess.run([os.path.join(sdk, "renpy.sh"), os.path.join(sdk, "launcher"),

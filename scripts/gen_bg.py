@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Generate the 17 backgrounds of «Ночь фейерверков» into game/images/fw/.
 
-    python3 art/tools/gen_bg.py                 # every missing/failing frame
-    python3 art/tools/gen_bg.py festival        # only files whose name matches
-    python3 art/tools/gen_bg.py --report        # print qa numbers, generate nothing
+    python3 scripts/gen_bg.py                 # every missing/failing frame
+    python3 scripts/gen_bg.py festival        # only files whose name matches
+    python3 scripts/gen_bg.py --report        # print qa numbers, generate nothing
 
 Recipe (art/style.md, sampler policy): Anima-Aesthetic, no turbo LoRA, 30 steps,
 CFG 4.0, euler/simple, 1920x1080, one job at a time.

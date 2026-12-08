@@ -3,7 +3,7 @@
 **Decided by the root agent, 2026-11-27.** No agent in this environment can view images: every
 model route here is served by `particle-1`, which refuses image tool results. So this file is a
 decision made from the model cards and the verified recipes in `AGENTS.md` §5, not from looking at
-renders. Everything downstream must therefore be checked **numerically** (see `art/tools/qa.py`),
+renders. Everything downstream must therefore be checked **numerically** (see `scripts/qa.py`),
 not aesthetically. Do not re-litigate the style; change it only with evidence a human produced.
 
 ---

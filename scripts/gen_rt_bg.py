@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Generate the 9 backgrounds and 3 CGs of «Рацион» into game/images/ration/.
 
-    python3 art/tools/gen_rt_bg.py              # everything missing or failing
-    python3 art/tools/gen_rt_bg.py corridor     # only files whose name matches
-    python3 art/tools/gen_rt_bg.py --report      # the log as a table, generate nothing
+    python3 scripts/gen_rt_bg.py              # everything missing or failing
+    python3 scripts/gen_rt_bg.py corridor     # only files whose name matches
+    python3 scripts/gen_rt_bg.py --report      # the log as a table, generate nothing
 
 Recipe (art/style.md): Anima-Aesthetic, no turbo LoRA, 30 steps, CFG 4.0, euler/simple,
 1920x1080. One job at a time — the ComfyUI queue is shared with a second artist.

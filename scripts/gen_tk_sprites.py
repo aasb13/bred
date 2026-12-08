@@ -9,10 +9,10 @@ skipped by existence alone, each file gets exactly one attempt, and qa.py is a
 measuring tool — nothing branches on its numbers. `--force` overwrites, and it is
 a person's decision; `--report` prints the measurements for frames already on disk.
 
-    python3 art/tools/gen_tk_sprites.py                 # whatever is missing
-    python3 art/tools/gen_tk_sprites.py aya kana        # some of them
-    python3 art/tools/gen_tk_sprites.py aya --force     # re-render once, overwriting
-    python3 art/tools/gen_tk_sprites.py --report        # numbers only, renders nothing
+    python3 scripts/gen_tk_sprites.py                 # whatever is missing
+    python3 scripts/gen_tk_sprites.py aya kana        # some of them
+    python3 scripts/gen_tk_sprites.py aya --force     # re-render once, overwriting
+    python3 scripts/gen_tk_sprites.py --report        # numbers only, renders nothing
 
 Plates land in art/raw/tk/, keyed PNGs in game/images/tokens/, and a record of
 file/prompt/seed/attempt for every file in art/raw/tk/generation_log.json.

@@ -44,3 +44,7 @@ bundle.keystore
 /game/images/**
 /game/audio/**
 /art/probes/**
+
+# Python bytecode from the tools in scripts/
+__pycache__/
+*.pyc

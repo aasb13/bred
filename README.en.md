@@ -24,7 +24,7 @@ Each has two endings; all six end by returning to the machine.
 
 Everything is generated locally through ComfyUI on a separate machine. Sprites are drawn with Anima-Aesthetic v1.0 plus a turbo LoRA at 1024×1536 on a colour plate, then keyed to transparent RGBA with VNCCS; one fixed seed per character means changing an emotion changes only the face. Backgrounds and CGs use the same model without the LoRA at 1920×1080, with a gamma curve for the night scenes. Sound effects are synthesised; music is the one exception — CC0 / CC BY tracks from OpenGameArt, normalised to −21 LUFS.
 
-One shared style block and one fixed artist tag per role (`@kantoku` for characters, `@shinkai makoto` for scenery) keep three different stories looking like one series. The prompt, seed and model behind every kept frame are recorded in [`art/manifest.md`](art/manifest.md); the rules live in `AGENTS.md` §5.8. Generators and helper tools are in `art/tools/`.
+One shared style block and one fixed artist tag per role (`@kantoku` for characters, `@shinkai makoto` for scenery) keep three different stories looking like one series. The prompt, seed and model behind every kept frame are recorded in [`art/manifest.md`](art/manifest.md); the rules live in `AGENTS.md` §5.8. Generators and helper tools are in `scripts/`.
 
 ## Play / build
 
@@ -34,7 +34,7 @@ One shared style block and one fixed artist tag per role (`@kantoku` for charact
 ./run.sh compile          # force a rebuild of .rpyc
 ```
 
-The repository holds only script, tooling and documentation. Art and audio are not in git. The host keeps them loose (`content/<n>/images/`, `content/<n>/audio/`) beside a `content/<n>/content.json` index. The game reads that index and pulls pictures and sounds **one file at a time** into its save directory, fetching on demand anything a scene asks for before the sweep reached it, so a content release moves only what changed and needs no new application build: the client takes the content number from `updates.json`. [`game/common/cdn.rpy`](game/common/cdn.rpy) is the only code that touches the network; the web build streams the same files from the host itself. Desktop archives, the APK and the web build are published with `art/tools/publish.py`. Desktop archives, the APK and the web build are published with `art/tools/publish.py`.
+The repository holds only script, tooling and documentation. Art and audio are not in git. The host keeps them loose (`content/<n>/images/`, `content/<n>/audio/`) beside a `content/<n>/content.json` index. The game reads that index and pulls pictures and sounds **one file at a time** into its save directory, fetching on demand anything a scene asks for before the sweep reached it, so a content release moves only what changed and needs no new application build: the client takes the content number from `updates.json`. [`game/common/cdn.rpy`](game/common/cdn.rpy) is the only code that touches the network; the web build streams the same files from the host itself. Desktop archives, the APK and the web build are published with `scripts/publish.py`.
 
 ## Licence
 

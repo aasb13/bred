@@ -5,9 +5,9 @@ comes from the file name without its extension — so `bg rt dock.png` and `bg r
 define `bg rt dock`, and no `.rpy` file needs to change. That is the whole reason this conversion
 is safe: it trades bytes for nothing else.
 
-    python3 art/tools/to_webp.py --check     # report what would change, touch nothing
-    python3 art/tools/to_webp.py             # write the .webp files next to the PNGs
-    python3 art/tools/to_webp.py --prune     # delete a PNG once its WebP exists
+    python3 scripts/to_webp.py --check     # report what would change, touch nothing
+    python3 scripts/to_webp.py             # write the .webp files next to the PNGs
+    python3 scripts/to_webp.py --prune     # delete a PNG once its WebP exists
 
 Sprites carry alpha and are saved with `exact=True`, which keeps the colour under fully
 transparent pixels instead of flattening it to white; that matters at keyed edges, where the
@@ -20,7 +20,7 @@ import sys
 
 from PIL import Image
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IMAGES = os.path.join(ROOT, "game", "images")
 
 QUALITY = 92

@@ -6,11 +6,11 @@ emotions, so a set reads as one person whose face changes. Per AGENTS.md §5.10 
 rendered exactly once: an existing file is skipped, qa.py only measures, and nothing
 re-renders on a threshold — a human decides what gets redone.
 
-    python3 art/tools/gen_rt_sprites.py                        # missing files only
-    python3 art/tools/gen_rt_sprites.py saya                   # one character
-    python3 art/tools/gen_rt_sprites.py --only pel:neutral tess:guarded
+    python3 scripts/gen_rt_sprites.py                        # missing files only
+    python3 scripts/gen_rt_sprites.py saya                   # one character
+    python3 scripts/gen_rt_sprites.py --only pel:neutral tess:guarded
                                                                # exactly these, forced
-    python3 art/tools/gen_rt_sprites.py pel --force            # regenerate the whole set
+    python3 scripts/gen_rt_sprites.py pel --force            # regenerate the whole set
 
 Plates land in art/raw/rt/, keyed PNGs in game/images/ration/, and a record of
 file/prompt/seed/attempt for every file in art/raw/rt/generation_log_sprites.json.

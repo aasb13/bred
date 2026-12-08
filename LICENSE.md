@@ -4,7 +4,7 @@ This repository mixes two kinds of work, so it carries two licences.
 
 ## Code — MIT
 
-Everything that makes the build run: `game/**/*.rpy`, `art/tools/**`, `run.sh`, the CI workflow.
+Everything that makes the build run: `game/**/*.rpy`, `scripts/**`, `run.sh`, the CI workflow.
 Do what you like with it, keep the copyright notice.
 
 ```

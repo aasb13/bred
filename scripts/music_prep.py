@@ -5,8 +5,8 @@ The story's beds are sourced recordings. They were clean
 but they were not music — they read as noise under dialogue. These are real
 tracks, all CC0 or CC BY from OpenGameArt, credited in `art/audio-credits.md`.
 
-    python3 art/tools/music_prep.py <src.ogg> <out.ogg> [--lufs -21] [--fade 2]
-    python3 art/tools/music_prep.py gain <in.ogg> <out.ogg> [--lufs -21]
+    python3 scripts/music_prep.py <src.ogg> <out.ogg> [--lufs -21] [--fade 2]
+    python3 scripts/music_prep.py gain <in.ogg> <out.ogg> [--lufs -21]
 
 Two steps, both deliberate:
 

@@ -81,7 +81,7 @@
 
 ## Аудио — `game/audio/yan/`
 
-Скачано с OpenGameArt, CC0 или CC BY, подготовлено `art/tools/music_prep.py` (нормализация
+Скачано с OpenGameArt, CC0 или CC BY, подготовлено `scripts/music_prep.py` (нормализация
 в −21 LUFS и склейка петли). Авторы и лицензии — в `art/audio-credits.md`.
 
 | файл | зачем |

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Move a novel's dialogue out of the compiled script and into data files.
 
-    python3 art/tools/text_extract.py --story yan
-    python3 art/tools/text_extract.py --story yan --check
+    python3 scripts/text_extract.py --story yan
+    python3 scripts/text_extract.py --story yan --check
 
 Every say statement becomes a data lookup that falls back to the same sentence
 compiled into the build:
@@ -28,7 +28,7 @@ import os
 import re
 import sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STORIES = os.path.join(ROOT, "game", "stories")
 TEXTS = os.path.join(ROOT, "game", "text")
 

@@ -52,7 +52,7 @@ A **series of short visual novels** built with Ren'Py.
    sounds it lists **one file at a time** into `~/.renpy/<save_directory>/content/v<n>/`, skipping
    what is already there; a file the library asks for before the sweep has reached it is fetched on
    demand through the same loader callback. A content release therefore moves only what changed:
-   `art/tools/push_content.py` rsyncs the loose tree (`content/<n>/images/`, `content/<n>/audio/`)
+   `scripts/push_content.py` rsyncs the loose tree (`content/<n>/images/`, `content/<n>/audio/`)
    and the index beside it. Nothing else may call `urlopen` or `renpy.fetch`, no picture or sound is
    bundled into the desktop and Android builds, and the web build ships them loose so the browser
    streams them from the same host. Fonts stay bundled.
@@ -131,9 +131,11 @@ bred/
 │   ├── spec-fireworks.md   # every asset novel #1 needs, with final filenames
 │   ├── manifest.md         # what was actually generated, with prompts and seeds
 │   ├── audio-credits.md    # sourced music: title, author, licence, URL
-│   ├── tools/              # comfy.py, qa.py, grade.py, manifest.py, music_prep.py,
-│   │                       # machine_theme.py, playtest.rpy, gen_*.py
 │   └── probes/             # pipeline probes, not shipped
+├── scripts/                # every tool: comfy.py, qa.py, manifest.py, music_prep.py,
+│                           # gen_*.py, text_extract.py, publish.py, push_content.py
+├── deploy/ascdn/           # the host application and its unit
+├── deploy.py               # content, web, archives, updates.json, server, one command
 ├── run.sh                  # launches the game against the SDK
 ├── README.md
 └── AGENTS.md
@@ -225,7 +227,7 @@ Mechanics that make it work:
 - **Dialogue is data.** Every say statement is `$ say_line(who, "<slug>/<chapter>:<key>", "текст")`:
   the sentence is looked up in `game/text/<slug>/<chapter>.json` through the content loader and the
   copy in the script is only the fallback. Change the JSON on the host and the next line a player
-  reaches is the new one — no build, no restart. `art/tools/text_extract.py --story <slug>` rewrites
+  reaches is the new one — no build, no restart. `scripts/text_extract.py --story <slug>` rewrites
   the script and regenerates the JSON; a translated line carries both languages there
   (`{"ru": …, "en": …}`) and `say_line` picks by `_preferences.language`.
 - **Shared look lives in `common/`**: one set of character definitions, transforms and the style
@@ -642,7 +644,7 @@ loop could see the images, so the numbers were the only signal, and the numbers 
 mattered: a cowboy-shot figure legitimately covers 65–72 % of the frame, and a hair strand legitimately
 touches a corner.
 
-Rules, in force for every generator in `art/tools/`:
+Rules, in force for every generator in `scripts/`:
 
 1. **Generate what is missing.** A file that exists is skipped — by existence alone, never by a qa
    verdict. `--force` is the only way to overwrite, and it is a human's decision.
@@ -650,7 +652,7 @@ Rules, in force for every generator in `art/tools/`:
    retry loop, no `while` over thresholds.
 3. **Never delete art.** Not to "clean up", not to redo it. `os.remove` on anything under
    `game/images/` or `art/raw/` is forbidden outside a person's explicit instruction.
-4. **`qa.py` is a measuring tool, not a gate.** `python3 art/tools/gen_tk_bg.py --report` prints
+4. **`qa.py` is a measuring tool, not a gate.** `python3 scripts/gen_tk_bg.py --report` prints
    numbers when a human asks for them. Nothing branches on those numbers.
 5. **A person's eyes close the loop.** An agent may say "this frame is here, look at it" and attach
    it. It may not say "this frame is wrong" on the strength of a pixel statistic alone; a corner that
@@ -799,7 +801,7 @@ Rules specific to this novel:
 - **One night, one outfit.** Every character stays in their festival yukata for all six chapters.
   Never generate an alternate outfit; the story does not allow time for one.
 - **Darkness is the point, and it is graded.** Mean luminance ceilings live in `LUM_MAX` in
-  `art/tools/qa.py`: dusk and dawn frames up to 0.52, the festival night 0.46, the panic 0.34,
+  `scripts/qa.py`: dusk and dawn frames up to 0.52, the festival night 0.46, the panic 0.34,
   everything else at night 0.30, and the two horror CGs 0.15. One global number would either
   bleach the tunnel or flatten the dusk.
 - **Audio is sourced, never built.** Every bed and effect is a real recording downloaded from the
@@ -819,14 +821,14 @@ character`, and lint was perfectly happy about it.
 So the story is played before it is called done:
 
 ```bash
-cp art/tools/playtest.rpy game/zz_playtest.rpy
+cp scripts/playtest.rpy game/zz_playtest.rpy
 FW_PLAYTEST=go   ./run.sh     # tunnel branch, boat ending
 FW_PLAYTEST=stay ./run.sh     # tunnel branch, shore ending
 rm game/zz_playtest.rpy
 ```
 
 It runs the whole novel at skip speed, executes every scene/show/say, prints `PLAYTEST OK`, and
-quits. The harness lives in `art/tools/` so it never ships. Any character with say-attributes must
+quits. The harness lives in `scripts/` so it never ships. Any character with say-attributes must
 have `image=` set; a character with no `image=` cannot take `mio happy "..."` syntax at all.
 
 ### 9.2 Seeing images through opencode
@@ -856,10 +858,10 @@ Two things this taught us:
 
 **No agent in this environment can view an image.** Every model route is served by `particle-1`,
 which refuses image tool results — confirmed by probing several nominal models. Verification is
-therefore numeric, through `art/tools/qa.py`:
+therefore numeric, through `scripts/qa.py`:
 
 ```bash
-python3 art/tools/qa.py game/images/fw/*.png
+python3 scripts/qa.py game/images/fw/*.png
 ```
 
 It checks canvas size, alpha presence, corner transparency, figure coverage, blob count, top and
@@ -875,12 +877,12 @@ background down rather than let it out-shout the sprite, so the fix is a gamma c
 numerically to hit a target mean:
 
 ```bash
-python3 art/tools/grade.py "game/images/fw/bg fw shore dawn.png" 0.60
-python3 art/tools/grade.py --report game/images/fw/*.png      # what the limits are
+python3 scripts/grade.py "game/images/fw/bg fw shore dawn.png" 0.60
+python3 scripts/grade.py --report game/images/fw/*.png      # what the limits are
 ```
 
 Gamma rather than gain, so highlights roll off instead of clipping. Graded files are noted in
-`art/manifest.md`. `art/tools/manifest.py` regenerates that manifest from the generator tables, so
+`art/manifest.md`. `scripts/manifest.py` regenerates that manifest from the generator tables, so
 the seeds and prompts in it can never drift from what actually ran.
 
 **One trap worth remembering:** never write `import renpy` inside a `python:` block. The store's

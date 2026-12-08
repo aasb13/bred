@@ -22,7 +22,7 @@ define gui.show_name = True
 
 
 ## Картинки в сборке не лежат, поэтому сканировать каталог images нечего: все имена
-## объявлены статически в game/common/assets.rpy (art/tools/gen_asset_defs.py).
+## объявлены статически в game/common/assets.rpy (scripts/gen_asset_defs.py).
 
 init -1000 python:
     config.image_directories = []

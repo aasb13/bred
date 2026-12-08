@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Generate the 10 backgrounds and 4 CGs of «Нож» into game/images/yan/.
 
-    python3 art/tools/gen_yan_bg.py              # everything missing
-    python3 art/tools/gen_yan_bg.py izba         # only files whose name matches
-    python3 art/tools/gen_yan_bg.py --report     # the log as a table, generate nothing
+    python3 scripts/gen_yan_bg.py              # everything missing
+    python3 scripts/gen_yan_bg.py izba         # only files whose name matches
+    python3 scripts/gen_yan_bg.py --report     # the log as a table, generate nothing
 
 Recipe (art/style.md §5.5, the series' own): Anima-Aesthetic v1.0 at Q5_K_M through
 UnetLoaderGGUF, no turbo LoRA, 30 steps, CFG 4.0, euler/simple. Rendered at 1280x720 —

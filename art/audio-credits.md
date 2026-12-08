@@ -34,7 +34,7 @@ rebuilds it.
 
 ## What was done to them
 
-`art/tools/music_prep.py`, one command per track, and it is reproducible:
+`scripts/music_prep.py`, one command per track, and it is reproducible:
 
 1. **Loudness** — a single linear gain so the track keeps its own dynamics, targeting
    **−21 LUFS integrated** with the true peak held at or under −3 dBFS. These play under dialogue,
@@ -170,7 +170,7 @@ does not need a seam; the other five are under a second and are played from
 ## Novel #4 — «Нож»
 
 Five beds and six effects, all **CC0 1.0**, all downloaded once from OpenGameArt and committed, so
-the build still makes no request. The beds are prepared by `art/tools/music_prep.py` (loop seam,
+the build still makes no request. The beds are prepared by `scripts/music_prep.py` (loop seam,
 then one loudness target of −21 LUFS); the effects are levelled to −18 LUFS and cut short with
 ffmpeg, because a one-shot does not need a seam and does need to be audible.
 

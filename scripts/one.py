@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Одна картинка из ComfyUI по одному промпту — чтобы быстро посмотреть, что выйдет.
 
-    python3 art/tools/one.py "девушка в дождь на набережной, ночь" --size 1024x1536
-    python3 art/tools/one.py "причал на рассвете, ящики" --size 1920x1080 --full
-    python3 art/tools/one.py "..." --style none --seed 77 --out /tmp/probe.png
+    python3 scripts/one.py "девушка в дождь на набережной, ночь" --size 1024x1536
+    python3 scripts/one.py "причал на рассвете, ящики" --size 1920x1080 --full
+    python3 scripts/one.py "..." --style none --seed 77 --out /tmp/probe.png
 
 Стиль дописывается сам: --style sprite (по умолчанию для 1024x1536, тег @kantoku),
 --style bg (для 1920x1080, тег @shinkai makoto) или --style none.

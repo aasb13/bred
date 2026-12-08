@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Generate the 8 backgrounds and 2 CGs of «Тёплый контур» into game/images/tokens/.
 
-    python3 art/tools/gen_tk_bg.py              # everything missing or failing
-    python3 art/tools/gen_tk_bg.py street       # only files whose name matches
-    python3 art/tools/gen_tk_bg.py --report      # measure what is on disk, generate nothing
+    python3 scripts/gen_tk_bg.py              # everything missing or failing
+    python3 scripts/gen_tk_bg.py street       # only files whose name matches
+    python3 scripts/gen_tk_bg.py --report      # measure what is on disk, generate nothing
 
 Recipe (art/style.md): Anima-Aesthetic, no turbo LoRA, 30 steps, CFG 4.0, euler/simple,
 1920x1080, one job at a time. Same artist tag as the rest of the series' scenery.

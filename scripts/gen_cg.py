@@ -2,9 +2,9 @@
 
 One command, idempotent: a file that already exists and passes QA is skipped.
 
-    python3 art/tools/gen_cg.py                 # generate whatever is missing
-    python3 art/tools/gen_cg.py --only bite     # just the frames whose name matches
-    python3 art/tools/gen_cg.py --force bite    # re-render even if it passes
+    python3 scripts/gen_cg.py                 # generate whatever is missing
+    python3 scripts/gen_cg.py --only bite     # just the frames whose name matches
+    python3 scripts/gen_cg.py --force bite    # re-render even if it passes
 
 Recipe is fixed by art/style.md: Anima-Aesthetic v1.0, no turbo LoRA, 30 steps,
 CFG 4.0, euler/simple, 1920x1080. Prompt = STYLE_CG + subject + lighting clause.
@@ -21,7 +21,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import comfy
 import qa
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "game", "images", "fw")
 
 STYLE_CG = ("masterpiece, best quality, safe, anime illustration, clean lineart, "
