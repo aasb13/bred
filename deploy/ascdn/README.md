@@ -15,8 +15,17 @@ TLS — на том же хосте.
 
 ```bash
 ~/renpy-sdk/renpy.sh ~/renpy-sdk/launcher web_build /home/desu/bred --destination /tmp/webbuild
-rsync -az --delete /tmp/webbuild/ desu@192.168.50.1:/home/desu/srv/ascdn/
+rsync -az --delete /tmp/webbuild/ desu@213.138.68.130:/home/desu/srv/ascdn/
 ```
+
+Всё сразу — контент, веб, архивы, `updates.json` и само приложение — одним заходом:
+
+```bash
+python3 art/tools/deploy.py --version 1.16 --content 11 --build-web
+```
+
+`--no-server` оставляет `main.py` и юнит в покое; перезапуск требует sudo без пароля для
+`systemctl restart ascdn`, иначе шаг падает с понятной ошибкой.
 
 `main.py` сам отдаёт правильные MIME для `index.html`, `renpy.wasm`, `.webp`, `.ogg` и `game.zip`,
 поддерживает Range (`206`) и кеширует `/game/**` навсегда — поэтому повторные запуски игры

@@ -68,7 +68,7 @@ def main():
     ap.add_argument("--build-web", action="store_true",
                     help="build the web release with the SDK into /tmp/web-<version>")
     ap.add_argument("--apk", help="directory holding the release APK")
-    ap.add_argument("--host", default="desu@192.168.50.1")
+    ap.add_argument("--host", default="desu@213.138.68.130")
     ap.add_argument("--root", default="/home/desu/srv/ascdn")
     ap.add_argument("--base-url", default="https://ascdn.mooo.com")
     ap.add_argument("--content", type=int, default=None, help="content pack version")

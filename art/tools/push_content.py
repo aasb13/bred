@@ -42,7 +42,7 @@ def main(argv):
     ap = argparse.ArgumentParser()
     ap.add_argument("--version", type=int, default=None,
                     help="content number, defaults to cdn.json")
-    ap.add_argument("--host", default="desu@192.168.50.1")
+    ap.add_argument("--host", default="desu@213.138.68.130")
     ap.add_argument("--root", default="/home/desu/srv/ascdn")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args(argv)
