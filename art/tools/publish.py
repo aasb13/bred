@@ -8,6 +8,11 @@ every launched copy of the game reads to learn whether a newer version exists.
     art/tools/publish.py --version 1.1 --dist /tmp/dist-11 --web /tmp/web-11 \
         --apk /tmp/apk-11
 
+`--build-web` builds the web release with the SDK first, so publishing the
+browser copy is one command:
+
+    art/tools/publish.py --version 1.1 --build-web
+
 Both the file names and the checksums come from the build output itself, so a
 release can only advertise artefacts that are really on the host.
 """
@@ -43,11 +48,25 @@ def rsync(src, dst, host, extra=()):
     subprocess.run(cmd, check=True)
 
 
+def build_web(version):
+    """Run the SDK's web build and return the directory it wrote."""
+
+    sdk = os.environ.get("RENPY_SDK") or os.path.expanduser("~/renpy-sdk")
+    project = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    destination = "/tmp/web-%s" % version
+
+    subprocess.run([os.path.join(sdk, "renpy.sh"), os.path.join(sdk, "launcher"),
+                    "web_build", project, "--destination", destination], check=True)
+    return destination
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--version", required=True)
-    ap.add_argument("--dist", required=True, help="directory with the desktop archives")
+    ap.add_argument("--dist", help="directory with the desktop archives")
     ap.add_argument("--web", help="directory with the web build")
+    ap.add_argument("--build-web", action="store_true",
+                    help="build the web release with the SDK into /tmp/web-<version>")
     ap.add_argument("--apk", help="directory holding the release APK")
     ap.add_argument("--host", default="desu@192.168.50.1")
     ap.add_argument("--root", default="/home/desu/srv/ascdn")
@@ -63,7 +82,12 @@ def main():
 
     release = {"version": args.version, "content": content}
 
+    if args.build_web:
+        args.web = build_web(args.version)
+
     for name, suffix in PLATFORMS.items():
+        if not args.dist:
+            break
         path = os.path.join(args.dist, "bred-%s%s" % (args.version, suffix))
         if not os.path.exists(path):
             continue
