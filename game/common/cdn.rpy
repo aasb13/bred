@@ -15,7 +15,6 @@ init -60 python:
     import sys
     import threading
     import time
-    import zipfile
 
     try:
         import urllib.request
@@ -44,6 +43,11 @@ init -60 python:
         "status": "",
     }
 
+    # The content version in use: the number compiled into this build, or a newer
+    # one the host advertises. Art and sound change with it; the build does not.
+    cdn_content = int(CDN["content"]) if CDN else 0
+    cdn_manifest = None         # set of paths from content.json, or None if unknown
+
     cdn_update = None
     cdn_update_state = "idle"   # idle / running / done
     update_dismissed = ""       # version the player dismissed for this session
@@ -63,11 +67,17 @@ init -60 python:
     def cdn_base():
         return CDN["base"].rstrip("/")
 
-    def cdn_pack_url():
-        return "%s/content/%d/content.zip" % (cdn_base(), CDN["content"])
+    def cdn_file_url(name):
+        return "%s/content/%d/%s" % (cdn_base(), cdn_content, name)
 
-    def cdn_dir():
-        return os.path.join(config.savedir, "content", "v%d" % CDN["content"])
+    def cdn_manifest_url():
+        return "%s/content/%d/content.json" % (cdn_base(), cdn_content)
+
+    def cdn_dir(version=None):
+        return os.path.join(config.savedir, "content", "v%d" % (cdn_content if version is None else version))
+
+    def cdn_path(name):
+        return os.path.join(cdn_dir(), name)
 
     def cdn_local():
         """
@@ -85,21 +95,98 @@ init -60 python:
             return True
         return os.path.exists(os.path.join(cdn_dir(), ".complete"))
 
+    def cdn_wanted(name):
+        """
+        True for a picture or a sound the content host is responsible for. The
+        manifest narrows it to files that really exist; without one, anything under
+        images/ or audio/ is attempted once.
+        """
+
+        if not (name.startswith("images/") or name.startswith("audio/")):
+            return False
+        if cdn_manifest is None:
+            return True
+        return name in cdn_manifest
+
+    def cdn_fetch(name, timeout=30):
+        """
+        Pull one file into the cache and hand back its path, or None on failure. The
+        `.part` file keeps a broken transfer from looking like a cached asset.
+        """
+
+        path = cdn_path(name)
+        try:
+            os.makedirs(os.path.dirname(path))
+        except OSError:
+            pass
+
+        tmp = path + ".part"
+
+        try:
+            request = urllib.request.Request(
+                cdn_file_url(name), headers={"User-Agent": "bred/%s" % config.version})
+            with urllib.request.urlopen(request, timeout=timeout) as response:
+                with io.open(tmp, "wb") as fh:
+                    while True:
+                        chunk = response.read(1 << 20)
+                        if not chunk:
+                            break
+                        fh.write(chunk)
+            os.replace(tmp, path)
+            return path
+        except Exception as exc:
+            print("CDN: %s failed: %r" % (name, exc), file=sys.stderr)
+            try:
+                os.remove(tmp)
+            except OSError:
+                pass
+            return None
+
     def cdn_open(name):
         """
-        Loader callback: serve a file out of the downloaded content, if it is there.
-        Registered last, so a file that ships with the build still wins.
+        Loader callback: serve a file out of the content cache, fetching that one
+        file when it is missing. Registered last, so a file that ships with the
+        build still wins.
         """
 
         if CDN is None:
             return None
 
-        path = os.path.join(cdn_dir(), name)
+        path = cdn_path(name)
 
         if os.path.isfile(path):
             return io.open(path, "rb")
 
-        return None
+        if not cdn_wanted(name):
+            return None
+
+        if cdn_fetch(name) is None:
+            return None
+
+        try:
+            return io.open(path, "rb")
+        except OSError:
+            return None
+
+    def cdn_load_manifest():
+        """
+        Read the index of what the host holds for this content version. An empty
+        manifest is a valid answer: every asset is then fetched when first asked for.
+        """
+
+        global cdn_manifest
+
+        try:
+            request = urllib.request.Request(
+                cdn_manifest_url(), headers={"User-Agent": "bred/%s" % config.version})
+            with urllib.request.urlopen(request, timeout=15) as response:
+                index = json.loads(response.read().decode("utf-8"))
+            cdn_manifest = set(index.get("files") or [])
+        except Exception as exc:
+            print("CDN: no manifest, fetching on demand: %r" % (exc,), file=sys.stderr)
+            cdn_manifest = set()
+
+        return cdn_manifest
 
     renpy.loader.file_open_callbacks.append(cdn_open)
 
@@ -112,8 +199,8 @@ init -60 python:
         done = cdn_job["done"]
         total = cdn_job["total"]
         if total:
-            return "%s из %s" % (cdn_bytes(done), cdn_bytes(total))
-        return cdn_bytes(done)
+            return "%d из %d" % (done, total)
+        return "%d" % done
 
     def cdn_progress_fraction():
         total = cdn_job["total"]
@@ -121,40 +208,25 @@ init -60 python:
             return min(1.0, float(cdn_job["done"]) / total)
         return 0.0
 
-    def cdn_worker(target, tmp):
+    def cdn_worker():
         """
-        Download and unpack the content archive. Runs off the main thread so the
-        screen can keep drawing; every step only touches `cdn_job`.
+        Fill the cache, one file at a time, skipping what is already there. A file
+        that fails is skipped: the scene asks for it again through `cdn_open`, and a
+        release that only changed four pictures moves four pictures.
         """
 
         try:
+            cdn_job["status"] = __("получение списка")
+            files = sorted(cdn_load_manifest())
+            cdn_job["total"] = len(files)
             cdn_job["status"] = __("получение содержимого")
-            request = urllib.request.Request(
-                cdn_pack_url(), headers={"User-Agent": "bred/%s" % config.version})
-            response = urllib.request.urlopen(request, timeout=30)
-            cdn_job["total"] = int(response.headers.get("Content-Length") or 0)
 
-            with io.open(tmp, "wb") as fh:
-                while True:
-                    chunk = response.read(1 << 20)
-                    if not chunk:
-                        break
-                    fh.write(chunk)
-                    cdn_job["done"] += len(chunk)
+            for name in files:
+                if not os.path.isfile(cdn_path(name)):
+                    cdn_fetch(name)
+                cdn_job["done"] += 1
 
-            cdn_job["status"] = __("распаковка")
-            cdn_job["done"] = cdn_job["total"]
-
-            with zipfile.ZipFile(tmp) as archive:
-                for member in archive.infolist():
-                    name = member.filename
-                    if name.startswith("/") or ".." in name.split("/"):
-                        continue
-                    archive.extract(member, target)
-
-            os.remove(tmp)
-
-            with open(os.path.join(target, ".complete"), "w", encoding="utf-8") as fh:
+            with open(os.path.join(cdn_dir(), ".complete"), "w", encoding="utf-8") as fh:
                 fh.write(str(int(time.time())))
             cdn_job["state"] = "done"
 
@@ -162,10 +234,6 @@ init -60 python:
             cdn_job["state"] = "error"
             cdn_job["status"] = "%s" % (exc,)
             print("CDN: content download failed: %r" % (exc,), file=sys.stderr)
-            try:
-                os.remove(tmp)
-            except OSError:
-                pass
 
     def cdn_start():
         """
@@ -176,13 +244,55 @@ init -60 python:
             cdn_job["state"] = "done"
             return
 
-        target = cdn_dir()
         try:
-            os.makedirs(target)
+            os.makedirs(cdn_dir())
         except OSError:
             pass
+
         cdn_job.update(state="running", done=0, total=0, status=__("соединение"))
-        threading.Thread(target=cdn_worker, args=(target, target + ".part"), daemon=True).start()
+        threading.Thread(target=cdn_worker, daemon=True).start()
+
+    def cdn_adopt_update():
+        """
+        Take the content version the host advertises when it is newer than this
+        build. Art and sound are then new without the application being replaced.
+        """
+
+        global cdn_content
+
+        if not cdn_enabled() or not cdn_update:
+            return
+
+        try:
+            newest = int(cdn_update.get("content") or 0)
+        except (TypeError, ValueError):
+            return
+
+        if newest > cdn_content:
+            cdn_content = newest
+
+    def cdn_switch(version):
+        """
+        Move to another content version while the game runs. Pictures already on
+        screen keep their own file handles; everything asked for afterwards comes
+        from the new version.
+        """
+
+        global cdn_content
+
+        try:
+            version = int(version)
+        except (TypeError, ValueError):
+            return False
+
+        if version == cdn_content:
+            return False
+
+        cdn_content = version
+        cdn_manifest = None
+        renpy.free_memory()
+        cdn_start()
+        return True
 
     def cdn_poll():
         """
@@ -417,13 +527,14 @@ screen cdn_fetch():
 
 label splashscreen:
 
-    if cdn_enabled() and not cdn_ready():
-        $ cdn_start()
-        call screen cdn_fetch
-
     if cdn_enabled():
         $ threading.Thread(target=cdn_check_update, daemon=True).start()
         $ cdn_update_wait()
+        $ cdn_adopt_update()
+
+    if cdn_enabled() and not cdn_ready():
+        $ cdn_start()
+        call screen cdn_fetch
 
     if renpy.has_label("playtest_boot"):
         call playtest_boot
