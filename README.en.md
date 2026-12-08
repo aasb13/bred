@@ -34,7 +34,7 @@ One shared style block and one fixed artist tag per role (`@kantoku` for charact
 ./run.sh compile          # force a rebuild of .rpyc
 ```
 
-The repository holds only script, tooling and documentation. Art and audio are not in git: they ship as one versioned `content.zip` that is fetched **once, on first launch**, and unpacked into the save directory. After that the game is offline; [`game/common/cdn.rpy`](game/common/cdn.rpy) is the only code that touches the network. The web build skips that path and streams files from the same host. Desktop archives, the APK and the web build are published with `art/tools/publish.py`.
+The repository holds only script, tooling and documentation. Art and audio are not in git. The host keeps them loose (`content/<n>/images/`, `content/<n>/audio/`) beside a `content/<n>/content.json` index. The game reads that index and pulls pictures and sounds **one file at a time** into its save directory, fetching on demand anything a scene asks for before the sweep reached it, so a content release moves only what changed and needs no new application build: the client takes the content number from `updates.json`. [`game/common/cdn.rpy`](game/common/cdn.rpy) is the only code that touches the network; the web build streams the same files from the host itself. Desktop archives, the APK and the web build are published with `art/tools/publish.py`. Desktop archives, the APK and the web build are published with `art/tools/publish.py`.
 
 ## Licence
 

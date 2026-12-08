@@ -38,8 +38,8 @@ A **series of short visual novels** built with Ren'Py.
   reads as static, so the beds are sourced CC0 / CC BY tracks, credited in `art/audio-credits.md`.
   No commissioned art, no stock image pack, no runtime downloads.
 - **No artwork or audio in git.** `game/images/` and `game/audio/` are gitignored: the files stay on
-  the build machine and reach the player through `content.zip` on the CDN (§2.1), so a clone holds
-  only script, tooling and documentation.
+  the build machine and reach the player loose from the CDN (§2.1), so a clone holds only script,
+  tooling and documentation.
 - **Every novel runs fully offline once the content is on disk.** No telemetry, no remote fonts;
   the only request a build makes is for content it does not hold yet, and a copy whose cache is
   filled needs no network at all.

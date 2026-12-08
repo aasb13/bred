@@ -1,9 +1,8 @@
-"""Build the content archive that the shipped game downloads on first launch.
+"""Build a local archive of the content tree, for inspection.
 
-The desktop and Android builds carry no pictures and no sound: on startup the game
-asks the host for `content/<n>/content.zip`, unpacks it into the save directory and
-reads from there from then on. This script produces that archive together with the
-index the host serves beside it.
+The game no longer reads an archive: `game/common/cdn.rpy` pulls the loose files
+listed in `content/<n>/content.json`, one at a time. This script still packs the
+tree into `content.zip` when a single file is more convenient than a directory.
 
     python3 art/tools/pack_content.py --out /tmp/cdn
     python3 art/tools/pack_content.py --out /tmp/cdn --version 2

@@ -17,6 +17,7 @@ init -60 python:
     import time
 
     try:
+        import urllib.parse
         import urllib.request
     except ImportError:
         urllib = None
@@ -68,7 +69,9 @@ init -60 python:
         return CDN["base"].rstrip("/")
 
     def cdn_file_url(name):
-        return "%s/content/%d/%s" % (cdn_base(), cdn_content, name)
+        ## Asset names carry spaces (`bg yan yard night.webp`), and a raw space is not
+        ## a legal request target.
+        return "%s/content/%d/%s" % (cdn_base(), cdn_content, urllib.parse.quote(name, safe="/"))
 
     def cdn_manifest_url():
         return "%s/content/%d/content.json" % (cdn_base(), cdn_content)

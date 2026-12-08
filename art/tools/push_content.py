@@ -5,10 +5,9 @@
     python3 art/tools/push_content.py --version 7 --dry-run
 
 The host keeps `content/<n>/images/` and `content/<n>/audio/` as plain files and
-builds `content/<n>/content.zip` itself, on the first request for it, caching it
-beside the tree and rebuilding whenever a file inside is newer (see
-`ascdn-app/main.py`). That is why this script never packs an archive: an rsync of
-the tree sends only what changed, where a rebuilt 80 MB zip would go up whole.
+serves them one by one, which is what the game reads. That is why this script
+never packs an archive: an rsync of the tree sends only what changed, where a
+rebuilt 80 MB zip would go up whole.
 
 The version number must match `content` in `game/cdn.json`. Loose files are the
 source of truth; `content.json` beside them is the index the host regenerates
