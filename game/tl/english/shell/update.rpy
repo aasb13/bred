@@ -3,8 +3,8 @@
 translate english strings:
 
     # game/shell/update.rpy:28
-    old "доступна версия [release[version]]"
-    new "version [release[version]] is out"
+    old "доступна версия [release_version]"
+    new "version [release_version] is out"
 
     # game/shell/update.rpy:33
     old "у вас [config.version] · обновление скачивается с того же хоста"

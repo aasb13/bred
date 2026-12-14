@@ -12,6 +12,7 @@ screen update_notice():
     zorder 90
 
     $ release = cdn_update_release()
+    $ release_version = (release or {}).get("version", "")
 
     if release and release.get("version") != update_dismissed:
 
@@ -25,15 +26,13 @@ screen update_notice():
                 spacing 12
                 xmaximum 520
 
-                text _("доступна версия [release[version]]"):
+                text _("доступна версия [release_version]"):
                     size 22
                     color "#e9dcbe"
-                    substitute False
 
                 text _("у вас [config.version] · обновление скачивается с того же хоста"):
                     size 16
                     color "#7d8e9c"
-                    substitute False
 
                 null height 4
 
