@@ -18,8 +18,8 @@ Five rules about the agent, not about the code.
 3. **Do exactly what was named.** Three character sets means three sets, not all eleven. Sprites mean
    sprite files, not a release build. Extra work is not initiative, it is damage.
 4. **Never fake eyes.** No PIL, no contact sheets, no brightness correlation, no difference maps to
-   decide what a picture shows. See §5.10 rule 7 and §5.11: a person looks, or the description CLI is
-   run, and nothing else.
+   decide what a picture shows. See §5.10 rule 7: view the image itself, or a person looks, and
+   nothing else.
 5. **Do not fill gaps by guessing.** When a request can be read two ways, ask one short question. Do
    not pick the reading that produces more work, and do not assume the biggest reading is the wanted
    one.
@@ -656,45 +656,18 @@ Rules, in force for every generator in `scripts/`:
    numbers when a human asks for them. Nothing branches on those numbers.
 5. **A person's eyes close the loop.** An agent may say "this frame is here, look at it" and attach
    it. It may not say "this frame is wrong" on the strength of a pixel statistic alone; a corner that
-   is 100 % opaque may be hair, and 70 % coverage may be the intended framing. The one
-   cheap way to get a description without a human is the vision CLI in §5.11 — sparingly.
+   is 100 % opaque may be hair, and 70 % coverage may be the intended framing.
 6. **Report, don't fix.** If a generator or a check disagrees with itself, the agent's job is to stop
    and report the file names — not to iterate. Ten silent retries cost more than one honest question.
 7. **No PIL as eyes.** An agent never uses PIL — crops, contact sheets, thumbnails, brightness
    correlation, difference maps — to look at, compare or judge a rendered frame. PIL shows an agent
    nothing: it returns numbers, and a number cannot tell whether two frames hold the same house or
-   the same face. To learn what is in a picture, use the description CLI in §5.11 or ask the person;
+   the same face. To learn what is in a picture, view the image itself or ask the person;
    to show several frames, attach the files themselves. The repo's tools keep using PIL to encode
    formats (`.webp`), never to decide anything.
 
 
-### 5.11 Looking at an image without eyes — opencode
-
-Agents in this repo cannot see. There is exactly one way to get a description of a rendered frame
-without a human, and it is a local CLI on this device:
-
-```bash
-~/.opencode/bin/opencode run --model cauterlm/Kenari/hy4-flash:free \
-  --file "game/images/tokens/tk aya neutral.png" \
-  "Опиши кадр: сколько персонажей, во что одет, что на фоне, обрезана ли фигура краями. Без инструментов."
-```
-
-Rules for using it:
-
-1. **It is a spot check, not a pipeline step.** The model is free and rate-limited; asking about
-   every asset burns the budget and gets the whole tool shut off. One frame per batch, or the few
-   frames a human actually doubted — never a loop over twenty files.
-2. **Never let it gate a re-render on its own.** Its answer is a second opinion for a human, not a
-   verdict. AGENTS §2.6 still applies: a person decides what gets redone.
-3. **Always forbid tools in the prompt.** Without `без инструментов` / `do not run tools` it starts
-   writing its own pixel-analysis Python instead of answering.
-4. **Ask for facts, not taste.** "Сколько персонажей, обрезана ли фигура, что на фоне" gets a useful
-   answer; "хорошая ли картинка" gets a confident guess.
-5. **It lies sometimes** — it has called a broken layout fine and read a chat window as a game menu.
-   Cross-check against the numbers from `qa.py` when both are available; when they disagree, the
-   human decides.
-6. **A contact sheet is cheaper than N requests.** `PIL` montage of a whole set into one PNG, then a
-   single opencode call (or a single human glance) covers twelve files at once.
+### 5.11 Reserved
 
 
 ## 6. Asset conventions
@@ -831,34 +804,9 @@ It runs the whole novel at skip speed, executes every scene/show/say, prints `PL
 quits. The harness lives in `scripts/` so it never ships. Any character with say-attributes must
 have `image=` set; a character with no `image=` cannot take `mio happy "..."` syntax at all.
 
-### 9.2 Seeing images through opencode
+### 9.2 Verifying art without eyes
 
-Capy's own routes here refuse image results — every subagent reports
-`this route does not support image tool results`, whatever model it is seated on. The way to
-actually *look* at a render is the local `opencode` CLI, which can attach a file:
-
-```bash
-~/.opencode/bin/opencode run \
-  --model cauterlm/Kenari/hy4-flash:free \
-  --file /tmp/shot.png \
-  "Не запускай инструменты. Ответь максимум шестью строками: прочитай текст, есть ли панель
-   вокруг поля, срезаны ли буквы, вердикт BROKEN или OK."
-```
-
-Two things this taught us:
-
-- **Say "do not run tools".** Left free, the model starts writing its own pixel-analysis Python and
-  wanders off instead of answering. A short, bounded question with an explicit ban on tool use
-  produces a clean answer in seconds.
-- **Feed it a real screenshot, not a desktop capture.** `grim` grabs whatever is in front; the game
-  window may not be there. Screenshot from inside the engine instead (`renpy.screenshot(path)` after
-  a `hard` pause), which writes at the true 1920×1080.
-
-### 9.3 Verifying art without eyes
-
-**No agent in this environment can view an image.** Every model route is served by `particle-1`,
-which refuses image tool results — confirmed by probing several nominal models. Verification is
-therefore numeric, through `scripts/qa.py`:
+When the render cannot be viewed, verification is numeric, through `scripts/qa.py`:
 
 ```bash
 python3 scripts/qa.py game/images/fw/*.png
