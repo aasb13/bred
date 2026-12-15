@@ -838,3 +838,23 @@ the seeds and prompts in it can never drift from what actually ran.
 every engine callback that then calls `renpy.pause`, `renpy.screenshot` or
 `renpy.get_filename_line` fails with `AttributeError`. It looks exactly like an engine bug.
 
+
+## 10. Text conventions — the madness rule
+
+A bloody word in a mad scene is red: `{color=#c0202c}нож{/color}`, `{color=#c0202c}кровь{/color}`,
+`{color=#c0202c}горло{/color}`, `{color=#c0202c}режет{/color}`. The colour is `#c0202c` and nothing
+else.
+
+- **The word is red only while it is doing the killing.** A knife in a sentence is plain text; the
+  knife Yan is about to open a throat with, in that scene, is red. The same word in the kitchen in
+  the next chapter is plain again.
+- **Only the bloody word takes the tag** — one word, or the few that are the blood itself, inside
+  the say text. Never the whole sentence, never the speaker, never a key.
+- **A mad scene is a scene where the blood happens**: the throat under the knife, the massacre in
+  the rain, the body going down into the cellar. A knife hanging on a nail, a plan, a threat, and a
+  wound mentioned later are not mad scenes and carry no colour.
+- The tag sits in the say text, so it rides along with `say_line`'s third argument and reaches
+  `game/text/<story>/<chapter>.json` on the next `text_extract.py` run.
+
+«Нож» is the novel the rule was written for: chapters two and five are the mad scenes, the rest are
+not.
