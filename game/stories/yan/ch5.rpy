@@ -164,12 +164,12 @@ label yan_ch5:
 
     menu:
 
-        "Кинжал в руке."
+        "{color=#c0202c}Кинжал{/color} в руке."
 
-        "Опустить кинжал.":
+        "Опустить {color=#c0202c}кинжал{/color}.":
             $ yan_ijik = "spare"
 
-        "Перерезать и ему.":
+        "{color=#c0202c}Перерезать{/color} и ему.":
             $ yan_ijik = "kill"
 
     if yan_ijik == "kill":

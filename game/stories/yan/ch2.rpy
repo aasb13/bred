@@ -93,12 +93,12 @@ label yan_ch2:
 
     menu:
 
-        "Нож в руке."
+        "{color=#c0202c}Нож{/color} в руке."
 
-        "Ударить.":
+        "{color=#c0202c}Ударить.{/color}":
             $ yan_choice = "hit"
 
-        "Положить нож и уйти.":
+        "Положить {color=#c0202c}нож{/color} и уйти.":
             $ yan_choice = "leave"
 
     if yan_choice == "leave":
