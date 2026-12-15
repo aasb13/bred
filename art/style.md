@@ -1,81 +1,82 @@
-# Series style — «Ночь фейерверков»
+# Стиль серии — «Ночь фейерверков»
 
-**Decided by the root agent, 2026-11-27.** No agent in this environment can view images: every
-model route here is served by `particle-1`, which refuses image tool results. So this file is a
-decision made from the model cards and the verified recipes in `AGENTS.md` §5, not from looking at
-renders. Everything downstream must therefore be checked **numerically** (see `scripts/qa.py`),
-not aesthetically. Do not re-litigate the style; change it only with evidence a human produced.
+**Решение принято корневым агентом 2026-11-27.** Ни один агент в этом окружении не может смотреть
+картинки: все модельные маршруты здесь обслуживает `particle-1`, который отклоняет результаты-изображения.
+Поэтому этот файл — решение, принятое по карточкам моделей и проверенным рецептам из `AGENTS.md` §5, а не
+по просмотру рендеров. Всё, что идёт ниже по конвейеру, проверяется поэтому **численно** (см.
+`scripts/qa.py`), а не эстетически. Стиль заново не обсуждать; менять только по свидетельству, которое
+дал человек.
 
 ---
 
-## Artist tags — two, not one
+## Теги художников — два, а не один
 
-`AGENTS.md` §5.8 used to say "one artist tag for the whole series". That is wrong for a production
-where characters and scenery are different asset classes, and it is amended there. Real anime has a
-character designer and a background artist; so does this series. What matters is that each role is
-**fixed** and never mixed.
+Раньше в `AGENTS.md` §5.8 стояло «один тег художника на всю серию». Для производства, где персонажи и
+пейзаж — разные классы ассетов, это неверно, и там это исправлено. В настоящем аниме есть дизайнер
+персонажей и художник фонов; в этой серии тоже. Важно, чтобы каждая роль была **закреплена** и никогда
+не смешивалась.
 
-| role | tag | why |
+| роль | тег | почему |
 | --- | --- | --- |
-| characters (sprites) | `@kantoku` | soft, clean, expressive 2010s TV-anime teenagers; reads as a series cast, not as illustrations |
-| backgrounds and CGs | `@shinkai makoto` | luminous skies, seaside towns, cinematic light — the subject matter is exactly this |
+| персонажи (спрайты) | `@kantoku` | мягкие, чистые, выразительные подростки из ТВ-аниме 2010-х; читается как сериальный каст, а не как иллюстрации |
+| фоны и CG | `@shinkai makoto` | светящееся небо, приморские городки, кинематографический свет — предмет здесь именно такой |
 
-Never introduce a third tag. Never use the background tag on a sprite or the reverse.
+Третий тег не вводить никогда. Никогда не применять фоновой тег к спрайту и наоборот.
 
-## Verbatim strings
+## Дословные строки
 
-Copy these exactly. Do not paraphrase, reorder, or "improve" them.
+Копировать точно. Не пересказывать, не переставлять, не «улучшать».
 
-**STYLE_SPRITE** — prefix of every sprite prompt:
+**STYLE_SPRITE** — префикс каждого промпта спрайта:
 
 ```
 masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cel shaded anime character, 2010s tv anime character design, @kantoku
 ```
 
-**STYLE_BG** — prefix of every background prompt:
+**STYLE_BG** — префикс каждого промпта фона:
 
 ```
 masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, muted warm palette, 2010s tv anime background art, @shinkai makoto
 ```
 
-**STYLE_CG** — prefix of every CG prompt:
+**STYLE_CG** — префикс каждого промпта CG:
 
 ```
 masterpiece, best quality, safe, anime illustration, clean lineart, soft cel shading, cinematic wide shot, 2010s tv anime key visual, @shinkai makoto
 ```
 
-**NEG_BG** — negative for backgrounds and CGs:
+**NEG_BG** — негатив для фонов и CG:
 
 ```
 worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration, text, watermark, signature, border, frame, people in foreground
 ```
 
-**NEG_SPRITE** — negative for sprites:
+**NEG_SPRITE** — негатив для спрайтов:
 
 ```
 worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration, 2girls, 2boys, multiple people, crowd, extra limbs, extra arms, cropped head, out of frame, scenery, landscape, gradient background, text, watermark, signature
 ```
 
-## Sprite skeleton
+## Скелет спрайта
 
 ```
 STYLE_SPRITE, 1boy|1girl, solo, cowboy shot, standing, looking at viewer, arms at sides, straight-on front view, centered composition, whole head inside the frame with clear green space above the hair, the top of the head sits in the upper third of the image, nothing is cropped at any edge, plain flat solid green background, simple background, flat even studio lighting, {character description}, {expression tag}
 ```
 
-- `1boy` / `1girl` and `solo` are load-bearing: without them Anima happily draws two people.
-- `cowboy shot` is a real Danbooru tag and is what produces mid-thigh-up framing.
-- The framing clause used to read `figure fills the frame from mid-thigh to the top of the head`
-  and at 1024×1536 Anima obeyed it literally: the cranium landed on row 0 and a person looking
-  at the file saw half a face. It now asks for headroom instead. Measured on the same seed and
-  prompt with only that clause changed: rows 0–20 went from 14–25 px of opaque to none, and the
-  skull starts around row 40.
-- The plate is described twice (`plain flat solid green background`, `simple background`) because one
-  is not enough to keep scenery out.
-- `{expression tag}` is one of the seven, plus the two extras. Put it last so it is not diluted.
+- `1boy` / `1girl` и `solo` несут нагрузку: без них Anima охотно рисует двух человек.
+- `cowboy shot` — настоящий тег Danbooru, он и даёт кадрирование от середины бедра.
+- Раньше фраза о кадрировании звучала как `figure fills the frame from mid-thigh to the top of the head`,
+  и на 1024×1536 Anima выполняла её буквально: череп попадал в нулевую строку, и человек, открывший
+  файл, видел половину лица. Теперь вместо этого запрошен запас над головой. Замерено на том же сиде и
+  промпте с изменением только этой фразы: строки 0–20 давали 14–25 px непрозрачного, стало ноль, а
+  череп начинается около строки 40.
+- Плашка описана дважды (`plain flat solid green background`, `simple background`), потому что одного
+  упоминания не хватает, чтобы в кадр не залез пейзаж.
+- `{expression tag}` — один из семи плюс два дополнительных. Ставить последним, чтобы его не размывало.
 
-Expression tags, one per file:
+Теги эмоций, по одному на файл:
 
-| file | tag |
+| файл | тег |
 | --- | --- |
 | `neutral` | `neutral expression, calm face, closed mouth` |
 | `happy` | `happy, smile, open mouth, cheerful` |
@@ -87,43 +88,44 @@ Expression tags, one per file:
 | `hinata pale` | `pale skin, sickly, exhausted, half-lidded eyes, sweat, blank stare` |
 | `daichi serious` | `serious expression, closed mouth, determined, jaw set, no smile` |
 
-## Plates and keying
+## Плашки и кеинг
 
-`VNCCSChromaKey` detects the plate colour from the image borders, so a muted sage-green render keys
-as cleanly as a synthetic chroma plate. Use the colour the character wears **least**:
+`VNCCSChromaKey` определяет цвет плашки по краям изображения, поэтому приглушённый шалфейно-зелёный
+рендер кеится так же чисто, как синтетическая хромакей-плашка. Брать цвет, которого на персонаже
+**меньше всего**:
 
-| character | clothing | plate |
+| персонаж | одежда | плашка |
 | --- | --- | --- |
-| `ren` | dark navy yukata | **green** |
-| `hinata` | coral yukata | **green** |
-| `kaede` | deep indigo yukata | **green** |
-| `daichi` | dark green yukata | **blue** |
-| `mio` | pale yellow yukata | **green** |
+| `ren` | тёмно-синее юката | **зелёная** |
+| `hinata` | коралловое юката | **зелёная** |
+| `kaede` | густо-индиговое юката | **зелёная** |
+| `daichi` | тёмно-зелёное юката | **синяя** |
+| `mio` | бледно-жёлтое юката | **зелёная** |
 
-Blue plate prompt fragment: `plain flat solid blue background, simple background`.
+Фрагмент промпта для синей плашки: `plain flat solid blue background, simple background`.
 
-Keying graph: `LoadImage` → `VNCCSChromaKey` (tolerance 0.15, softness 0.12, despill 0.65,
+Граф кеинга: `LoadImage` → `VNCCSChromaKey` (tolerance 0.15, softness 0.12, despill 0.65,
 edge_width 3, matte_cleanup 0.1, foreground_recover 0.35, edge_decontaminate 0.75, edge_choke 0.08,
-`screen_matte`, `auto`, `straight_rgba`) → `SaveImage`. Use `comfy.chroma_key()`.
+`screen_matte`, `auto`, `straight_rgba`) → `SaveImage`. Использовать `comfy.chroma_key()`.
 
-## Sampler policy
+## Политика сэмплера
 
-| set | model | steps | cfg | sampler | canvas | measured |
+| набор | модель | шаги | cfg | сэмплер | канва | замер |
 | --- | --- | --- | --- | --- | --- | --- |
-| sprites | Anima + turbo LoRA | 8 | 1.0 | euler / simple | 1024×1536 | 7.3 s |
-| backgrounds | Anima, no LoRA | 30 | 4.0 | euler / simple | 1920×1080 | 46.1 s |
-| CGs | Anima, no LoRA | 30 | 4.0 | euler / simple | 1920×1080 | 46.1 s |
+| спрайты | Anima + турбо-LoRA | 8 | 1.0 | euler / simple | 1024×1536 | 7.3 с |
+| фоны | Anima, без LoRA | 30 | 4.0 | euler / simple | 1920×1080 | 46.1 с |
+| CG | Anima, без LoRA | 30 | 4.0 | euler / simple | 1920×1080 | 46.1 с |
 
-Sprites use the turbo build because they are the one set that needs many variants; backgrounds and
-CGs use the full model because they are the images the player looks at longest. Never mix modes
-inside a set.
+Спрайты идут по турбо-рецепту, потому что это единственный набор, которому нужно много вариантов;
+фоны и CG — по полному, потому что это изображения, на которые игрок смотрит дольше всего. Никогда не
+смешивать режимы внутри набора.
 
-## Seeds
+## Сиды
 
-Fixed per character, so an emotion pass changes only the expression. Bump the seed for a *variant*,
-never for the base.
+Фиксированы на персонажа, так что проход по эмоциям меняет только выражение. Сид поднимается для
+*варианта*, никогда для базы.
 
-| subject | seed |
+| субъект | сид |
 | --- | --- |
 | `ren` | 110401 |
 | `hinata` | 110402 |
@@ -131,9 +133,9 @@ never for the base.
 | `daichi` | 110404 |
 | `mio` | 110405 |
 
-Backgrounds use their own fixed seeds, recorded in `art/manifest.md` as they are made.
+Фоны используют свои фиксированные сиды, они записываются в `art/manifest.md` по мере изготовления.
 
-## Character descriptions (verbatim, paste after the skeleton)
+## Описания персонажей (дословно, вставлять после скелета)
 
 ```
 ren:     teenage boy, 17 years old, short messy black hair, grey eyes, lean build, tired watchful face, dark navy yukata with thin white vertical stripes, obi belt
@@ -143,14 +145,15 @@ daichi:  teenage boy, 17 years old, short spiky brown hair, broad shoulders, thi
 mio:     young girl, 10 years old, short black hair with a small white hairpin, large dark eyes, small frame, pale yellow yukata with tiny floral print, obi belt
 ```
 
-## Prompting rules that bite
+## Правила промптинга, которые кусаются
 
-- Lowercase tags with spaces, never underscores. `score_*` tags stay out of both prompts.
-- Weighting is weak by Anima's standards: `(chibi:2)`, not `(chibi:1.2)`.
-- Artist tags need the `@` prefix or they barely register.
-- Natural-language sentences help: append one clause describing the mood
-  (`the light is cold and blue, the street is empty`) — it steers composition more than tags do.
-- Do not add `score_1`/`score_2`/`score_3` anywhere.
+- Теги строчными буквами, слова через пробел, никогда подчёркивания. Теги `score_*` не попадают ни в
+  положительный, ни в отрицательный промпт.
+- Взвешивание у Anima слабое: `(chibi:2)`, а не `(chibi:1.2)`.
+- Тегам художников нужен префикс `@`, иначе они почти не считываются.
+- Предложения обычным языком помогают: добавь фразу о настроении
+  (`the light is cold and blue, the street is empty`) — она направляет композицию сильнее, чем теги.
+- Не добавлять `score_1`/`score_2`/`score_3` никуда.
 
 ---
 
