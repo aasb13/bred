@@ -5,6 +5,9 @@
 ## и там он взрослый человек, а не мальчик.
 
 define yan = Character(_("Ян"), who_color="#d9c3a0")
+
+## Реплики, в которых он уже не человек, а работа: красным и медленно.
+define cut = Character(None, what_color="#c0202c", what_slow_cps=14)
 define ijik = Character(_("Иржик"), who_color="#e0c078", image="ijik")
 define mother = Character(_("Мать"), who_color="#a9b8c6", image="mother")
 define matoush = Character(_("Матоуш"), who_color="#8a8f96", image="bandit")

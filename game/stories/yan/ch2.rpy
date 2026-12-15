@@ -120,7 +120,7 @@ label yan_ch2:
 
     $ yan_sfx("splat", 1.0)
 
-    $ say_line(None, "yan/ch2:939ba2e606", "{color=#c0202c}Я {w=0.4}перерезаю {w=0.4}ей {w=0.4}горло.{/color}")
+    $ say_line(cut, "yan/ch2:823a9c67b8", "Я перерезаю ей горло.")
 
     $ say_line(None, "yan/ch2:1987cb0826", "Одним движением, от уха до уха, как {color=#c0202c}режут{/color} барана, и она не успевает ничего сказать.")
 
