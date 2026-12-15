@@ -123,8 +123,8 @@ translate english strings:
     new "you are here for the first time."
 
     # game/shell/machine.rpy:80
-    old "ты заходил, но внутрь не входил."
-    new "you have been here, but never went inside."
+    old "ты заходил, но ни одной ночи не прожил."
+    new "you have been here, but you have not lived a single night through."
 
     # game/shell/machine.rpy:82
     old "одна ночь прожита. одну ты уже знаешь наизусть."
@@ -133,6 +133,9 @@ translate english strings:
     # game/shell/machine.rpy:83
     old "ночей прожито: %d. из них ты оставался на берегу %d раз."
     new "nights lived through: %d. of them you stayed on the shore %d times."
+
+    old "ночей прожито: %d."
+    new "nights lived through: %d."
 
 # TODO: Translation updated at 2026-11-28 01:28
 
@@ -168,11 +171,11 @@ translate english machine_intro_fw_f4ac075a:
     # machine "Ночь номер шестьсот сорок один. Городок у воды: восемь тысяч человек, три улицы вдоль причала."
     machine "Night six hundred and forty-one. A town by the water: eight thousand people, three streets along the quay."
 
-# game/shell/machine.rpy:535
-translate english machine_intro_fw_6a012ec2:
+# game/shell/machine.rpy:584
+translate english machine_intro_fw_a50123c7:
 
-    # machine "К восьми вечера здесь начинают поднимать в небо фейерверки. К одиннадцати половина сгорит, половина людей уйдёт домой, а в городе останется шесть часов до катера."
-    machine "By eight in the evening they start sending fireworks up. By eleven half of them will have burned, half the people will have gone home, and the town will have six hours left until the boat."
+    # machine "К восьми вечера здесь начинают поднимать в небо фейерверки. К одиннадцати половина сгорит, половина людей уйдёт домой, а в городе останется семь часов до катера."
+    machine "By eight in the evening they start sending fireworks up. By eleven half of them will have burned, half the people will have gone home, and the town will have seven hours left until the boat."
 
 # game/shell/machine.rpy:536
 translate english machine_intro_fw_cc925b83:
@@ -210,11 +213,11 @@ translate english machine_intro_rt_8ee02bf6:
     # machine "Грузовик «Соль»: сто восемьдесят метров, две грузовые палубы и одна жилая посередине."
     machine "The freighter «Salt»: one hundred and eighty metres, two cargo decks and one living deck between them."
 
-# game/shell/machine.rpy:560
-translate english machine_intro_rt_65925b49:
+# game/shell/machine.rpy:609
+translate english machine_intro_rt_d04b06ba:
 
-    # machine "Девятьсот ящиков рационов на шахтёрскую станцию Керн-4, четверо в экипаже и четверо суток по зелёной полосе — там не бывает мусора и не принято отвечать на сигналы."
-    machine "Nine hundred crates of rations for the Kern-4 mining station, four crew, four days along the green lane — where there is never any debris and nobody answers a signal."
+    # machine "Девятьсот ящиков рационов на шахтёрскую станцию Керн-4, четверо в экипаже и пятеро суток по зелёной полосе — там не бывает мусора и не принято отвечать на сигналы."
+    machine "Nine hundred crates of rations for the Kern-4 mining station, four crew, five days along the green lane — where there is never any debris and nobody answers a signal."
 
 # game/shell/machine.rpy:561
 translate english machine_intro_rt_f726f8d9:

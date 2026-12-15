@@ -14,6 +14,7 @@ default persistent.machine_shore = 0
 default persistent.machine_last = None
 default persistent.machine_last_ts = None
 default persistent.machine_gap_hours = None
+default persistent.machine_nights_seen = 0
 default persistent.machine_asked_q = False
 default persistent.machine_slipped = False
 
@@ -65,7 +66,8 @@ init python:
                                   persistent.ending_ration) if done)
 
     def machine_nights():
-        return (persistent.machine_boat or 0) + (persistent.machine_shore or 0)
+        """Сколько ночей прожито, в любой новелле."""
+        return persistent.machine_nights_seen or 0
 
     def machine_gap_hours():
         """How long the player was away, in whole hours, from the last session."""
@@ -76,7 +78,7 @@ init python:
         return {"gap_h": machine_gap_hours(),
                 "hour": machine_hour(),
                 "runs": persistent.machine_runs or 0,
-                "nights": (persistent.machine_boat or 0) + (persistent.machine_shore or 0),
+                "nights": machine_nights(),
                 "endings": machine_endings(),
                 "log": machine_protocol_size()}
 
@@ -92,7 +94,7 @@ init python:
                     "заняты тем, что вас не касается."]),
         ("third_visit",
          lambda s: s["runs"] >= 3 and s["endings"] == 0,
-         lambda s: ["Ты заходишь [persistent.machine_runs]-й раз и ни разу не вошёл.",
+         lambda s: ["Ты заходишь [persistent.machine_runs]-й раз и ни разу не дошёл до конца.",
                     "Я тоже так умел: стоять у входа и говорить, что выберу позже. Потом вход "
                     "закрыли с моей стороны."]),
         ("collector",
@@ -120,7 +122,7 @@ init python:
                     "не ищет дверь."]),
         ("loyal",
          lambda s: s["nights"] >= 4,
-         lambda s: ["Ты прожил [machine_nights()] ночей.",
+         lambda s: ["Ночей за спиной: [machine_nights()].",
                     "Одна из них была хуже остальных, и ты вернулся именно после неё. Я это "
                     "записал, хотя не должен был."]),
     ]
@@ -156,15 +158,17 @@ init python:
 
     def machine_status():
         """What the container says about you right now, on the menu."""
-        boat, shore = persistent.machine_boat or 0, persistent.machine_shore or 0
-        total = boat + shore
-        if total == 0:
+        nights = machine_nights()
+        shore = persistent.machine_shore or 0
+        if nights == 0:
             if (persistent.machine_runs or 0) <= 1:
                 return _("ты здесь впервые.")
-            return _("ты заходил, но внутрь не входил.")
-        if total == 1:
+            return _("ты заходил, но ни одной ночи не прожил.")
+        if nights == 1:
             return _("одна ночь прожита. одну ты уже знаешь наизусть.")
-        return _("ночей прожито: %d. из них ты оставался на берегу %d раз.") % (total, shore)
+        if shore:
+            return _("ночей прожито: %d. из них ты оставался на берегу %d раз.") % (nights, shore)
+        return _("ночей прожито: %d.") % nights
 
 
 ## Голос: без лица, без спрайта, поэтому attributes не используются никогда.
@@ -319,7 +323,7 @@ init python:
 
         # После ночи, в которой ты успел к катеру.
         "after_boat": [
-            "Ты успел.",
+            "Вы дошли до трапа до шести. Катер взял двоих из пятерых, и ты не из них.",
             "Это ничего не изменило. Ты всё равно вернулся в контейнер один.",
         ],
 
@@ -350,8 +354,8 @@ init python:
 
         # «Рацион»: воздух уже считают, как деньги.
         "rt_air": [
-            "Они говорят про воздух, как про деньги: считают, торгуются, откладывают на потом.",
-            "Я так не умею. Мне нечем дышать, поэтому и торговаться не о чем.",
+            "Пел называет число вслух каждые несколько минут: он хочет, чтобы вы привыкали по одному, а не все сразу.",
+            "Я слушаю его числа и записываю. Мне нечем дышать, поэтому торговаться не о чем.",
         ],
 
         # «Тёплый контур»: выбор сделан, дальше только последствия.
@@ -545,6 +549,8 @@ label machine_observe:
 label machine_eject(speech=None):
 
     python:
+        if not renpy.in_rollback():
+            persistent.machine_nights_seen = (persistent.machine_nights_seen or 0) + 1
         if fw_ending == "boat":
             persistent.machine_boat = (persistent.machine_boat or 0) + 1
         elif fw_ending == "shore":
@@ -577,7 +583,7 @@ label machine_intro_fw:
     with Dissolve(0.6)
 
     machine "Ночь номер шестьсот сорок один. Городок у воды: восемь тысяч человек, три улицы вдоль причала."
-    machine "К восьми вечера здесь начинают поднимать в небо фейерверки. К одиннадцати половина сгорит, половина людей уйдёт домой, а в городе останется шесть часов до катера."
+    machine "К восьми вечера здесь начинают поднимать в небо фейерверки. К одиннадцати половина сгорит, половина людей уйдёт домой, а в городе останется семь часов до катера."
     machine "Я запускаю эту ночь снова, потому что в ней есть двое, кто на катер не сядет. Смотри за ними."
     machine "Остальное я скажу, когда станет поздно."
 
@@ -602,7 +608,7 @@ label machine_intro_rt:
     with Dissolve(0.6)
 
     machine "Грузовик «Соль»: сто восемьдесят метров, две грузовые палубы и одна жилая посередине."
-    machine "Девятьсот ящиков рационов на шахтёрскую станцию Керн-4, четверо в экипаже и четверо суток по зелёной полосе — там не бывает мусора и не принято отвечать на сигналы."
+    machine "Девятьсот ящиков рационов на шахтёрскую станцию Керн-4, четверо в экипаже и пятеро суток по зелёной полосе — там не бывает мусора и не принято отвечать на сигналы."
     machine "Я запускаю рейс, потому что на этой полосе один из четверых начнёт считать воздух. Он ещё не знает, что уже начал."
 
     return

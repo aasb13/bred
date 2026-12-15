@@ -21,8 +21,8 @@ translate english strings:
     old "Я знал, что ты останешься. Я не знал, что мне от этого будет не всё равно."
     new "I knew you would stay. I did not know it would matter to me."
 
-    old "Ты успел."
-    new "You made it."
+    old "Вы дошли до трапа до шести. Катер взял двоих из пятерых, и ты не из них."
+    new "You reached the gangway before six. The boat took two out of five, and you were not one of them."
 
     old "Это ничего не изменило. Ты всё равно вернулся в контейнер один."
     new "It changed nothing. You still came back to the container alone."
@@ -147,8 +147,8 @@ translate english strings:
     old "Ночь — единственное время, когда такие, как ты, заходят сами. Днём вы заняты тем, что вас не касается."
     new "Night is the only time people like you come in on your own. In the daytime you are busy with things that do not concern you."
 
-    old "Ты заходишь [persistent.machine_runs]-й раз и ни разу не вошёл."
-    new "This is visit [persistent.machine_runs], and you have not gone in once."
+    old "Ты заходишь [persistent.machine_runs]-й раз и ни разу не дошёл до конца."
+    new "This is visit [persistent.machine_runs], and you have not once seen a night through."
 
     old "Я тоже так умел: стоять у входа и говорить, что выберу позже. Потом вход закрыли с моей стороны."
     new "I used to be able to do that too: stand at the entrance and say I would pick later. Then the entrance was closed on my side."
@@ -165,8 +165,8 @@ translate english strings:
     old "Теперь ты знаешь обо мне больше, чем я о тебе. Это ненадолго."
     new "Now you know more about me than I know about you. That will not last."
 
-    old "Ты прожил [machine_nights()] ночей."
-    new "You have lived through [machine_nights()] nights."
+    old "Ночей за спиной: [machine_nights()]."
+    new "Nights behind you: [machine_nights()]."
 
     old "Одна из них была хуже остальных, и ты вернулся именно после неё. Я это записал, хотя не должен был."
     new "One of them was worse than the rest, and you came back right after that one. I wrote it down, though I should not have."
@@ -177,11 +177,11 @@ translate english strings:
     old "Остальные четыре никуда не делись: они лежат у меня и ждут, пока ты соскучишься по другой."
     new "The other four have not gone anywhere: they are lying with me, waiting until you miss a different one."
 
-    old "Они говорят про воздух, как про деньги: считают, торгуются, откладывают на потом."
-    new "They talk about air the way people talk about money: counting it, bargaining over it, saving it for later."
+    old "Пел называет число вслух каждые несколько минут: он хочет, чтобы вы привыкали по одному, а не все сразу."
+    new "Pel says the number out loud every few minutes: he wants you to get used to it one at a time, and not all at once."
 
-    old "Я так не умею. Мне нечем дышать, поэтому и торговаться не о чем."
-    new "I cannot do that. I have nothing to breathe with, so there is nothing to bargain over."
+    old "Я слушаю его числа и записываю. Мне нечем дышать, поэтому торговаться не о чем."
+    new "I listen to his numbers and write them down. I have nothing to breathe with, so there is nothing to bargain over."
 
     old "Пол ты вытер, а крапиву на меже положил сверху. Так кладут, когда хотят, чтобы легло само."
     new "You wiped the floor, and laid the nettles on the boundary on top. That is how it is laid when you want it to look as if it fell there itself."
