@@ -99,11 +99,11 @@ translate english strings:
     old "Я не буду им мешать. Мне просто интересно, сколько продержится тепло."
     new "I will not interfere. I am simply curious how long the warmth holds."
 
-    old "Одна половина горит, другая считает воздух. Я такие считал."
-    new "One half is burning, the other is counting air. I have counted such things."
+    old "Половина ушла с полосы, и в ней остался один человек с рацией. Он называет воздух цифрой, и цифра каждый раз меньше."
+    new "Half of it left the lane, and one man with a radio stayed in that half. He names the air as a number, and the number is smaller every time."
 
-    old "У них впереди то, чего у меня никогда не было: конец, который кто-то заметит."
-    new "They have ahead of them what I never had: an ending someone will notice."
+    old "Ничего не горело. Был свет, белый и плоский, и пожаром я его не считаю."
+    new "Nothing burned. There was a light, white and flat, and I do not count it as a fire."
 
     old "Ночь у тебя длинная. Я проверил: она заканчивается."
     new "Your night is long. I checked: it ends."
@@ -182,6 +182,18 @@ translate english strings:
 
     old "Я так не умею. Мне нечем дышать, поэтому и торговаться не о чем."
     new "I cannot do that. I have nothing to breathe with, so there is nothing to bargain over."
+
+    old "Пол ты вытер, а крапиву на меже положил сверху. Так кладут, когда хотят, чтобы легло само."
+    new "You wiped the floor, and laid the nettles on the boundary on top. That is how it is laid when you want it to look as if it fell there itself."
+
+    old "Я не считаю грехи. В моих записях ты вытер пол и пошёл есть кашу."
+    new "I do not count sins. In my records you wiped the floor and went to eat porridge."
+
+    old "Я не считаю грехи, но я считаю ночи: одну ты просидел у тропы — и к свету уже отличал шишку от ветра от шишки от ноги."
+    new "I do not count sins, but I count nights: you sat one out by the trail, and by light you could tell a cone dropped by wind from a cone dropped by a foot."
+
+    old "Двадцать дней, шесть кроватей и вторая добавка, которую тебе кладут, не спрашивая. Ты это получил, а не заслужил — и уже считаешь часы, а не гроши."
+    new "Twenty days, six beds and a second helping put in front of you without a question. You were given that, not owed it — and you are already counting hours instead of pennies."
 
     old "Галерея"
     new "Gallery"
@@ -276,11 +288,11 @@ translate english strings:
     old "Я держу тебя не замком. Я держу тебя тем, что тебе интересно."
     new "I do not hold you with a lock. I hold you with what interests you."
 
-    old "Тише. Они сейчас решают, кто из них останется, и решают честно."
-    new "Quiet. They are deciding who stays, and they are deciding honestly."
+    old "Тише. Это не тишина — это воздух, который перестали считать вслух."
+    new "Quiet. This is not silence — this is air that stopped being counted out loud."
 
-    old "Люди в таких местах всегда честные. Им нечего больше защищать."
-    new "People are always honest in places like that. They have nothing left to protect."
+    old "Я не вмешиваюсь. Не из милосердия: у меня нет рук, а счёт им уже не помогает."
+    new "I do not interfere. Not out of mercy: I have no hands, and counting is past helping them."
 
     old "спросить"
     new "ask"
